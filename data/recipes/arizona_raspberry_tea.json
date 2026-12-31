@@ -1,0 +1,94 @@
+{
+  "id": "arizona_raspberry_tea",
+  "name": "AriZona Raspberry Tea",
+  "names": [
+    "Unbalanced AriZona Raspberry Tea",
+    "AriZona Raspberry Tea",
+    "Premium AriZona Raspberry Tea"
+  ],
+  "colors": [
+    "#b45d66"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Berry-infused amber tea."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/18"
+    }
+  ],
+  "message": ""
+}

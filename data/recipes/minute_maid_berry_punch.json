@@ -1,0 +1,94 @@
+{
+  "id": "minute_maid_berry_punch",
+  "name": "Minute Maid Berry Punch",
+  "names": [
+    "Unbalanced Minute Maid Berry Punch",
+    "Minute Maid Berry Punch",
+    "Premium Minute Maid Berry Punch"
+  ],
+  "colors": [
+    "#ba457f"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_juices",
+  "groupName": "Commercial Juices & Fruit Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_juices"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright mixed-berry fruit punch."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/25"
+    }
+  ],
+  "message": ""
+}

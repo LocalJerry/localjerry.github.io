@@ -1,0 +1,94 @@
+{
+  "id": "arizona_peach_tea",
+  "name": "AriZona Peach Tea",
+  "names": [
+    "Unbalanced AriZona Peach Tea",
+    "AriZona Peach Tea",
+    "Premium AriZona Peach Tea"
+  ],
+  "colors": [
+    "#db9e65"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft orchard-fruit tea with a peach-like aroma."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/18"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,94 @@
+{
+  "id": "sonic_grape_slush",
+  "name": "SONIC Grape Slush",
+  "names": [
+    "Unbalanced SONIC Grape Slush",
+    "SONIC Grape Slush",
+    "Premium SONIC Grape Slush"
+  ],
+  "colors": [
+    "#8855b4"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_restaurant",
+  "groupName": "Restaurant & Convenience Store Specialties",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_restaurant"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep purple grape-inspired slush."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/26"
+    }
+  ],
+  "message": ""
+}

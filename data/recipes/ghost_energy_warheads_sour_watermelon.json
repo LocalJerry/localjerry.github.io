@@ -1,0 +1,104 @@
+{
+  "id": "ghost_energy_warheads_sour_watermelon",
+  "name": "GHOST Energy Warheads Sour Watermelon",
+  "names": [
+    "Unbalanced GHOST Energy Warheads Sour Watermelon",
+    "GHOST Energy Warheads Sour Watermelon",
+    "Premium GHOST Energy Warheads Sour Watermelon"
+  ],
+  "colors": [
+    "#d94769"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_energy",
+  "groupName": "Commercial Energy Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_energy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sour watermelon-inspired energy-style drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/43"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/17"
+    }
+  ],
+  "message": ""
+}

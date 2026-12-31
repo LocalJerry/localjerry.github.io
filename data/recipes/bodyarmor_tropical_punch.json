@@ -1,0 +1,99 @@
+{
+  "id": "bodyarmor_tropical_punch",
+  "name": "BODYARMOR Tropical Punch",
+  "names": [
+    "Unbalanced BODYARMOR Tropical Punch",
+    "BODYARMOR Tropical Punch",
+    "Premium BODYARMOR Tropical Punch"
+  ],
+  "colors": [
+    "#e39a54"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sports",
+  "groupName": "Commercial Sports & Electrolyte Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sports"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tropical fruit with a gently mineral finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/25"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/32"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/13"
+    }
+  ],
+  "message": ""
+}

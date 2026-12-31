@@ -1,0 +1,99 @@
+{
+  "id": "wendys_strawberry_lemonade",
+  "name": "Wendy's Strawberry Lemonade",
+  "names": [
+    "Unbalanced Wendy's Strawberry Lemonade",
+    "Wendy's Strawberry Lemonade",
+    "Premium Wendy's Strawberry Lemonade"
+  ],
+  "colors": [
+    "#e2868e"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_restaurant",
+  "groupName": "Restaurant & Convenience Store Specialties",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_restaurant"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart lemonade-style drink with a bright strawberry note."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/19"
+    }
+  ],
+  "message": ""
+}

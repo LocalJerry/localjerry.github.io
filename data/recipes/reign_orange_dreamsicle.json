@@ -1,0 +1,104 @@
+{
+  "id": "reign_orange_dreamsicle",
+  "name": "REIGN Orange Dreamsicle",
+  "names": [
+    "Unbalanced REIGN Orange Dreamsicle",
+    "REIGN Orange Dreamsicle",
+    "Premium REIGN Orange Dreamsicle"
+  ],
+  "colors": [
+    "#efa75d"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_energy",
+  "groupName": "Commercial Energy Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_energy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Orange and vanilla-inspired energy-style blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/43"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/22"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,109 @@
+{
+  "id": "dutch_bros_shark_attack_rebel",
+  "name": "Dutch Bros Shark Attack Rebel",
+  "names": [
+    "Unbalanced Dutch Bros Shark Attack Rebel",
+    "Dutch Bros Shark Attack Rebel",
+    "Premium Dutch Bros Shark Attack Rebel"
+  ],
+  "colors": [
+    "#39a9ce"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Blue tropical energy-style drink with a red-fruit accent."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "prismarine_shard",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "DOLPHINS_GRACE/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/25"
+    },
+    {
+      "quality": 3,
+      "value": "DOLPHINS_GRACE/0/10"
+    }
+  ],
+  "message": ""
+}

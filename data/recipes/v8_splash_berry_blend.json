@@ -1,0 +1,99 @@
+{
+  "id": "v8_splash_berry_blend",
+  "name": "V8 Splash Berry Blend",
+  "names": [
+    "Unbalanced V8 Splash Berry Blend",
+    "V8 Splash Berry Blend",
+    "Premium V8 Splash Berry Blend"
+  ],
+  "colors": [
+    "#c34c75"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_juices",
+  "groupName": "Commercial Juices & Fruit Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_juices"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright berry and root-vegetable-inspired fruit blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "NIGHT_VISION/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/13"
+    }
+  ],
+  "message": ""
+}

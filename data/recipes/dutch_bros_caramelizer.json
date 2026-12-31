@@ -1,0 +1,99 @@
+{
+  "id": "dutch_bros_caramelizer",
+  "name": "Dutch Bros Caramelizer",
+  "names": [
+    "Unbalanced Dutch Bros Caramelizer",
+    "Dutch Bros Caramelizer",
+    "Premium Dutch Bros Caramelizer"
+  ],
+  "colors": [
+    "#a16b4c"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy caramel and mocha-inspired coffee."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/39"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/22"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,109 @@
+{
+  "id": "dutch_bros_strawberry_horchata_chai_latte",
+  "name": "Dutch Bros Strawberry Horchata Chai Latte",
+  "names": [
+    "Unbalanced Dutch Bros Strawberry Horchata Chai Latte",
+    "Dutch Bros Strawberry Horchata Chai Latte",
+    "Premium Dutch Bros Strawberry Horchata Chai Latte"
+  ],
+  "colors": [
+    "#dba4a0"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy spiced grain tea with strawberry-inspired sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/24"
+    }
+  ],
+  "message": ""
+}

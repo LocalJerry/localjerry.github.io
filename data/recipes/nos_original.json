@@ -1,0 +1,104 @@
+{
+  "id": "nos_original",
+  "name": "NOS Original",
+  "names": [
+    "Unbalanced NOS Original",
+    "NOS Original",
+    "Premium NOS Original"
+  ],
+  "colors": [
+    "#e8b443"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_energy",
+  "groupName": "Commercial Energy Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_energy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright citrus-inspired high-energy blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "redstone",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/25"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/35"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/45"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/24"
+    }
+  ],
+  "message": ""
+}

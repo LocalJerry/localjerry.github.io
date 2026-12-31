@@ -56,7 +56,17 @@
     "requested_cocktails": "Requested Cocktails",
     "regional_craft": "Regional Craft Beers",
     "colorado_breweries": "Colorado Craft Beers",
-    "alaska_breweries": "Alaska Craft Beers"
+    "alaska_breweries": "Alaska Craft Beers",
+    "commercial_na": "Commercial Alcohol-Free Drinks",
+    "commercial_sodas": "Commercial Sodas",
+    "commercial_energy": "Commercial Energy Drinks",
+    "commercial_sports": "Commercial Sports & Electrolyte Drinks",
+    "commercial_teas": "Commercial Teas & Lemonades",
+    "commercial_juices": "Commercial Juices & Fruit Drinks",
+    "commercial_waters": "Flavored & Sparkling Waters",
+    "commercial_dairy": "Commercial Milk & Protein Drinks",
+    "commercial_coffee": "Coffee Shop & Bottled Coffee Drinks",
+    "commercial_restaurant": "Restaurant & Convenience Store Specialties"
   },
   "materialGroups": {}
 }

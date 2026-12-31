@@ -1,0 +1,99 @@
+{
+  "id": "fanta_grape",
+  "name": "Fanta Grape",
+  "names": [
+    "Unbalanced Fanta Grape",
+    "Fanta Grape",
+    "Premium Fanta Grape"
+  ],
+  "colors": [
+    "#7a468f"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Purple grape-style fruit soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/22"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/5"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/7"
+    }
+  ],
+  "message": ""
+}

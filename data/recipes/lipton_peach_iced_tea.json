@@ -1,0 +1,99 @@
+{
+  "id": "lipton_peach_iced_tea",
+  "name": "Lipton Peach Iced Tea",
+  "names": [
+    "Unbalanced Lipton Peach Iced Tea",
+    "Lipton Peach Iced Tea",
+    "Premium Lipton Peach Iced Tea"
+  ],
+  "colors": [
+    "#dc9a5c"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Amber tea with velvety orchard-fruit notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "birch_leaves",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/18"
+    }
+  ],
+  "message": ""
+}

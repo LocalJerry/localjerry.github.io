@@ -1,0 +1,99 @@
+{
+  "id": "gatorade_fruit_punch",
+  "name": "Gatorade Fruit Punch",
+  "names": [
+    "Unbalanced Gatorade Fruit Punch",
+    "Gatorade Fruit Punch",
+    "Premium Gatorade Fruit Punch"
+  ],
+  "colors": [
+    "#e24751"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sports",
+  "groupName": "Commercial Sports & Electrolyte Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sports"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Red fruit punch with a light mineral-style finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "red_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/16"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/29"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

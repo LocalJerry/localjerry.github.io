@@ -1,0 +1,99 @@
+{
+  "id": "electrolit_strawberry_kiwi",
+  "name": "Electrolit Strawberry Kiwi",
+  "names": [
+    "Unbalanced Electrolit Strawberry Kiwi",
+    "Electrolit Strawberry Kiwi",
+    "Premium Electrolit Strawberry Kiwi"
+  ],
+  "colors": [
+    "#c76e77"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sports",
+  "groupName": "Commercial Sports & Electrolyte Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sports"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart strawberry and green-fruit-style sports blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/22"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    }
+  ],
+  "message": ""
+}

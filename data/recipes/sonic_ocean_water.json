@@ -1,0 +1,109 @@
+{
+  "id": "sonic_ocean_water",
+  "name": "SONIC Ocean Water",
+  "names": [
+    "Unbalanced SONIC Ocean Water",
+    "SONIC Ocean Water",
+    "Premium SONIC Ocean Water"
+  ],
+  "colors": [
+    "#3ab8e4"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_restaurant",
+  "groupName": "Restaurant & Convenience Store Specialties",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_restaurant"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Blue coconut-inspired soda with a sparkling ocean hue."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "prismarine_crystals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/16"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/5"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/6"
+    }
+  ],
+  "message": ""
+}

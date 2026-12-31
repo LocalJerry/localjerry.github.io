@@ -1,0 +1,99 @@
+{
+  "id": "mountain_dew_code_red",
+  "name": "Mountain Dew Code Red",
+  "names": [
+    "Unbalanced Mountain Dew Code Red",
+    "Mountain Dew Code Red",
+    "Premium Mountain Dew Code Red"
+  ],
+  "colors": [
+    "#c53a48"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright red berry and citrus-like soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "red_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/12"
+    }
+  ],
+  "message": ""
+}

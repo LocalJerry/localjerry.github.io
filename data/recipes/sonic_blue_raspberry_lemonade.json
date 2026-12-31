@@ -1,0 +1,104 @@
+{
+  "id": "sonic_blue_raspberry_lemonade",
+  "name": "SONIC Blue Raspberry Lemonade",
+  "names": [
+    "Unbalanced SONIC Blue Raspberry Lemonade",
+    "SONIC Blue Raspberry Lemonade",
+    "Premium SONIC Blue Raspberry Lemonade"
+  ],
+  "colors": [
+    "#63b6e8"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_restaurant",
+  "groupName": "Restaurant & Convenience Store Specialties",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_restaurant"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright blue berry and lemonade-inspired drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/22"
+    }
+  ],
+  "message": ""
+}

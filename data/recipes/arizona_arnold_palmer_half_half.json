@@ -1,0 +1,99 @@
+{
+  "id": "arizona_arnold_palmer_half_half",
+  "name": "AriZona Arnold Palmer Half & Half",
+  "names": [
+    "Unbalanced AriZona Arnold Palmer Half & Half",
+    "AriZona Arnold Palmer Half & Half",
+    "Premium AriZona Arnold Palmer Half & Half"
+  ],
+  "colors": [
+    "#e0b36a"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A tangy tea-and-lemonade-inspired blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/22"
+    }
+  ],
+  "message": ""
+}

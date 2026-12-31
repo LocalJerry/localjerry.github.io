@@ -1,0 +1,99 @@
+{
+  "id": "snapple_peach_tea",
+  "name": "Snapple Peach Tea",
+  "names": [
+    "Unbalanced Snapple Peach Tea",
+    "Snapple Peach Tea",
+    "Premium Snapple Peach Tea"
+  ],
+  "colors": [
+    "#dfa36c"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Peach-inspired tea with a juicy orchard finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/18"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,99 @@
+{
+  "id": "dunkin_caramel_craze_signature_latte",
+  "name": "Dunkin' Caramel Craze Signature Latte",
+  "names": [
+    "Unbalanced Dunkin' Caramel Craze Signature Latte",
+    "Dunkin' Caramel Craze Signature Latte",
+    "Premium Dunkin' Caramel Craze Signature Latte"
+  ],
+  "colors": [
+    "#bd8856"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Warm caramel-inspired latte with a sweet creamy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/39"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/22"
+    }
+  ],
+  "message": ""
+}

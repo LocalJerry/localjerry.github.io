@@ -1,0 +1,91 @@
+{
+  "id": "a_w_cream_soda",
+  "name": "A&W Cream Soda",
+  "names": [
+    "Unbalanced A&W Cream Soda",
+    "A&W Cream Soda",
+    "Premium A&W Cream Soda"
+  ],
+  "colors": [
+    "#d4a359"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden creamy soda with soft floral sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/23"
+    }
+  ],
+  "message": ""
+}

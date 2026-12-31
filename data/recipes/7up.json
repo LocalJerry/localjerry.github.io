@@ -1,0 +1,91 @@
+{
+  "id": "7up",
+  "name": "7UP",
+  "names": [
+    "Unbalanced 7UP",
+    "7UP",
+    "Premium 7UP"
+  ],
+  "colors": [
+    "#d7e6a0"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light lemon-lime-inspired soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/24"
+    }
+  ],
+  "message": ""
+}

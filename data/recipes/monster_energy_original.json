@@ -1,0 +1,104 @@
+{
+  "id": "monster_energy_original",
+  "name": "Monster Energy Original",
+  "names": [
+    "Unbalanced Monster Energy Original",
+    "Monster Energy Original",
+    "Premium Monster Energy Original"
+  ],
+  "colors": [
+    "#a2bd36"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_energy",
+  "groupName": "Commercial Energy Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_energy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright green citrus and botanical energy-style blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "slime_ball",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/44"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/23"
+    }
+  ],
+  "message": ""
+}

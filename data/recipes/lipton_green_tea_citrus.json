@@ -1,0 +1,94 @@
+{
+  "id": "lipton_green_tea_citrus",
+  "name": "Lipton Green Tea Citrus",
+  "names": [
+    "Unbalanced Lipton Green Tea Citrus",
+    "Lipton Green Tea Citrus",
+    "Premium Lipton Green Tea Citrus"
+  ],
+  "colors": [
+    "#b1c765"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Gentle green tea with a bright citrus accent."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/24"
+    }
+  ],
+  "message": ""
+}

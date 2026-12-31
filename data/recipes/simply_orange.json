@@ -1,0 +1,86 @@
+{
+  "id": "simply_orange",
+  "name": "Simply Orange",
+  "names": [
+    "Unbalanced Simply Orange",
+    "Simply Orange",
+    "Premium Simply Orange"
+  ],
+  "colors": [
+    "#f4a32e"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_juices",
+  "groupName": "Commercial Juices & Fruit Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_juices"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Orange-inspired juice with a bright golden tint."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sunflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "NIGHT_VISION/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/30"
+    }
+  ],
+  "message": ""
+}

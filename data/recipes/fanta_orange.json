@@ -1,0 +1,94 @@
+{
+  "id": "fanta_orange",
+  "name": "Fanta Orange",
+  "names": [
+    "Unbalanced Fanta Orange",
+    "Fanta Orange",
+    "Premium Fanta Orange"
+  ],
+  "colors": [
+    "#f58d28"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sunny orange-inspired soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/25"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/23"
+    }
+  ],
+  "message": ""
+}

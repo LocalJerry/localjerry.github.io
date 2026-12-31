@@ -1,0 +1,104 @@
+{
+  "id": "starbucks_iced_brown_sugar_oatmilk_shaken_espresso",
+  "name": "Starbucks Iced Brown Sugar Oatmilk Shaken Espresso",
+  "names": [
+    "Unbalanced Starbucks Iced Brown Sugar Oatmilk Shaken Espresso",
+    "Starbucks Iced Brown Sugar Oatmilk Shaken Espresso",
+    "Premium Starbucks Iced Brown Sugar Oatmilk Shaken Espresso"
+  ],
+  "colors": [
+    "#c19268"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Roasted coffee-inspired drink with brown sugar and grain milk character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/22"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/31"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/40"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/23"
+    }
+  ],
+  "message": ""
+}

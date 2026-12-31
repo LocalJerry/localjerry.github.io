@@ -1,0 +1,104 @@
+{
+  "id": "barqs_root_beer",
+  "name": "Barq's Root Beer",
+  "names": [
+    "Unbalanced Barq's Root Beer",
+    "Barq's Root Beer",
+    "Premium Barq's Root Beer"
+  ],
+  "colors": [
+    "#533428"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark earthy root soda with a sharper bite."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/31"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/17"
+    }
+  ],
+  "message": ""
+}

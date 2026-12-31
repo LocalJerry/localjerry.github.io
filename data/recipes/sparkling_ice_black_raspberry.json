@@ -1,0 +1,99 @@
+{
+  "id": "sparkling_ice_black_raspberry",
+  "name": "Sparkling Ice Black Raspberry",
+  "names": [
+    "Unbalanced Sparkling Ice Black Raspberry",
+    "Sparkling Ice Black Raspberry",
+    "Premium Sparkling Ice Black Raspberry"
+  ],
+  "colors": [
+    "#9c4d9b"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_waters",
+  "groupName": "Flavored & Sparkling Waters",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_waters"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart dark-berry sparkling drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/11"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/17"
+    }
+  ],
+  "message": ""
+}

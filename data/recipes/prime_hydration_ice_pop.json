@@ -1,0 +1,104 @@
+{
+  "id": "prime_hydration_ice_pop",
+  "name": "PRIME Hydration Ice Pop",
+  "names": [
+    "Unbalanced PRIME Hydration Ice Pop",
+    "PRIME Hydration Ice Pop",
+    "Premium PRIME Hydration Ice Pop"
+  ],
+  "colors": [
+    "#94c8ee"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sports",
+  "groupName": "Commercial Sports & Electrolyte Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sports"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Cool red-white-blue ice-pop-inspired drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/25"
+    },
+    {
+      "quality": 2,
+      "value": "FIRE_RESISTANCE/0/7"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/32"
+    },
+    {
+      "quality": 3,
+      "value": "FIRE_RESISTANCE/0/9"
+    }
+  ],
+  "message": ""
+}

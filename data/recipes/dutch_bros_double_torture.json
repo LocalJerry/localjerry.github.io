@@ -1,0 +1,104 @@
+{
+  "id": "dutch_bros_double_torture",
+  "name": "Dutch Bros Double Torture",
+  "names": [
+    "Unbalanced Dutch Bros Double Torture",
+    "Dutch Bros Double Torture",
+    "Premium Dutch Bros Double Torture"
+  ],
+  "colors": [
+    "#78513d"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Extra-bold chocolate and vanilla-inspired iced coffee."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/21"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/44"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/27"
+    }
+  ],
+  "message": ""
+}

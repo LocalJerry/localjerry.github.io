@@ -1,0 +1,99 @@
+{
+  "id": "starbucks_bottled_vanilla_frappuccino",
+  "name": "Starbucks Bottled Vanilla Frappuccino",
+  "names": [
+    "Unbalanced Starbucks Bottled Vanilla Frappuccino",
+    "Starbucks Bottled Vanilla Frappuccino",
+    "Premium Starbucks Bottled Vanilla Frappuccino"
+  ],
+  "colors": [
+    "#d0a47a"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bottled vanilla-inspired creamy coffee."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/18"
+    }
+  ],
+  "message": ""
+}

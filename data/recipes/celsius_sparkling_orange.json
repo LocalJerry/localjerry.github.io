@@ -1,0 +1,99 @@
+{
+  "id": "celsius_sparkling_orange",
+  "name": "CELSIUS Sparkling Orange",
+  "names": [
+    "Unbalanced CELSIUS Sparkling Orange",
+    "CELSIUS Sparkling Orange",
+    "Premium CELSIUS Sparkling Orange"
+  ],
+  "colors": [
+    "#f2a34d"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_energy",
+  "groupName": "Commercial Energy Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_energy"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright orange-inspired sparkling energy blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/38"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/18"
+    }
+  ],
+  "message": ""
+}

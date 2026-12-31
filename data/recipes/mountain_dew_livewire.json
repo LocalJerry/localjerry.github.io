@@ -1,0 +1,94 @@
+{
+  "id": "mountain_dew_livewire",
+  "name": "Mountain Dew LiveWire",
+  "names": [
+    "Unbalanced Mountain Dew LiveWire",
+    "Mountain Dew LiveWire",
+    "Premium Mountain Dew LiveWire"
+  ],
+  "colors": [
+    "#ef8b2b"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_sodas",
+  "groupName": "Commercial Sodas",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_sodas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Vibrant orange-inspired soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/25"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/32"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/25"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,86 @@
+{
+  "id": "gold_peak_unsweetened_tea",
+  "name": "Gold Peak Unsweetened Tea",
+  "names": [
+    "Unbalanced Gold Peak Unsweetened Tea",
+    "Gold Peak Unsweetened Tea",
+    "Premium Gold Peak Unsweetened Tea"
+  ],
+  "colors": [
+    "#835c38"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_teas",
+  "groupName": "Commercial Teas & Lemonades",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_teas"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Full-bodied amber tea with a dry botanical finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "birch_leaves",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/11"
+    }
+  ],
+  "message": ""
+}

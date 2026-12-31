@@ -1,0 +1,94 @@
+{
+  "id": "sparkling_ice_orange_mango",
+  "name": "Sparkling Ice Orange Mango",
+  "names": [
+    "Unbalanced Sparkling Ice Orange Mango",
+    "Sparkling Ice Orange Mango",
+    "Premium Sparkling Ice Orange Mango"
+  ],
+  "colors": [
+    "#efa75d"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_waters",
+  "groupName": "Flavored & Sparkling Waters",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_waters"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden tropical sparkling drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sunflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/11"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/25"
+    }
+  ],
+  "message": ""
+}

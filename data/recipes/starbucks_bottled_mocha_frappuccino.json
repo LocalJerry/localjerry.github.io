@@ -1,0 +1,99 @@
+{
+  "id": "starbucks_bottled_mocha_frappuccino",
+  "name": "Starbucks Bottled Mocha Frappuccino",
+  "names": [
+    "Unbalanced Starbucks Bottled Mocha Frappuccino",
+    "Starbucks Bottled Mocha Frappuccino",
+    "Premium Starbucks Bottled Mocha Frappuccino"
+  ],
+  "colors": [
+    "#805741"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bottled creamy chocolate coffee-inspired drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/18"
+    }
+  ],
+  "message": ""
+}

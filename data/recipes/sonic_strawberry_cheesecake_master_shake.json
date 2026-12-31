@@ -1,0 +1,104 @@
+{
+  "id": "sonic_strawberry_cheesecake_master_shake",
+  "name": "SONIC Strawberry Cheesecake Master Shake",
+  "names": [
+    "Unbalanced SONIC Strawberry Cheesecake Master Shake",
+    "SONIC Strawberry Cheesecake Master Shake",
+    "Premium SONIC Strawberry Cheesecake Master Shake"
+  ],
+  "colors": [
+    "#dca2a8"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_restaurant",
+  "groupName": "Restaurant & Convenience Store Specialties",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_restaurant"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich strawberry cheesecake-inspired frozen shake."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "cake",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

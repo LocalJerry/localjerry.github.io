@@ -1,0 +1,104 @@
+{
+  "id": "core_power_vanilla",
+  "name": "Core Power Vanilla",
+  "names": [
+    "Unbalanced Core Power Vanilla",
+    "Core Power Vanilla",
+    "Premium Core Power Vanilla"
+  ],
+  "colors": [
+    "#e8d2a4"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_dairy",
+  "groupName": "Commercial Milk & Protein Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_dairy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy vanilla-inspired protein drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/32"
+    },
+    {
+      "quality": 2,
+      "value": "STRENGTH/0/5"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/41"
+    },
+    {
+      "quality": 3,
+      "value": "STRENGTH/0/7"
+    }
+  ],
+  "message": ""
+}

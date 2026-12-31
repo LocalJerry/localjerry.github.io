@@ -1,0 +1,99 @@
+{
+  "id": "dunkin_frozen_chocolate",
+  "name": "Dunkin' Frozen Chocolate",
+  "names": [
+    "Unbalanced Dunkin' Frozen Chocolate",
+    "Dunkin' Frozen Chocolate",
+    "Premium Dunkin' Frozen Chocolate"
+  ],
+  "colors": [
+    "#825b4c"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Frosty creamy cocoa-inspired drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "cookie",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/30"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/15"
+    }
+  ],
+  "message": ""
+}

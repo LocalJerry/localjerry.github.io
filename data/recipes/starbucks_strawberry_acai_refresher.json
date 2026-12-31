@@ -1,0 +1,99 @@
+{
+  "id": "starbucks_strawberry_acai_refresher",
+  "name": "Starbucks Strawberry Açaí Refresher",
+  "names": [
+    "Unbalanced Starbucks Strawberry Açaí Refresher",
+    "Starbucks Strawberry Açaí Refresher",
+    "Premium Starbucks Strawberry Açaí Refresher"
+  ],
+  "colors": [
+    "#dd637b"
+  ],
+  "category": "non_alcoholic",
+  "group": "commercial_coffee",
+  "groupName": "Coffee Shop & Bottled Coffee Drinks",
+  "pathGroups": [
+    "commercial_na",
+    "commercial_coffee"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright strawberry and dark-fruit-inspired refresher."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/31"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    }
+  ],
+  "message": ""
+}
