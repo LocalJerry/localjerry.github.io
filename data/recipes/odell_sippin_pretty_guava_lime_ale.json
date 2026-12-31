@@ -1,0 +1,83 @@
+{
+  "id": "odell_sippin_pretty_guava_lime_ale",
+  "name": "Odell Sippin' Pretty Guava Lime Ale",
+  "names": [
+    "Cloudy Odell Sippin' Pretty Guava Lime Ale",
+    "Odell Sippin' Pretty Guava Lime Ale",
+    "Fine Odell Sippin' Pretty Guava Lime Ale"
+  ],
+  "colors": [
+    "#dc9b78"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A tart fruit ale with a citrus-like finish and a hint of brine."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

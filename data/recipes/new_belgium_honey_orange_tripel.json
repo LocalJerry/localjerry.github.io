@@ -1,0 +1,83 @@
+{
+  "id": "new_belgium_honey_orange_tripel",
+  "name": "New Belgium Honey Orange Tripel",
+  "names": [
+    "Cloudy New Belgium Honey Orange Tripel",
+    "New Belgium Honey Orange Tripel",
+    "Fine New Belgium Honey Orange Tripel"
+  ],
+  "colors": [
+    "#e5a840"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich honeyed golden ale with an orange-like floral finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,83 @@
+{
+  "id": "denali_chuli_stout",
+  "name": "Denali Chuli Stout",
+  "names": [
+    "Cloudy Denali Chuli Stout",
+    "Denali Chuli Stout",
+    "Fine Denali Chuli Stout"
+  ],
+  "colors": [
+    "#35241e"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark smooth stout with a rounded roasted grain character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

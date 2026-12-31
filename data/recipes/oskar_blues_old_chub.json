@@ -1,0 +1,88 @@
+{
+  "id": "oskar_blues_old_chub",
+  "name": "Oskar Blues Old Chub",
+  "names": [
+    "Cloudy Oskar Blues Old Chub",
+    "Oskar Blues Old Chub",
+    "Fine Oskar Blues Old Chub"
+  ],
+  "colors": [
+    "#64351f"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A robust Scotch ale with caramel-like, lightly smoky malt."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8,
+    "toxins": "5/3/2"
+  },
+  "effects": [],
+  "message": ""
+}

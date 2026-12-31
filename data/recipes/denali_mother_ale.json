@@ -1,0 +1,83 @@
+{
+  "id": "denali_mother_ale",
+  "name": "Denali Mother Ale",
+  "names": [
+    "Cloudy Denali Mother Ale",
+    "Denali Mother Ale",
+    "Fine Denali Mother Ale"
+  ],
+  "colors": [
+    "#e6bf64"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Balanced golden ale with smooth grain and floral sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

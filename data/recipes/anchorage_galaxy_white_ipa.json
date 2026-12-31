@@ -1,0 +1,88 @@
+{
+  "id": "anchorage_galaxy_white_ipa",
+  "name": "Anchorage Galaxy White IPA",
+  "names": [
+    "Cloudy Anchorage Galaxy White IPA",
+    "Anchorage Galaxy White IPA",
+    "Fine Anchorage Galaxy White IPA"
+  ],
+  "colors": [
+    "#edc164"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Pale wheat IPA with citrus-like floral spice and an oak finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 7,
+    "toxins": "4/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

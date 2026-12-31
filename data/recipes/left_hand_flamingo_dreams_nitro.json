@@ -1,0 +1,83 @@
+{
+  "id": "left_hand_flamingo_dreams_nitro",
+  "name": "Left Hand Flamingo Dreams Nitro",
+  "names": [
+    "Cloudy Left Hand Flamingo Dreams Nitro",
+    "Left Hand Flamingo Dreams Nitro",
+    "Fine Left Hand Flamingo Dreams Nitro"
+  ],
+  "colors": [
+    "#d981ab"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A pink, berry-accented blonde ale with a creamy-style finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

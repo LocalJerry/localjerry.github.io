@@ -1,0 +1,88 @@
+{
+  "id": "avery_maharaja_ipa",
+  "name": "Avery Maharaja IPA",
+  "names": [
+    "Cloudy Avery Maharaja IPA",
+    "Avery Maharaja IPA",
+    "Fine Avery Maharaja IPA"
+  ],
+  "colors": [
+    "#cd8734"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Intense imperial IPA with resinous herbs and rounded malt."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "spruce_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "acacia"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,88 @@
+{
+  "id": "kenai_river_gummi_bear_beer",
+  "name": "Kenai River Gummi Bear Beer",
+  "names": [
+    "Cloudy Kenai River Gummi Bear Beer",
+    "Kenai River Gummi Bear Beer",
+    "Fine Kenai River Gummi Bear Beer"
+  ],
+  "colors": [
+    "#e0a669"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Strong golden tripel with a playful mixed-fruit candy character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 9,
+    "toxins": "5/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

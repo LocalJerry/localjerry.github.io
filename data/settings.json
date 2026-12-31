@@ -53,7 +53,10 @@
     "hard_ciders": "Commercial Hard Ciders",
     "flavored_malt": "Flavored Malt Beverages",
     "ready_to_drink": "Ready-to-Drink Cocktails",
-    "requested_cocktails": "Requested Cocktails"
+    "requested_cocktails": "Requested Cocktails",
+    "regional_craft": "Regional Craft Beers",
+    "colorado_breweries": "Colorado Craft Beers",
+    "alaska_breweries": "Alaska Craft Beers"
   },
   "materialGroups": {}
 }

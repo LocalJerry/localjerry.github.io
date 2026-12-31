@@ -1,0 +1,83 @@
+{
+  "id": "avery_ellies_brown_ale",
+  "name": "Avery Ellie's Brown Ale",
+  "names": [
+    "Cloudy Avery Ellie's Brown Ale",
+    "Avery Ellie's Brown Ale",
+    "Fine Avery Ellie's Brown Ale"
+  ],
+  "colors": [
+    "#80472b"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mellow brown ale with cocoa, toasted grain and nut-like notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

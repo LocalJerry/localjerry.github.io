@@ -1,0 +1,83 @@
+{
+  "id": "alaskan_amber",
+  "name": "Alaskan Amber",
+  "names": [
+    "Cloudy Alaskan Amber",
+    "Alaskan Amber",
+    "Fine Alaskan Amber"
+  ],
+  "colors": [
+    "#ba793c"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rounded copper-colored alt-style ale with gentle herbal balance."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

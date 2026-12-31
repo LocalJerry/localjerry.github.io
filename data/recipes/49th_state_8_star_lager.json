@@ -1,0 +1,83 @@
+{
+  "id": "49th_state_8_star_lager",
+  "name": "49th State 8 Star Lager",
+  "names": [
+    "Cloudy 49th State 8 Star Lager",
+    "49th State 8 Star Lager",
+    "Fine 49th State 8 Star Lager"
+  ],
+  "colors": [
+    "#efd07c"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Frontier-style golden lager with bready malt and a cool finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "oxeye_daisy",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

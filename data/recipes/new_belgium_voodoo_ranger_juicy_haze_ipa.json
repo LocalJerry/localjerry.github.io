@@ -1,0 +1,83 @@
+{
+  "id": "new_belgium_voodoo_ranger_juicy_haze_ipa",
+  "name": "New Belgium Voodoo Ranger Juicy Haze IPA",
+  "names": [
+    "Cloudy New Belgium Voodoo Ranger Juicy Haze IPA",
+    "New Belgium Voodoo Ranger Juicy Haze IPA",
+    "Fine New Belgium Voodoo Ranger Juicy Haze IPA"
+  ],
+  "colors": [
+    "#e8ad47"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Hazy golden malt with a smooth tropical and citrus-like finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "acacia"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8,
+    "toxins": "5/3/2"
+  },
+  "effects": [],
+  "message": ""
+}

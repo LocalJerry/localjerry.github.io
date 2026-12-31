@@ -1,0 +1,83 @@
+{
+  "id": "new_belgium_1554",
+  "name": "New Belgium 1554",
+  "names": [
+    "Cloudy New Belgium 1554",
+    "New Belgium 1554",
+    "Fine New Belgium 1554"
+  ],
+  "colors": [
+    "#4c2b23"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark toasted malt with a light cocoa and earthy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dead_bush",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

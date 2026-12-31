@@ -1,0 +1,83 @@
+{
+  "id": "odell_drumroll_hazy_pale_ale",
+  "name": "Odell Drumroll Hazy Pale Ale",
+  "names": [
+    "Cloudy Odell Drumroll Hazy Pale Ale",
+    "Odell Drumroll Hazy Pale Ale",
+    "Fine Odell Drumroll Hazy Pale Ale"
+  ],
+  "colors": [
+    "#e6bc5c"
+  ],
+  "category": "alcoholic",
+  "group": "colorado_breweries",
+  "groupName": "Colorado Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "colorado_breweries"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Hazy pale malt with a soft, citrus-like fruit character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "acacia"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

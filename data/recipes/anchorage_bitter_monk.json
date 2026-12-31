@@ -1,0 +1,88 @@
+{
+  "id": "anchorage_bitter_monk",
+  "name": "Anchorage Bitter Monk",
+  "names": [
+    "Cloudy Anchorage Bitter Monk",
+    "Anchorage Bitter Monk",
+    "Fine Anchorage Bitter Monk"
+  ],
+  "colors": [
+    "#d08b38"
+  ],
+  "category": "alcoholic",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
+  "pathGroups": [
+    "regional_craft",
+    "alaska_breweries"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold Belgian-style double IPA with fruity malt and intense bitterness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 11
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "spruce_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 9,
+    "toxins": "5/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

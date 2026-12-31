@@ -1,26 +1,26 @@
 {
-  "id": "bud_light",
-  "name": "Bud Light",
+  "id": "denali_twister_creek_ipa",
+  "name": "Denali Twister Creek IPA",
   "names": [
-    "Cloudy Bud Light",
-    "Bud Light",
-    "Fine Bud Light"
+    "Cloudy Denali Twister Creek IPA",
+    "Denali Twister Creek IPA",
+    "Fine Denali Twister Creek IPA"
   ],
   "colors": [
-    "#f5e6aa"
+    "#cc9441"
   ],
   "category": "alcoholic",
-  "group": "mainstream_beers",
-  "groupName": "Mainstream Beers",
+  "group": "alaska_breweries",
+  "groupName": "Alaska Craft Beers",
   "pathGroups": [
-    "commercial",
-    "mainstream_beers"
+    "regional_craft",
+    "alaska_breweries"
   ],
-  "difficulty": 2,
+  "difficulty": 5,
   "lore": [
     {
       "quality": 0,
-      "value": "Light-bodied grain and a clean finish."
+      "value": "Full malt with a bold, green herbal hop character."
     },
     {
       "quality": 1,
@@ -38,40 +38,45 @@
   "steps": [
     {
       "type": "cook",
-      "time": 5,
+      "time": 10,
       "cauldron": "water",
       "ingredients": [
         {
           "kind": "item",
           "key": "wheat",
-          "quantity": 3
+          "quantity": 10
         },
         {
           "kind": "item",
-          "key": "wheat_seeds",
-          "quantity": 3
+          "key": "fern",
+          "quantity": 5
         },
         {
           "kind": "item",
-          "key": "sugar",
-          "quantity": 1
+          "key": "spruce_leaves",
+          "quantity": 2
         },
         {
           "kind": "item",
-          "key": "ice",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
           "quantity": 1
         }
       ]
     },
     {
       "type": "age",
-      "years": 1,
-      "barrel": "birch"
+      "years": 4,
+      "barrel": "spruce"
     }
   ],
   "modifiers": {
-    "alcohol": 4,
-    "toxins": "2/1/1"
+    "alcohol": 7,
+    "toxins": "4/3/1"
   },
   "effects": [],
   "message": ""
