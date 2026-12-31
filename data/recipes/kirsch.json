@@ -1,0 +1,66 @@
+{
+  "id": "kirsch",
+  "name": "Kirsch",
+  "names": [
+    "Rough Kirsch",
+    "Kirsch",
+    "Fine Kirsch"
+  ],
+  "colors": [
+    "#f3e8df"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dry cherry-inspired fruit spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

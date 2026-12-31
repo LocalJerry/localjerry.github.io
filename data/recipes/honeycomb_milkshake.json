@@ -1,0 +1,85 @@
+{
+  "id": "honeycomb_milkshake",
+  "name": "Honeycomb Milkshake",
+  "names": [
+    "Unbalanced Honeycomb Milkshake",
+    "Honeycomb Milkshake",
+    "Premium Honeycomb Milkshake"
+  ],
+  "colors": [
+    "#e5c17a"
+  ],
+  "category": "non_alcoholic",
+  "group": "dessert_drinks",
+  "groupName": "Dessert Drinks",
+  "pathGroups": [
+    "dessert_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Frozen honey-flavored cream."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "snowball",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/16"
+    }
+  ],
+  "message": ""
+}

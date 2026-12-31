@@ -1,0 +1,88 @@
+{
+  "id": "blue_badger_ale",
+  "name": "Blue Badger Ale",
+  "names": [
+    "Cloudy Blue Badger Ale",
+    "Blue Badger Ale",
+    "Exquisite Blue Badger Ale"
+  ],
+  "colors": [
+    "#438de0"
+  ],
+  "category": "alcoholic",
+  "group": "custom",
+  "groupName": "Custom Drinks",
+  "pathGroups": [
+    "custom"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Orchard fruit, tart berries and a jewel-blue hue."
+    },
+    {
+      "quality": 1,
+      "value": "A cloudy ale with an uneven finish."
+    },
+    {
+      "quality": 2,
+      "value": "A balanced, sweet and tart ale."
+    },
+    {
+      "quality": 3,
+      "value": "Brilliantly blue with a refined, crisp finish."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "brew",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "diamond",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 1
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 7,
+    "toxins": "5/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

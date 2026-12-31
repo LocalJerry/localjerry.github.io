@@ -1,0 +1,67 @@
+{
+  "id": "riesling",
+  "name": "Riesling",
+  "names": [
+    "Rough Riesling",
+    "Riesling",
+    "Fine Riesling"
+  ],
+  "colors": [
+    "#f0d88a"
+  ],
+  "category": "alcoholic",
+  "group": "wine",
+  "groupName": "Wine",
+  "pathGroups": [
+    "wine"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Aromatic golden fruit and light sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

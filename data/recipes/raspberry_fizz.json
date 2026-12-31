@@ -1,0 +1,98 @@
+{
+  "id": "raspberry_fizz",
+  "name": "Raspberry Fizz",
+  "names": [
+    "Unbalanced Raspberry Fizz",
+    "Raspberry Fizz",
+    "Premium Raspberry Fizz"
+  ],
+  "colors": [
+    "#e48ca7"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light sparkling-style red fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/32"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/42"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/15"
+    }
+  ],
+  "message": ""
+}

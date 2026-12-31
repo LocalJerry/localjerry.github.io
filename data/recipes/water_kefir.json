@@ -1,0 +1,93 @@
+{
+  "id": "water_kefir",
+  "name": "Water Kefir",
+  "names": [
+    "Unbalanced Water Kefir",
+    "Water Kefir",
+    "Premium Water Kefir"
+  ],
+  "colors": [
+    "#d3a5a3"
+  ],
+  "category": "non_alcoholic",
+  "group": "fermented_drinks",
+  "groupName": "Alcohol-Free Fermented Drinks",
+  "pathGroups": [
+    "fermented_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light tangy fruit and cane."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/24"
+    }
+  ],
+  "message": ""
+}

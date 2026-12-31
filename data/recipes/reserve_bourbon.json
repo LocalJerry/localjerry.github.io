@@ -1,0 +1,81 @@
+{
+  "id": "reserve_bourbon",
+  "name": "Reserve Bourbon",
+  "names": [
+    "Rough Reserve Bourbon",
+    "Reserve Bourbon",
+    "Exceptional Reserve Bourbon"
+  ],
+  "colors": [
+    "#b27736"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Luxurious toasted grain and oak."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 16
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 16,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 30,
+    "toxins": "18/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,72 @@
+{
+  "id": "chenin_blanc",
+  "name": "Chenin Blanc",
+  "names": [
+    "Rough Chenin Blanc",
+    "Chenin Blanc",
+    "Fine Chenin Blanc"
+  ],
+  "colors": [
+    "#e7d09b"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rounded golden orchard fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12,
+    "toxins": "7/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

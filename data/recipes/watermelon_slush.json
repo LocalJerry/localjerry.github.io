@@ -1,0 +1,75 @@
+{
+  "id": "watermelon_slush",
+  "name": "Watermelon Slush",
+  "names": [
+    "Unbalanced Watermelon Slush",
+    "Watermelon Slush",
+    "Premium Watermelon Slush"
+  ],
+  "colors": [
+    "#e6818d"
+  ],
+  "category": "non_alcoholic",
+  "group": "smoothie",
+  "groupName": "Smoothies & Slushes",
+  "pathGroups": [
+    "smoothie"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light frozen melon refreshment."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/23"
+    }
+  ],
+  "message": ""
+}

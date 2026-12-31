@@ -1,0 +1,85 @@
+{
+  "id": "pufferfish_punch",
+  "name": "Pufferfish Punch",
+  "names": [
+    "Fishy Punch",
+    "Pufferfish Punch",
+    "Sailors Punch"
+  ],
+  "colors": [
+    "#ffd700"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Smells a bit fishy"
+    },
+    {
+      "quality": 1,
+      "value": "You hope it's not poisonous"
+    },
+    {
+      "quality": 3,
+      "value": "A punch which reminds you"
+    },
+    {
+      "quality": 3,
+      "value": "of the sea"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "pufferfish",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "kelp",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15.0,
+    "toxins": "10.0/7.5/3.8"
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "poison/0-1/20-40"
+    },
+    {
+      "quality": 0,
+      "value": "dolphins_grace/1/200-420"
+    },
+    {
+      "quality": 0,
+      "value": "conduit_power/1/200-420"
+    }
+  ],
+  "message": ""
+}

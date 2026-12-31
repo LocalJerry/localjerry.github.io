@@ -1,0 +1,87 @@
+{
+  "id": "hemingway_daiquiri",
+  "name": "Hemingway Daiquiri",
+  "names": [
+    "Unbalanced Hemingway Daiquiri",
+    "Hemingway Daiquiri",
+    "Fine Hemingway Daiquiri"
+  ],
+  "colors": [
+    "#e5c4a0"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_cocktails",
+  "groupName": "Specialty Cocktails",
+  "pathGroups": [
+    "specialty_cocktails"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart tropical fruit and clean cane."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

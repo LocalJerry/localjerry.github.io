@@ -1,0 +1,85 @@
+{
+  "id": "brownie_milkshake",
+  "name": "Brownie Milkshake",
+  "names": [
+    "Unbalanced Brownie Milkshake",
+    "Brownie Milkshake",
+    "Premium Brownie Milkshake"
+  ],
+  "colors": [
+    "#8a5841"
+  ],
+  "category": "non_alcoholic",
+  "group": "dessert_drinks",
+  "groupName": "Dessert Drinks",
+  "pathGroups": [
+    "dessert_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Thick chocolate-like dessert."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "cookie",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/26"
+    }
+  ],
+  "message": ""
+}

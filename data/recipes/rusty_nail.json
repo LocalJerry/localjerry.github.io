@@ -1,0 +1,77 @@
+{
+  "id": "rusty_nail",
+  "name": "Rusty Nail",
+  "names": [
+    "Unbalanced Rusty Nail",
+    "Rusty Nail",
+    "Fine Rusty Nail"
+  ],
+  "colors": [
+    "#b97b38"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_cocktails",
+  "groupName": "Specialty Cocktails",
+  "pathGroups": [
+    "specialty_cocktails"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Smoky malt and aromatic honey."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

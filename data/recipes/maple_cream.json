@@ -1,0 +1,80 @@
+{
+  "id": "maple_cream",
+  "name": "Maple Cream",
+  "names": [
+    "Weak Maple Cream",
+    "Maple Cream",
+    "Premium Maple Cream"
+  ],
+  "colors": [
+    "#ead0a7"
+  ],
+  "category": "non_alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mellow woodland sweetness and cream."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "oak_sapling",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/24"
+    }
+  ],
+  "message": ""
+}

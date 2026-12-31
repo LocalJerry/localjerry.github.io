@@ -1,0 +1,72 @@
+{
+  "id": "mexican_vienna_lager",
+  "name": "Mexican Vienna Lager",
+  "names": [
+    "Rough Mexican Vienna Lager",
+    "Mexican Vienna Lager",
+    "Fine Mexican Vienna Lager"
+  ],
+  "colors": [
+    "#c88c42"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mellow toasted malt and bright accents."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

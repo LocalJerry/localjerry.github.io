@@ -1,0 +1,58 @@
+{
+  "id": "red_sangria",
+  "name": "Red Sangria",
+  "names": [
+    "Red Sangria"
+  ],
+  "colors": [
+    "#4a0408"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 5,
+  "lore": [],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "copper"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "12/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

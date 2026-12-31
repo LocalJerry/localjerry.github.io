@@ -1,0 +1,53 @@
+{
+  "id": "apple_juice",
+  "name": "Apple Juice",
+  "names": [
+    "Apple Juice"
+  ],
+  "colors": [
+    "#af2a2d"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 1,
+  "lore": [],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/5"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

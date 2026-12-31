@@ -1,0 +1,75 @@
+{
+  "id": "hong_kong_milk_tea",
+  "name": "Hong Kong Milk Tea",
+  "names": [
+    "Weak Hong Kong Milk Tea",
+    "Hong Kong Milk Tea",
+    "Premium Hong Kong Milk Tea"
+  ],
+  "colors": [
+    "#bd8d64"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Strong black tea and a creamy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    }
+  ],
+  "message": ""
+}

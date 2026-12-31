@@ -1,0 +1,88 @@
+{
+  "id": "mocha",
+  "name": "Mocha",
+  "names": [
+    "Weak Mocha",
+    "Mocha",
+    "Premium Mocha"
+  ],
+  "colors": [
+    "#86553d"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Chocolate-like richness and creamy roast."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/16"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/24"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/7"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/32"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/9"
+    }
+  ],
+  "message": ""
+}

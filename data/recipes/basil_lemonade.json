@@ -1,0 +1,98 @@
+{
+  "id": "basil_lemonade",
+  "name": "Basil Lemonade",
+  "names": [
+    "Unbalanced Basil Lemonade",
+    "Basil Lemonade",
+    "Premium Basil Lemonade"
+  ],
+  "colors": [
+    "#d5e0a1"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fresh green botanical and tart fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/8"
+    }
+  ],
+  "message": ""
+}

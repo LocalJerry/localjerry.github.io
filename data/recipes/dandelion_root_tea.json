@@ -1,0 +1,80 @@
+{
+  "id": "dandelion_root_tea",
+  "name": "Dandelion Root Tea",
+  "names": [
+    "Weak Dandelion Root Tea",
+    "Dandelion Root Tea",
+    "Premium Dandelion Root Tea"
+  ],
+  "colors": [
+    "#b7a05d"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Earthy root-inspired roasted infusion."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/16"
+    }
+  ],
+  "message": ""
+}

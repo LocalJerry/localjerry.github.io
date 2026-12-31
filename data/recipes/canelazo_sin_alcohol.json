@@ -1,0 +1,93 @@
+{
+  "id": "canelazo_sin_alcohol",
+  "name": "Canelazo Sin Alcohol",
+  "names": [
+    "Unbalanced Canelazo Sin Alcohol",
+    "Canelazo Sin Alcohol",
+    "Premium Canelazo Sin Alcohol"
+  ],
+  "colors": [
+    "#dcaa65"
+  ],
+  "category": "non_alcoholic",
+  "group": "international_drinks",
+  "groupName": "International Alcohol-Free Drinks",
+  "pathGroups": [
+    "international_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Warming golden fruit and spice-like notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "RESISTANCE/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "RESISTANCE/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "RESISTANCE/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

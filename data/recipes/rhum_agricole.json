@@ -1,0 +1,72 @@
+{
+  "id": "rhum_agricole",
+  "name": "Rhum Agricole",
+  "names": [
+    "Rough Rhum Agricole",
+    "Rhum Agricole",
+    "Fine Rhum Agricole"
+  ],
+  "colors": [
+    "#e5ddb5"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fresh grassy sugarcane character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 15
+        },
+        {
+          "kind": "item",
+          "key": "short_grass",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,72 @@
+{
+  "id": "english_brown_ale",
+  "name": "English Brown Ale",
+  "names": [
+    "Rough English Brown Ale",
+    "English Brown Ale",
+    "Fine English Brown Ale"
+  ],
+  "colors": [
+    "#8e573d"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Nut-like roasted notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,98 @@
+{
+  "id": "frosted_cranberry_sparkler",
+  "name": "Frosted Cranberry Sparkler",
+  "names": [
+    "Unbalanced Frosted Cranberry Sparkler",
+    "Frosted Cranberry Sparkler",
+    "Premium Frosted Cranberry Sparkler"
+  ],
+  "colors": [
+    "#cf6e85"
+  ],
+  "category": "non_alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Frozen ruby fruit and a crisp finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "snowball",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/20"
+    }
+  ],
+  "message": ""
+}

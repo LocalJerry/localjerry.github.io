@@ -1,0 +1,88 @@
+{
+  "id": "hangover_detox",
+  "name": "Hangover detox",
+  "names": [
+    "Hangover detox"
+  ],
+  "colors": [
+    "#32cd32"
+  ],
+  "category": "non_alcoholic",
+  "group": "non_alcoholic",
+  "groupName": "Non-Alcoholic",
+  "pathGroups": [
+    "non_alcoholic"
+  ],
+  "difficulty": 8,
+  "lore": [],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "default",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "melon",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cooked_rabbit",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "golden_carrot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cake",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "hangover": -20,
+    "toxins": -10
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/1/15"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "SATURATION/0/1"
+    }
+  ],
+  "message": ""
+}

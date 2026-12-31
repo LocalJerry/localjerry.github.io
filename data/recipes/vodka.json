@@ -1,0 +1,54 @@
+{
+  "id": "vodka",
+  "name": "Vodka",
+  "names": [
+    "Lousy Vodka",
+    "Vodka",
+    "Russian Vodka"
+  ],
+  "colors": [
+    "#f5f5dc"
+  ],
+  "category": "alcoholic",
+  "group": "vodka",
+  "groupName": "Vodka",
+  "pathGroups": [
+    "liquor",
+    "vodka"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Made by someone that already"
+    },
+    {
+      "quality": 1,
+      "value": "had too much vodka"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": "17/20/23",
+    "toxins": "11.3/10.0/5.8"
+  },
+  "effects": [],
+  "message": ""
+}

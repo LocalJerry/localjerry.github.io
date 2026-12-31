@@ -1,0 +1,570 @@
+{
+  "small_barrel": {
+    "width": 2,
+    "height": 2,
+    "length": 2,
+    "blocks": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "east",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "west",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "east",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 1,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "west",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "east",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "west",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 1,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "east",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 1,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "west",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      }
+    ],
+    "inventorySize": 9,
+    "materials": {
+      "oak_stairs": 8
+    },
+    "preview": "assets/images/small_barrel.png"
+  },
+  "large_barrel": {
+    "width": 5,
+    "height": 3,
+    "length": 3,
+    "blocks": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "z": 1,
+        "material": "oak_fence",
+        "state": {
+          "east": "false",
+          "north": "false",
+          "south": "false",
+          "waterlogged": "false",
+          "west": "true"
+        }
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "top",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 0,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 0,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "z": 0,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "z": 0,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 2,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "z": 2,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "z": 2,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "z": 2,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "z": 0,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "south",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "z": 1,
+        "material": "oak_planks",
+        "state": {}
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "z": 2,
+        "material": "oak_stairs",
+        "state": {
+          "facing": "north",
+          "half": "bottom",
+          "shape": "straight",
+          "waterlogged": "false"
+        }
+      }
+    ],
+    "inventorySize": 27,
+    "materials": {
+      "oak_stairs": 16,
+      "oak_planks": 18,
+      "oak_fence": 1
+    },
+    "preview": "assets/images/large_barrel.png"
+  },
+  "bamboo_distillery": {
+    "width": 1,
+    "height": 3,
+    "length": 2,
+    "blocks": [
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "material": "decorated_pot",
+        "state": {
+          "cracked": "false",
+          "facing": "east",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "material": "decorated_pot",
+        "state": {
+          "cracked": "false",
+          "facing": "east",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 0,
+        "material": "decorated_pot",
+        "state": {
+          "cracked": "false",
+          "facing": "east",
+          "waterlogged": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "z": 1,
+        "material": "bamboo_fence",
+        "state": {
+          "east": "false",
+          "north": "false",
+          "south": "false",
+          "waterlogged": "false",
+          "west": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 0,
+        "material": "bamboo_fence",
+        "state": {
+          "east": "false",
+          "north": "false",
+          "south": "true",
+          "waterlogged": "false",
+          "west": "false"
+        }
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "z": 1,
+        "material": "bamboo_fence",
+        "state": {
+          "east": "false",
+          "north": "true",
+          "south": "false",
+          "waterlogged": "false",
+          "west": "false"
+        }
+      }
+    ],
+    "inventorySize": 9,
+    "materials": {
+      "decorated_pot": 3,
+      "bamboo_fence": 3
+    },
+    "preview": "assets/images/bamboo_distillery.png"
+  },
+  "settings": {
+    "heatSources": [
+      "campfire",
+      "soul_campfire",
+      "lava",
+      "fire",
+      "soul_fire",
+      "magma_block"
+    ],
+    "resetCookTimeOnIngredientAdd": true,
+    "signRequiredKeyword": false,
+    "signKeywords": [
+      "barrel"
+    ],
+    "barrelTypes": [
+      "oak",
+      "birch",
+      "spruce",
+      "jungle",
+      "acacia",
+      "dark_oak",
+      "crimson",
+      "warped",
+      "cherry",
+      "bamboo",
+      "mangrove",
+      "pale_oak",
+      "copper"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "australian_sparkling_ale",
+  "name": "Australian Sparkling Ale",
+  "names": [
+    "Rough Australian Sparkling Ale",
+    "Australian Sparkling Ale",
+    "Fine Australian Sparkling Ale"
+  ],
+  "colors": [
+    "#e8b84f"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Lively golden malt character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

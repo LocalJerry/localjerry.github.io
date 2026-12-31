@@ -1,0 +1,72 @@
+{
+  "id": "rye_whiskey",
+  "name": "Rye Whiskey",
+  "names": [
+    "Rough Rye Whiskey",
+    "Rye Whiskey",
+    "Reserve Rye Whiskey"
+  ],
+  "colors": [
+    "#ba7535"
+  ],
+  "category": "alcoholic",
+  "group": "whiskey",
+  "groupName": "Whiskey",
+  "pathGroups": [
+    "liquor",
+    "whiskey"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dry grain with a spicy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "beetroot_seeds",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 7,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

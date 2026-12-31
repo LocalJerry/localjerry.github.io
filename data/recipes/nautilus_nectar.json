@@ -1,0 +1,88 @@
+{
+  "id": "nautilus_nectar",
+  "name": "Nautilus Nectar",
+  "names": [
+    "Weak Nautilus Nectar",
+    "Nautilus Nectar",
+    "Premium Nautilus Nectar"
+  ],
+  "colors": [
+    "#dfb88a"
+  ],
+  "category": "non_alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rare coastal-inspired golden fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "nautilus_shell",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "BREATH_OF_THE_NAUTILUS/0/40"
+    },
+    {
+      "quality": 2,
+      "value": "BREATH_OF_THE_NAUTILUS/0/60"
+    },
+    {
+      "quality": 2,
+      "value": "DOLPHINS_GRACE/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "BREATH_OF_THE_NAUTILUS/0/80"
+    },
+    {
+      "quality": 3,
+      "value": "DOLPHINS_GRACE/0/35"
+    }
+  ],
+  "message": ""
+}

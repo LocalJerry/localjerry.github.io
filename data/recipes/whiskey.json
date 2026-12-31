@@ -1,0 +1,72 @@
+{
+  "id": "whiskey",
+  "name": "Whiskey",
+  "names": [
+    "Sweet Whiskey",
+    "Whiskey",
+    "Irish Whiskey"
+  ],
+  "colors": [
+    "#d2b48c"
+  ],
+  "category": "alcoholic",
+  "group": "whiskey",
+  "groupName": "Whiskey",
+  "pathGroups": [
+    "liquor",
+    "whiskey"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "A sweet whiskey with"
+    },
+    {
+      "quality": 1,
+      "value": "less alcohol"
+    },
+    {
+      "quality": 3,
+      "value": "Fondly served in"
+    },
+    {
+      "quality": 3,
+      "value": "Irish pubs"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 14,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 5
+    },
+    {
+      "type": "age",
+      "years": 14,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": "10/18/20",
+    "toxins": "6.7/9.0/5.0"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "saturation/0/200-320"
+    }
+  ],
+  "message": ""
+}

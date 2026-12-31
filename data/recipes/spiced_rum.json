@@ -1,0 +1,77 @@
+{
+  "id": "spiced_rum",
+  "name": "Spiced Rum",
+  "names": [
+    "Rough Spiced Rum",
+    "Spiced Rum",
+    "Reserve Spiced Rum"
+  ],
+  "colors": [
+    "#bc7738"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Warm spice and rounded cane sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 23,
+    "toxins": "14/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

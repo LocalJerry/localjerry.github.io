@@ -1,0 +1,75 @@
+{
+  "id": "butterfly_pea_tea",
+  "name": "Butterfly Pea Tea",
+  "names": [
+    "Weak Butterfly Pea Tea",
+    "Butterfly Pea Tea",
+    "Premium Butterfly Pea Tea"
+  ],
+  "colors": [
+    "#5e78be"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Vivid blue floral infusion."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "JUMP_BOOST/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/18"
+    }
+  ],
+  "message": ""
+}

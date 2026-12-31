@@ -1,0 +1,82 @@
+{
+  "id": "moscow_mule",
+  "name": "Moscow Mule",
+  "names": [
+    "Unbalanced Moscow Mule",
+    "Moscow Mule",
+    "Fine Moscow Mule"
+  ],
+  "colors": [
+    "#d8c383"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Crisp spice and tart refreshment."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

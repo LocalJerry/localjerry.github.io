@@ -1,0 +1,80 @@
+{
+  "id": "tamarind_juice",
+  "name": "Tamarind Juice",
+  "names": [
+    "Unbalanced Tamarind Juice",
+    "Tamarind Juice",
+    "Premium Tamarind Juice"
+  ],
+  "colors": [
+    "#a77752"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tangy sweet brown fruit-inspired notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    }
+  ],
+  "message": ""
+}

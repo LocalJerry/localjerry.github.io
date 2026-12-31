@@ -1,0 +1,75 @@
+{
+  "id": "pufferfish_pilsner",
+  "name": "Puffer Pilsner",
+  "names": [
+    "Weak Puffer Pilsner",
+    "Puffer Pilsner",
+    "Puffer Pilsner"
+  ],
+  "colors": [
+    "#ffd700",
+    "#ffd700",
+    "#ffd700"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 10,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "With a hint of pufferfish"
+    },
+    {
+      "quality": 2,
+      "value": "Rich with oceanic undertones"
+    },
+    {
+      "quality": 3,
+      "value": "Perfectly aged and intensely flavorful"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "pufferfish",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "mangrove"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 7.0,
+    "toxins": "4.7/3.5/1.8"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "conduit_power/1/300-420"
+    }
+  ],
+  "message": ""
+}

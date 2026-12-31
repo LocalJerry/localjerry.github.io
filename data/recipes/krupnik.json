@@ -1,0 +1,76 @@
+{
+  "id": "krupnik",
+  "name": "Krupnik",
+  "names": [
+    "Rough Krupnik",
+    "Krupnik",
+    "Fine Krupnik"
+  ],
+  "colors": [
+    "#cba04e"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich honey and warm aromatic notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 23,
+    "toxins": "14/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,93 @@
+{
+  "id": "taro_bubble_tea",
+  "name": "Taro Bubble Tea",
+  "names": [
+    "Unbalanced Taro Bubble Tea",
+    "Taro Bubble Tea",
+    "Premium Taro Bubble Tea"
+  ],
+  "colors": [
+    "#b9a3d5"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy root-inspired chilled tea."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/11"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/26"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/14"
+    }
+  ],
+  "message": ""
+}

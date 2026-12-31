@@ -1,0 +1,75 @@
+{
+  "id": "assam_tea",
+  "name": "Assam Tea",
+  "names": [
+    "Weak Assam Tea",
+    "Assam Tea",
+    "Premium Assam Tea"
+  ],
+  "colors": [
+    "#a66d39"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold malty black tea character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/26"
+    }
+  ],
+  "message": ""
+}

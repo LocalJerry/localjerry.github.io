@@ -1,0 +1,88 @@
+{
+  "id": "protein_shake",
+  "name": "Protein Shake",
+  "names": [
+    "Unbalanced Protein Shake",
+    "Protein Shake",
+    "Premium Protein Shake"
+  ],
+  "colors": [
+    "#dfd3b4"
+  ],
+  "category": "non_alcoholic",
+  "group": "dairy",
+  "groupName": "Milk & Dairy Drinks",
+  "pathGroups": [
+    "dairy"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy breakfast-style grain and egg blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "STRENGTH/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "STRENGTH/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "STRENGTH/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/20"
+    }
+  ],
+  "message": ""
+}

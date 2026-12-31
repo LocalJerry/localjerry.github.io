@@ -1,0 +1,88 @@
+{
+  "id": "golden_orchard_nectar",
+  "name": "Golden Orchard Nectar",
+  "names": [
+    "Weak Golden Orchard Nectar",
+    "Golden Orchard Nectar",
+    "Premium Golden Orchard Nectar"
+  ],
+  "colors": [
+    "#efd06b"
+  ],
+  "category": "non_alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Luxurious orchard and honey nectar."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "golden_apple",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/33"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/49"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/1/65"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/1/16"
+    }
+  ],
+  "message": ""
+}

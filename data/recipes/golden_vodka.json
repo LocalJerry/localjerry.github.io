@@ -1,0 +1,64 @@
+{
+  "id": "golden_vodka",
+  "name": "Golden Vodka",
+  "names": [
+    "Rancid Vodka",
+    "Golden Vodka",
+    "Shimmering Golden Vodka"
+  ],
+  "colors": [
+    "#ed942d"
+  ],
+  "category": "alcoholic",
+  "group": "vodka",
+  "groupName": "Vodka",
+  "pathGroups": [
+    "liquor",
+    "vodka"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "With bits of gold in it"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 18,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "gold_nugget",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "15/5/3"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "WEAKNESS/28"
+    },
+    {
+      "quality": 0,
+      "value": "POISON/4"
+    }
+  ],
+  "message": ""
+}

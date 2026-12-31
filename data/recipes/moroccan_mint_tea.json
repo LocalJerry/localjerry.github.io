@@ -1,0 +1,80 @@
+{
+  "id": "moroccan_mint_tea",
+  "name": "Moroccan Mint Tea",
+  "names": [
+    "Weak Moroccan Mint Tea",
+    "Moroccan Mint Tea",
+    "Premium Moroccan Mint Tea"
+  ],
+  "colors": [
+    "#aaad65"
+  ],
+  "category": "non_alcoholic",
+  "group": "international_drinks",
+  "groupName": "International Alcohol-Free Drinks",
+  "pathGroups": [
+    "international_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet green tea with cool herbal notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/25"
+    }
+  ],
+  "message": ""
+}

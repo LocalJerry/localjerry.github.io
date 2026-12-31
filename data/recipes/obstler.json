@@ -1,0 +1,76 @@
+{
+  "id": "obstler",
+  "name": "Obstler",
+  "names": [
+    "Rough Obstler",
+    "Obstler",
+    "Fine Obstler"
+  ],
+  "colors": [
+    "#e3d8b4"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Clean mixed orchard fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "birch_leaves",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 23,
+    "toxins": "14/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

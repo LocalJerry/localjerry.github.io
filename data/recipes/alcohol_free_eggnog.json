@@ -1,0 +1,88 @@
+{
+  "id": "alcohol_free_eggnog",
+  "name": "Alcohol-Free Eggnog",
+  "names": [
+    "Weak Alcohol-Free Eggnog",
+    "Alcohol-Free Eggnog",
+    "Premium Alcohol-Free Eggnog"
+  ],
+  "colors": [
+    "#e5d2ab"
+  ],
+  "category": "non_alcoholic",
+  "group": "dairy",
+  "groupName": "Milk & Dairy Drinks",
+  "pathGroups": [
+    "dairy"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich creamy egg and sweet aromatic notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "STRENGTH/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "STRENGTH/0/10"
+    }
+  ],
+  "message": ""
+}

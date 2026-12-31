@@ -1,0 +1,87 @@
+{
+  "id": "painkiller_cocktail",
+  "name": "Painkiller Cocktail",
+  "names": [
+    "Unbalanced Painkiller Cocktail",
+    "Painkiller Cocktail",
+    "Fine Painkiller Cocktail"
+  ],
+  "colors": [
+    "#e8c18b"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy tropical fruit and dark cane notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 16,
+    "toxins": "10/6/2"
+  },
+  "effects": [],
+  "message": ""
+}

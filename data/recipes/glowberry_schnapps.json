@@ -1,0 +1,86 @@
+{
+  "id": "glowberry_schnapps",
+  "name": "Glowberry Schnapps",
+  "names": [
+    "Weak Glowberry Schnapps",
+    "Glowberry Schnapps",
+    "Exquisite Glowberry Schnapps"
+  ],
+  "colors": [
+    "#ffd700",
+    "#ffd700",
+    "#ffd700"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "A bright schnapps with"
+    },
+    {
+      "quality": 1,
+      "value": "a hint of glowberry"
+    },
+    {
+      "quality": 3,
+      "value": "A radiant schnapps, perfectly"
+    },
+    {
+      "quality": 3,
+      "value": "balanced and flavorful"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 7
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 6
+    },
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "brew",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20.0,
+    "toxins": "13.3/10.0/5.0"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "haste/0-1/100-320"
+    }
+  ],
+  "message": ""
+}

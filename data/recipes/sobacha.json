@@ -1,0 +1,75 @@
+{
+  "id": "sobacha",
+  "name": "Sobacha",
+  "names": [
+    "Weak Sobacha",
+    "Sobacha",
+    "Premium Sobacha"
+  ],
+  "colors": [
+    "#bba064"
+  ],
+  "category": "non_alcoholic",
+  "group": "international_drinks",
+  "groupName": "International Alcohol-Free Drinks",
+  "pathGroups": [
+    "international_drinks"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Nut-like roasted grain infusion."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/11"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/14"
+    }
+  ],
+  "message": ""
+}

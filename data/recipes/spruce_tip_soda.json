@@ -1,0 +1,93 @@
+{
+  "id": "spruce_tip_soda",
+  "name": "Spruce Tip Soda",
+  "names": [
+    "Unbalanced Spruce Tip Soda",
+    "Spruce Tip Soda",
+    "Premium Spruce Tip Soda"
+  ],
+  "colors": [
+    "#c3d7a7"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light woodland aromatic refreshment."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "spruce_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/15"
+    }
+  ],
+  "message": ""
+}

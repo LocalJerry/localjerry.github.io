@@ -1,0 +1,72 @@
+{
+  "id": "braggot",
+  "name": "Braggot",
+  "names": [
+    "Rough Braggot",
+    "Braggot",
+    "Fine Braggot"
+  ],
+  "colors": [
+    "#cd8d37"
+  ],
+  "category": "alcoholic",
+  "group": "historical_drinks",
+  "groupName": "Historical & Medieval Drinks",
+  "pathGroups": [
+    "historical_drinks"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich malt and honey in harmony."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

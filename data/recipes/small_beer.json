@@ -1,0 +1,72 @@
+{
+  "id": "small_beer",
+  "name": "Small Beer",
+  "names": [
+    "Rough Small Beer",
+    "Small Beer",
+    "Fine Small Beer"
+  ],
+  "colors": [
+    "#d4b16d"
+  ],
+  "category": "alcoholic",
+  "group": "historical_drinks",
+  "groupName": "Historical & Medieval Drinks",
+  "pathGroups": [
+    "historical_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light grain with a humble finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 2,
+    "toxins": "1/1/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,82 @@
+{
+  "id": "chocolate_mudslide",
+  "name": "Chocolate Mudslide",
+  "names": [
+    "Unbalanced Chocolate Mudslide",
+    "Chocolate Mudslide",
+    "Fine Chocolate Mudslide"
+  ],
+  "colors": [
+    "#8d634d"
+  ],
+  "category": "alcoholic",
+  "group": "dessert_drinks",
+  "groupName": "Dessert Drinks",
+  "pathGroups": [
+    "dessert_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy coffee and chocolate-like notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 19,
+    "toxins": "11/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

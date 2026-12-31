@@ -1,0 +1,72 @@
+{
+  "id": "irish_pale_ale",
+  "name": "Irish Pale Ale",
+  "names": [
+    "Rough Irish Pale Ale",
+    "Irish Pale Ale",
+    "Fine Irish Pale Ale"
+  ],
+  "colors": [
+    "#d3a14e"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dry pale malt with herbal bitterness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

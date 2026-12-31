@@ -1,0 +1,77 @@
+{
+  "id": "hippocras",
+  "name": "Hippocras",
+  "names": [
+    "Unbalanced Hippocras",
+    "Hippocras",
+    "Fine Hippocras"
+  ],
+  "colors": [
+    "#8e3246"
+  ],
+  "category": "alcoholic",
+  "group": "historical_drinks",
+  "groupName": "Historical & Medieval Drinks",
+  "pathGroups": [
+    "historical_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Aromatic sweet spiced wine."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "rose_bush",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

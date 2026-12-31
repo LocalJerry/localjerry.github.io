@@ -1,0 +1,72 @@
+{
+  "id": "irish_cream",
+  "name": "Irish Cream",
+  "names": [
+    "Unbalanced Irish Cream",
+    "Irish Cream",
+    "Fine Irish Cream"
+  ],
+  "colors": [
+    "#c7a180"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft creamy malt and chocolate notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 16,
+    "toxins": "10/6/2"
+  },
+  "effects": [],
+  "message": ""
+}

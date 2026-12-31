@@ -1,0 +1,77 @@
+{
+  "id": "hot_buttered_rum",
+  "name": "Hot Buttered Rum",
+  "names": [
+    "Unbalanced Hot Buttered Rum",
+    "Hot Buttered Rum",
+    "Fine Hot Buttered Rum"
+  ],
+  "colors": [
+    "#ba8954"
+  ],
+  "category": "alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich warm cane and creamy notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 22,
+    "toxins": "13/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shroom_vodka",
+  "name": "Mushroom Vodka",
+  "names": [
+    "Mushroom Vodka",
+    "Mushroom Vodka",
+    "Glowing Mushroom Vodka"
+  ],
+  "colors": [
+    "#ff9999"
+  ],
+  "category": "alcoholic",
+  "group": "vodka",
+  "groupName": "Vodka",
+  "pathGroups": [
+    "liquor",
+    "vodka"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "Glows in the dark"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 18,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "red_mushroom",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "brown_mushroom",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 5
+    }
+  ],
+  "modifiers": {
+    "alcohol": 18
+  },
+  "effects": [
+    {
+      "quality": 3,
+      "value": "night_vision/50-80"
+    },
+    {
+      "quality": 0,
+      "value": "blindness/2-12"
+    },
+    {
+      "quality": 0,
+      "value": "slowness/3-10"
+    },
+    {
+      "quality": 3,
+      "value": "glowing/50-80"
+    }
+  ],
+  "message": ""
+}

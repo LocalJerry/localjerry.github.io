@@ -1,0 +1,53 @@
+{
+  "id": "san_francisco",
+  "name": "San Francisco",
+  "names": [
+    "San Francisco"
+  ],
+  "colors": [
+    "#f5aa4e"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 1,
+  "lore": [],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "golden_carrot",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15.0,
+    "toxins": "10.0/7.5/3.8"
+  },
+  "effects": [],
+  "message": ""
+}

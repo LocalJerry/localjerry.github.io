@@ -1,0 +1,72 @@
+{
+  "id": "echo_shard_vintage",
+  "name": "Echo Shard Vintage",
+  "names": [
+    "Rough Echo Shard Vintage",
+    "Echo Shard Vintage",
+    "Exceptional Echo Shard Vintage"
+  ],
+  "colors": [
+    "#406d82"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 10,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rare deep-cavern fruit with an enigmatic finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 13
+        },
+        {
+          "kind": "item",
+          "key": "echo_shard",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 16,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

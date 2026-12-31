@@ -1,0 +1,75 @@
+{
+  "id": "strawberry_juice",
+  "name": "Strawberry Juice",
+  "names": [
+    "Unbalanced Strawberry Juice",
+    "Strawberry Juice",
+    "Premium Strawberry Juice"
+  ],
+  "colors": [
+    "#df536e"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet ripe red fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    }
+  ],
+  "message": ""
+}

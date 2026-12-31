@@ -1,0 +1,59 @@
+{
+  "id": "apple_brandy",
+  "name": "Apple Brandy",
+  "names": [
+    "Sour Apple Brandy",
+    "Apple Brandy",
+    "Calvados"
+  ],
+  "colors": [
+    "#e53743"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Sour like Acid"
+    },
+    {
+      "quality": 3,
+      "value": "Autumn vibes"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 16,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "acacia"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 14,
+    "toxins": "8/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

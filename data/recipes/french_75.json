@@ -1,0 +1,53 @@
+{
+  "id": "french_75",
+  "name": "French 75",
+  "names": [
+    "French 75"
+  ],
+  "colors": [
+    "#ffe491"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 3,
+  "lore": [],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 6
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

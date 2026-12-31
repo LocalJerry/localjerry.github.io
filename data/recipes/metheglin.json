@@ -1,0 +1,72 @@
+{
+  "id": "metheglin",
+  "name": "Metheglin",
+  "names": [
+    "Rough Metheglin",
+    "Metheglin",
+    "Reserve Metheglin"
+  ],
+  "colors": [
+    "#c49244"
+  ],
+  "category": "alcoholic",
+  "group": "mead",
+  "groupName": "Mead",
+  "pathGroups": [
+    "mead"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Honey with warm botanical notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "spruce"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 11,
+    "toxins": "7/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

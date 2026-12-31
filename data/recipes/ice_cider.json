@@ -1,0 +1,72 @@
+{
+  "id": "ice_cider",
+  "name": "Ice Cider",
+  "names": [
+    "Rough Ice Cider",
+    "Ice Cider",
+    "Reserve Ice Cider"
+  ],
+  "colors": [
+    "#e7b15c"
+  ],
+  "category": "alcoholic",
+  "group": "cider",
+  "groupName": "Cider",
+  "pathGroups": [
+    "cider"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Concentrated orchard sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

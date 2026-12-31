@@ -1,0 +1,75 @@
+{
+  "id": "raspberry_juice",
+  "name": "Raspberry Juice",
+  "names": [
+    "Unbalanced Raspberry Juice",
+    "Raspberry Juice",
+    "Premium Raspberry Juice"
+  ],
+  "colors": [
+    "#d3436b"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright aromatic red berries."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/22"
+    }
+  ],
+  "message": ""
+}

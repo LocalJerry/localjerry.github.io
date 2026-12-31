@@ -1,0 +1,72 @@
+{
+  "id": "mezcal",
+  "name": "Mezcal",
+  "names": [
+    "Rough Mezcal",
+    "Mezcal",
+    "Fine Mezcal"
+  ],
+  "colors": [
+    "#eddcc3"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Smoky agave-inspired character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cactus",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

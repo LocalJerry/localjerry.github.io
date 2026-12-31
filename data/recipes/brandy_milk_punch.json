@@ -1,0 +1,72 @@
+{
+  "id": "brandy_milk_punch",
+  "name": "Brandy Milk Punch",
+  "names": [
+    "Unbalanced Brandy Milk Punch",
+    "Brandy Milk Punch",
+    "Fine Brandy Milk Punch"
+  ],
+  "colors": [
+    "#dbbe9a"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Silky fruit spirit and cream."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15,
+    "toxins": "9/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

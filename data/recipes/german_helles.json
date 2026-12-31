@@ -1,0 +1,68 @@
+{
+  "id": "german_helles",
+  "name": "German Helles",
+  "names": [
+    "Rough German Helles",
+    "German Helles",
+    "Fine German Helles"
+  ],
+  "colors": [
+    "#efcb61"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft malt and a gentle honeyed finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

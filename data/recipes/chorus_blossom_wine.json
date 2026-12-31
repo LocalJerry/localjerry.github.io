@@ -1,0 +1,72 @@
+{
+  "id": "chorus_blossom_wine",
+  "name": "Chorus Blossom Wine",
+  "names": [
+    "Rough Chorus Blossom Wine",
+    "Chorus Blossom Wine",
+    "Fine Chorus Blossom Wine"
+  ],
+  "colors": [
+    "#ad82cb"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Delicate End fruit and floral notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "chorus_flower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "warped"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,77 @@
+{
+  "id": "potato_stout",
+  "name": "Tater Stout",
+  "names": [
+    "De-fizzed Tater Stout",
+    "Tater Stout",
+    "Exquisite Tater Stout"
+  ],
+  "colors": [
+    "#8b4513"
+  ],
+  "category": "alcoholic",
+  "group": "stout",
+  "groupName": "Stout",
+  "pathGroups": [
+    "beers",
+    "stout"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "With few bubbles in it"
+    },
+    {
+      "quality": 2,
+      "value": "Well-rounded with earthy flavors"
+    },
+    {
+      "quality": 3,
+      "value": "The tater is in there, and"
+    },
+    {
+      "quality": 3,
+      "value": "somehow, it just works"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 16,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6.0,
+    "toxins": "4.0/3.0/1.5"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "strength/0-1/300-420"
+    }
+  ],
+  "message": ""
+}

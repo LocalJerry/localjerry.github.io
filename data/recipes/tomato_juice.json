@@ -1,0 +1,88 @@
+{
+  "id": "tomato_juice",
+  "name": "Tomato Juice",
+  "names": [
+    "Unbalanced Tomato Juice",
+    "Tomato Juice",
+    "Premium Tomato Juice"
+  ],
+  "colors": [
+    "#c85b51"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Savory red vegetable-inspired juice."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "kelp",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/26"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/8"
+    }
+  ],
+  "message": ""
+}

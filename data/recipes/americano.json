@@ -1,0 +1,70 @@
+{
+  "id": "americano",
+  "name": "Americano",
+  "names": [
+    "Weak Americano",
+    "Americano",
+    "Premium Americano"
+  ],
+  "colors": [
+    "#503727"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Diluted roasted character with a clean finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/1/35"
+    }
+  ],
+  "message": ""
+}

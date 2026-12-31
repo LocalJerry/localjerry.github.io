@@ -1,0 +1,77 @@
+{
+  "id": "hot_toddy",
+  "name": "Hot Toddy",
+  "names": [
+    "Unbalanced Hot Toddy",
+    "Hot Toddy",
+    "Fine Hot Toddy"
+  ],
+  "colors": [
+    "#deb35e"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mellow malt and honeyed tartness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 14,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

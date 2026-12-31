@@ -1,0 +1,77 @@
+{
+  "id": "canadian_whisky",
+  "name": "Canadian Whisky",
+  "names": [
+    "Rough Canadian Whisky",
+    "Canadian Whisky",
+    "Reserve Canadian Whisky"
+  ],
+  "colors": [
+    "#ca8740"
+  ],
+  "category": "alcoholic",
+  "group": "whiskey",
+  "groupName": "Whiskey",
+  "pathGroups": [
+    "liquor",
+    "whiskey"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Smooth blended grain and honey notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 22,
+    "toxins": "13/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

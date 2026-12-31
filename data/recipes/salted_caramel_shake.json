@@ -1,0 +1,98 @@
+{
+  "id": "salted_caramel_shake",
+  "name": "Salted Caramel Shake",
+  "names": [
+    "Unbalanced Salted Caramel Shake",
+    "Salted Caramel Shake",
+    "Premium Salted Caramel Shake"
+  ],
+  "colors": [
+    "#cca26f"
+  ],
+  "category": "non_alcoholic",
+  "group": "dessert_drinks",
+  "groupName": "Dessert Drinks",
+  "pathGroups": [
+    "dessert_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet caramel-like cream with a savory accent."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/16"
+    }
+  ],
+  "message": ""
+}

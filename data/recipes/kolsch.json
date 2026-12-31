@@ -1,0 +1,68 @@
+{
+  "id": "kolsch",
+  "name": "Kolsch",
+  "names": [
+    "Rough Kolsch",
+    "Kolsch",
+    "Fine Kolsch"
+  ],
+  "colors": [
+    "#f4d56d"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Delicate golden grain and a clean finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

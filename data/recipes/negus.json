@@ -1,0 +1,82 @@
+{
+  "id": "negus",
+  "name": "Negus",
+  "names": [
+    "Unbalanced Negus",
+    "Negus",
+    "Fine Negus"
+  ],
+  "colors": [
+    "#af5b53"
+  ],
+  "category": "alcoholic",
+  "group": "historical_drinks",
+  "groupName": "Historical & Medieval Drinks",
+  "pathGroups": [
+    "historical_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet wine-based historical punch."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

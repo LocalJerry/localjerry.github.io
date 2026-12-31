@@ -1,0 +1,98 @@
+{
+  "id": "breezes_cloud_cooler",
+  "name": "Breeze's Cloud Cooler",
+  "names": [
+    "Unbalanced Breeze's Cloud Cooler",
+    "Breeze's Cloud Cooler",
+    "Premium Breeze's Cloud Cooler"
+  ],
+  "colors": [
+    "#d1e9df"
+  ],
+  "category": "non_alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light airy citrus-inspired cooler."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "breeze_rod",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SLOW_FALLING/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "SLOW_FALLING/0/45"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "SLOW_FALLING/0/60"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/1/35"
+    }
+  ],
+  "message": ""
+}

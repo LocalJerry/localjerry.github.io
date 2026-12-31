@@ -1,0 +1,75 @@
+{
+  "id": "club_soda",
+  "name": "Club Soda",
+  "names": [
+    "Unbalanced Club Soda",
+    "Club Soda",
+    "Premium Club Soda"
+  ],
+  "colors": [
+    "#edf3f4"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light clean sparkling-style water."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 1,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/15"
+    }
+  ],
+  "message": ""
+}

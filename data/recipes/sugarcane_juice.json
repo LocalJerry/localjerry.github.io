@@ -1,0 +1,48 @@
+{
+  "id": "sugarcane_juice",
+  "name": "Sugar Cane Juice",
+  "names": [
+    "Sugar Cane Juice"
+  ],
+  "colors": [
+    "#aadb9c"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 1,
+  "lore": [],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 12
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/18"
+    }
+  ],
+  "message": ""
+}

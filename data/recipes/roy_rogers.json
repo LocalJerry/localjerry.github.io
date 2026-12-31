@@ -1,0 +1,103 @@
+{
+  "id": "roy_rogers",
+  "name": "Roy Rogers",
+  "names": [
+    "Unbalanced Roy Rogers",
+    "Roy Rogers",
+    "Premium Roy Rogers"
+  ],
+  "colors": [
+    "#8f4247"
+  ],
+  "category": "non_alcoholic",
+  "group": "mocktail",
+  "groupName": "Mocktails",
+  "pathGroups": [
+    "mocktail"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark soda with a ruby fruit accent."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/16"
+    }
+  ],
+  "message": ""
+}

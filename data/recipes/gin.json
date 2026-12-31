@@ -1,0 +1,84 @@
+{
+  "id": "gin",
+  "name": "Gin",
+  "names": [
+    "Pale Gin",
+    "Gin",
+    "Old Tom Gin"
+  ],
+  "colors": [
+    "#99ddff"
+  ],
+  "category": "alcoholic",
+  "group": "gin",
+  "groupName": "Gin",
+  "pathGroups": [
+    "liquor",
+    "gin"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 2,
+      "value": "With the"
+    },
+    {
+      "quality": 2,
+      "value": "taste of juniper"
+    },
+    {
+      "quality": 3,
+      "value": "Perfectly finished off"
+    },
+    {
+      "quality": 3,
+      "value": "with juniper"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "brew",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "copper"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "15/5/3"
+  },
+  "effects": [],
+  "message": ""
+}

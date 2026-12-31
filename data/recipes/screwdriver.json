@@ -1,0 +1,67 @@
+{
+  "id": "screwdriver",
+  "name": "Screwdriver",
+  "names": [
+    "Unbalanced Screwdriver",
+    "Screwdriver",
+    "Fine Screwdriver"
+  ],
+  "colors": [
+    "#f4af40"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright orange-inspired fruit and clean spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,90 @@
+{
+  "id": "grapefruit_soda",
+  "name": "Grapefruit Soda",
+  "names": [
+    "Unbalanced Grapefruit Soda",
+    "Grapefruit Soda",
+    "Premium Grapefruit Soda"
+  ],
+  "colors": [
+    "#eda88e"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bittersweet pink fruit refreshment."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/22"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/33"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/44"
+    }
+  ],
+  "message": ""
+}

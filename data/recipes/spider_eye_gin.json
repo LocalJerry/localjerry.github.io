@@ -1,0 +1,80 @@
+{
+  "id": "spider_eye_gin",
+  "name": "Spider Eye Gin",
+  "names": [
+    "Basic Spider Eye Gin",
+    "Spider Eye Gin",
+    "Exquisite Spider Eye Gin"
+  ],
+  "colors": [
+    "#6b8e23"
+  ],
+  "category": "alcoholic",
+  "group": "gin",
+  "groupName": "Gin",
+  "pathGroups": [
+    "liquor",
+    "gin"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 2,
+      "value": "With a hint of spider eye"
+    },
+    {
+      "quality": 3,
+      "value": "An inspiring brew for"
+    },
+    {
+      "quality": 3,
+      "value": "sneaking past mobs"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "brew",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "spider_eye",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "spruce"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12.0,
+    "toxins": "8.0/6.0/3.0"
+  },
+  "effects": [
+    {
+      "quality": 3,
+      "value": "invisibility/0-1/300-420"
+    }
+  ],
+  "message": ""
+}

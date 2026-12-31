@@ -1,0 +1,88 @@
+{
+  "id": "apricot_nectar",
+  "name": "Apricot Nectar",
+  "names": [
+    "Unbalanced Apricot Nectar",
+    "Apricot Nectar",
+    "Premium Apricot Nectar"
+  ],
+  "colors": [
+    "#eab065"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Thick golden stone-fruit inspired nectar."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/12"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/15"
+    }
+  ],
+  "message": ""
+}

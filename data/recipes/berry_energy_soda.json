@@ -1,0 +1,103 @@
+{
+  "id": "berry_energy_soda",
+  "name": "Berry Energy Soda",
+  "names": [
+    "Unbalanced Berry Energy Soda",
+    "Berry Energy Soda",
+    "Premium Berry Energy Soda"
+  ],
+  "colors": [
+    "#ca7198"
+  ],
+  "category": "non_alcoholic",
+  "group": "sports_energy",
+  "groupName": "Sports & Energy-Style Drinks",
+  "pathGroups": [
+    "sports_energy"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet red berry energy-style soda."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/40"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/20"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,72 @@
+{
+  "id": "london_dry_gin",
+  "name": "London Dry Gin",
+  "names": [
+    "Rough London Dry Gin",
+    "London Dry Gin",
+    "Fine London Dry Gin"
+  ],
+  "colors": [
+    "#dce8e7"
+  ],
+  "category": "alcoholic",
+  "group": "gin",
+  "groupName": "Gin",
+  "pathGroups": [
+    "liquor",
+    "gin"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dry botanical character and floral accents."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

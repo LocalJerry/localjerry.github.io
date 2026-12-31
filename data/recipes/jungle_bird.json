@@ -1,0 +1,92 @@
+{
+  "id": "jungle_bird",
+  "name": "Jungle Bird",
+  "names": [
+    "Unbalanced Jungle Bird",
+    "Jungle Bird",
+    "Fine Jungle Bird"
+  ],
+  "colors": [
+    "#c95e46"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_cocktails",
+  "groupName": "Specialty Cocktails",
+  "pathGroups": [
+    "specialty_cocktails"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep cane spirit and bittersweet tropical fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 11
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

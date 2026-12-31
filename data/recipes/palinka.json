@@ -1,0 +1,76 @@
+{
+  "id": "palinka",
+  "name": "Palinka",
+  "names": [
+    "Rough Palinka",
+    "Palinka",
+    "Fine Palinka"
+  ],
+  "colors": [
+    "#e7c992"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fragrant orchard fruit distillate."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 26,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

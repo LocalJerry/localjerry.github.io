@@ -1,0 +1,90 @@
+{
+  "id": "italian_lemon_soda",
+  "name": "Italian Lemon Soda",
+  "names": [
+    "Unbalanced Italian Lemon Soda",
+    "Italian Lemon Soda",
+    "Premium Italian Lemon Soda"
+  ],
+  "colors": [
+    "#f1e6ad"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light sparkling-style tartness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/36"
+    }
+  ],
+  "message": ""
+}

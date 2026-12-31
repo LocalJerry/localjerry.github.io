@@ -1,0 +1,72 @@
+{
+  "id": "grenache",
+  "name": "Grenache",
+  "names": [
+    "Rough Grenache",
+    "Grenache",
+    "Fine Grenache"
+  ],
+  "colors": [
+    "#9e3b42"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright red fruit and gentle sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

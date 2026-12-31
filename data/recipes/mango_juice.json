@@ -1,0 +1,88 @@
+{
+  "id": "mango_juice",
+  "name": "Mango Juice",
+  "names": [
+    "Unbalanced Mango Juice",
+    "Mango Juice",
+    "Premium Mango Juice"
+  ],
+  "colors": [
+    "#f1a740"
+  ],
+  "category": "non_alcoholic",
+  "group": "juice",
+  "groupName": "Juice",
+  "pathGroups": [
+    "juice"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich golden tropical fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "NIGHT_VISION/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/8"
+    }
+  ],
+  "message": ""
+}

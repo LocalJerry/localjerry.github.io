@@ -1,0 +1,81 @@
+{
+  "id": "chai_tea",
+  "name": "Chai Tea",
+  "names": [
+    "Chai Tea"
+  ],
+  "colors": [
+    "#9b6a00"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "With a fresh smell of cinnamon"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/29"
+    },
+    {
+      "quality": 2,
+      "value": "RESISTANCE/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/1/38"
+    },
+    {
+      "quality": 3,
+      "value": "RESISTANCE/0/12"
+    }
+  ],
+  "message": ""
+}

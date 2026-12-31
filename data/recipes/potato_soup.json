@@ -1,0 +1,53 @@
+{
+  "id": "potato_soup",
+  "name": "Potato soup",
+  "names": [
+    "Potato soup"
+  ],
+  "colors": [
+    "#ed942d"
+  ],
+  "category": "non_alcoholic",
+  "group": "non_alcoholic",
+  "groupName": "Non-Alcoholic",
+  "pathGroups": [
+    "non_alcoholic"
+  ],
+  "difficulty": 1,
+  "lore": [],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "short_grass",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/5"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

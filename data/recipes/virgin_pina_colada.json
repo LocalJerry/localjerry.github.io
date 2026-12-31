@@ -1,0 +1,98 @@
+{
+  "id": "virgin_pina_colada",
+  "name": "Virgin Pina Colada",
+  "names": [
+    "Unbalanced Virgin Pina Colada",
+    "Virgin Pina Colada",
+    "Premium Virgin Pina Colada"
+  ],
+  "colors": [
+    "#f1e0ad"
+  ],
+  "category": "non_alcoholic",
+  "group": "mocktail",
+  "groupName": "Mocktails",
+  "pathGroups": [
+    "mocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Frosty creamy tropical fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/30"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/40"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/25"
+    }
+  ],
+  "message": ""
+}

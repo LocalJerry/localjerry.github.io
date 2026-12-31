@@ -1,0 +1,67 @@
+{
+  "id": "white_rum",
+  "name": "White Rum",
+  "names": [
+    "Rough White Rum",
+    "White Rum",
+    "Fine White Rum"
+  ],
+  "colors": [
+    "#f0eee2"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Clean light sugarcane character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 23,
+    "toxins": "14/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

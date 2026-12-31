@@ -1,0 +1,68 @@
+{
+  "id": "melon_cider",
+  "name": "Melon Cider",
+  "names": [
+    "De-fizzed Melon Cider",
+    "Melon Cider",
+    "Exquisite Melon Cider"
+  ],
+  "colors": [
+    "#ffa500"
+  ],
+  "category": "alcoholic",
+  "group": "cider",
+  "groupName": "Cider",
+  "pathGroups": [
+    "cider"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "A cider with almost no bubbles"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "melon",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6.0,
+    "toxins": "4.0/3.0/1.5"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "regeneration/0-1/300-420"
+    },
+    {
+      "quality": 3,
+      "value": "health_boost/1-2/300-420"
+    }
+  ],
+  "message": ""
+}

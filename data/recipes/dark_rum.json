@@ -1,0 +1,77 @@
+{
+  "id": "dark_rum",
+  "name": "Dark Rum",
+  "names": [
+    "Rough Dark Rum",
+    "Dark Rum",
+    "Reserve Dark Rum"
+  ],
+  "colors": [
+    "#784521"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep molasses-style and roasted notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 26,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

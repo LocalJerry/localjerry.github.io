@@ -1,0 +1,86 @@
+{
+  "id": "tropical_rum",
+  "name": "Tropical Rum",
+  "names": [
+    "Foul Fish Rum",
+    "Tropical Rum",
+    "Nemo Rum"
+  ],
+  "colors": [
+    "#ffa07a"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Has a weak putrid smell"
+    },
+    {
+      "quality": 1,
+      "value": "of fermented fish"
+    },
+    {
+      "quality": 3,
+      "value": "WHERE'S NEMO???"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "horn_coral",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "tropical_fish",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "jungle"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 18.0,
+    "toxins": "12.0/9.0/4.5"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "water_breathing/1/100-420"
+    },
+    {
+      "quality": 0,
+      "value": "dolphins_grace/1/100-420"
+    },
+    {
+      "quality": 0,
+      "value": "conduit_power/1/100-420"
+    }
+  ],
+  "message": ""
+}

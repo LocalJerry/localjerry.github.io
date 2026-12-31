@@ -1,0 +1,72 @@
+{
+  "id": "japanese_rice_lager",
+  "name": "Japanese Rice Lager",
+  "names": [
+    "Rough Japanese Rice Lager",
+    "Japanese Rice Lager",
+    "Fine Japanese Rice Lager"
+  ],
+  "colors": [
+    "#f0d98a"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light dry grain and a clean finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bamboo",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "bamboo"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

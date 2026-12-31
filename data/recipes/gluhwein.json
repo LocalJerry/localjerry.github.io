@@ -1,0 +1,82 @@
+{
+  "id": "gluhwein",
+  "name": "Gluhwein",
+  "names": [
+    "Unbalanced Gluhwein",
+    "Gluhwein",
+    "Fine Gluhwein"
+  ],
+  "colors": [
+    "#a13c42"
+  ],
+  "category": "alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark fruit with warming aromatic notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 13,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

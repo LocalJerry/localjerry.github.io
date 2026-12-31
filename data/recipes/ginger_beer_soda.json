@@ -1,0 +1,88 @@
+{
+  "id": "ginger_beer_soda",
+  "name": "Ginger Beer Soda",
+  "names": [
+    "Unbalanced Ginger Beer Soda",
+    "Ginger Beer Soda",
+    "Premium Ginger Beer Soda"
+  ],
+  "colors": [
+    "#cba25c"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold spicy alcohol-free soda character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "RESISTANCE/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "RESISTANCE/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "RESISTANCE/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/15"
+    }
+  ],
+  "message": ""
+}

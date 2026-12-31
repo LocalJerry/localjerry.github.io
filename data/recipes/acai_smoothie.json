@@ -1,0 +1,98 @@
+{
+  "id": "acai_smoothie",
+  "name": "Acai Smoothie",
+  "names": [
+    "Unbalanced Acai Smoothie",
+    "Acai Smoothie",
+    "Premium Acai Smoothie"
+  ],
+  "colors": [
+    "#8d659c"
+  ],
+  "category": "non_alcoholic",
+  "group": "smoothie",
+  "groupName": "Smoothies & Slushes",
+  "pathGroups": [
+    "smoothie"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep frosty berry blend."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/30"
+    }
+  ],
+  "message": ""
+}

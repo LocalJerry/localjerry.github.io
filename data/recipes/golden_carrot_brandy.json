@@ -1,0 +1,93 @@
+{
+  "id": "golden_carrot_brandy",
+  "name": "Golden Brandy",
+  "names": [
+    "Weak Golden Brandy",
+    "Golden Brandy",
+    "Dutch Golden Brandy"
+  ],
+  "colors": [
+    "#ffd700"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Weak liqueur, someone"
+    },
+    {
+      "quality": 1,
+      "value": "skimped on the ingredients"
+    },
+    {
+      "quality": 3,
+      "value": "An exquisite liqueur, acceptable"
+    },
+    {
+      "quality": 3,
+      "value": "for the most picky rabbit"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "golden_carrot",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10.0,
+    "toxins": "6.7/5.0/2.5"
+  },
+  "effects": [
+    {
+      "quality": 2,
+      "value": "night_vision/1/100-120"
+    },
+    {
+      "quality": 2,
+      "value": "absorption/1-2/100-220"
+    },
+    {
+      "quality": 2,
+      "value": "night_vision/1/200-420"
+    },
+    {
+      "quality": 3,
+      "value": "absorption/2/200-220"
+    },
+    {
+      "quality": 3,
+      "value": "night_vision/1/200-420"
+    }
+  ],
+  "message": ""
+}

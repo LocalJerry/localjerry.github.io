@@ -1,0 +1,82 @@
+{
+  "id": "french_martini",
+  "name": "French Martini",
+  "names": [
+    "Unbalanced French Martini",
+    "French Martini",
+    "Fine French Martini"
+  ],
+  "colors": [
+    "#d98c9d"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tropical fruit and tart red berries."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 18,
+    "toxins": "11/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

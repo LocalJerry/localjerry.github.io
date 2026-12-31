@@ -1,0 +1,93 @@
+{
+  "id": "green_tea_kombucha",
+  "name": "Green Tea Kombucha",
+  "names": [
+    "Weak Green Tea Kombucha",
+    "Green Tea Kombucha",
+    "Premium Green Tea Kombucha"
+  ],
+  "colors": [
+    "#a9bd78"
+  ],
+  "category": "non_alcoholic",
+  "group": "fermented_drinks",
+  "groupName": "Alcohol-Free Fermented Drinks",
+  "pathGroups": [
+    "fermented_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Green tea and tangy fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/18"
+    }
+  ],
+  "message": ""
+}

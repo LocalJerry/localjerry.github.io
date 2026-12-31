@@ -1,0 +1,92 @@
+{
+  "id": "new_york_sour",
+  "name": "New York Sour",
+  "names": [
+    "Unbalanced New York Sour",
+    "New York Sour",
+    "Fine New York Sour"
+  ],
+  "colors": [
+    "#cc987e"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_cocktails",
+  "groupName": "Specialty Cocktails",
+  "pathGroups": [
+    "specialty_cocktails"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright silky tartness with red fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "beetroot_seeds",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 21,
+    "toxins": "13/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

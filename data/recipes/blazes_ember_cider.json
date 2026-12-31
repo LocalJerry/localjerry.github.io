@@ -1,0 +1,72 @@
+{
+  "id": "blazes_ember_cider",
+  "name": "Blaze's Ember Cider",
+  "names": [
+    "Rough Blaze's Ember Cider",
+    "Blaze's Ember Cider",
+    "Fine Blaze's Ember Cider"
+  ],
+  "colors": [
+    "#de8a36"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Warm orchard fruit with an ember-like hue."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "blaze_powder",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "crimson"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 9,
+    "toxins": "5/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

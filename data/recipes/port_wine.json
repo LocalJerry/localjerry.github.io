@@ -1,0 +1,72 @@
+{
+  "id": "port_wine",
+  "name": "Port Wine",
+  "names": [
+    "Rough Port Wine",
+    "Port Wine",
+    "Reserve Port Wine"
+  ],
+  "colors": [
+    "#64203a"
+  ],
+  "category": "alcoholic",
+  "group": "wine",
+  "groupName": "Wine",
+  "pathGroups": [
+    "wine"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich sweet dark fruit and long aging."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 10,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 19,
+    "toxins": "11/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

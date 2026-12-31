@@ -1,0 +1,53 @@
+{
+  "id": "kelp_tea",
+  "name": "Kelp Tea",
+  "names": [
+    "Kelp Tea"
+  ],
+  "colors": [
+    "#009b14"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "Made for true sailors"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/25"
+    }
+  ],
+  "message": ""
+}

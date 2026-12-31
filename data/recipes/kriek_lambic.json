@@ -1,0 +1,72 @@
+{
+  "id": "kriek_lambic",
+  "name": "Kriek Lambic",
+  "names": [
+    "Rough Kriek Lambic",
+    "Kriek Lambic",
+    "Fine Kriek Lambic"
+  ],
+  "colors": [
+    "#a83b50"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright cherry-inspired tartness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

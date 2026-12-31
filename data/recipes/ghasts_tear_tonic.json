@@ -1,0 +1,98 @@
+{
+  "id": "ghasts_tear_tonic",
+  "name": "Ghast's Tear Tonic",
+  "names": [
+    "Unbalanced Ghast's Tear Tonic",
+    "Ghast's Tear Tonic",
+    "Premium Ghast's Tear Tonic"
+  ],
+  "colors": [
+    "#d5e9dd"
+  ],
+  "category": "non_alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Pale shimmering Nether-inspired tonic."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "ghast_tear",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/27"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/1/22"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/35"
+    }
+  ],
+  "message": ""
+}

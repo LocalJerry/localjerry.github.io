@@ -1,0 +1,93 @@
+{
+  "id": "chorus_fruit_brandy",
+  "name": "Chorus Fruit Brandy",
+  "names": [
+    "Unstable Brandy",
+    "Chorus Fruit Brandy",
+    "Eldritch Brandy"
+  ],
+  "colors": [
+    "#9400d3"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 10,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "A brandy with slightly shifting colors."
+    },
+    {
+      "quality": 1,
+      "value": "Is this safe to drink?"
+    },
+    {
+      "quality": 3,
+      "value": "An exceptional brandy,"
+    },
+    {
+      "quality": 3,
+      "value": "with eldritch vibes"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "warped"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5.0,
+    "toxins": "3.3/2.5/1.3"
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "blindness/1/10"
+    },
+    {
+      "quality": 1,
+      "value": "levitation/1/10"
+    },
+    {
+      "quality": 1,
+      "value": "blindness/1/5"
+    },
+    {
+      "quality": 2,
+      "value": "levitation/1/20"
+    },
+    {
+      "quality": 3,
+      "value": "levitation/1/40"
+    }
+  ],
+  "message": ""
+}

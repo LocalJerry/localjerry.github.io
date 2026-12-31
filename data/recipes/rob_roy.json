@@ -1,0 +1,77 @@
+{
+  "id": "rob_roy",
+  "name": "Rob Roy",
+  "names": [
+    "Unbalanced Rob Roy",
+    "Rob Roy",
+    "Fine Rob Roy"
+  ],
+  "colors": [
+    "#9f513b"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Smoky malt and bittersweet wine."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

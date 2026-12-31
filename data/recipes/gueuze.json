@@ -1,0 +1,72 @@
+{
+  "id": "gueuze",
+  "name": "Gueuze",
+  "names": [
+    "Rough Gueuze",
+    "Gueuze",
+    "Fine Gueuze"
+  ],
+  "colors": [
+    "#dab461"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dry tart grain with aged complexity."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 7,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 7,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,98 @@
+{
+  "id": "pumpkin_spice_latte",
+  "name": "Pumpkin Spice Latte",
+  "names": [
+    "Unbalanced Pumpkin Spice Latte",
+    "Pumpkin Spice Latte",
+    "Premium Pumpkin Spice Latte"
+  ],
+  "colors": [
+    "#c68e59"
+  ],
+  "category": "non_alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Autumn pumpkin and warm roast."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pumpkin",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/45"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/25"
+    }
+  ],
+  "message": ""
+}

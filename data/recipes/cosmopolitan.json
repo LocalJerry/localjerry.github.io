@@ -1,0 +1,82 @@
+{
+  "id": "cosmopolitan",
+  "name": "Cosmopolitan",
+  "names": [
+    "Unbalanced Cosmopolitan",
+    "Cosmopolitan",
+    "Fine Cosmopolitan"
+  ],
+  "colors": [
+    "#d85c78"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart red fruit with bright citrus notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

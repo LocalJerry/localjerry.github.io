@@ -1,0 +1,77 @@
+{
+  "id": "beetroot_beer",
+  "name": "Beetroot Beer",
+  "names": [
+    "Weak Beetroot Beer",
+    "Beetroot Beer",
+    "Exquisite Beetroot Beer"
+  ],
+  "colors": [
+    "#8b0000"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "With a hint of beetroot"
+    },
+    {
+      "quality": 2,
+      "value": "Rich with earthy undertones"
+    },
+    {
+      "quality": 3,
+      "value": "Deeply flavorful and perfectly"
+    },
+    {
+      "quality": 3,
+      "value": "aged"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 7.0,
+    "toxins": "4.7/3.5/1.8"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "saturation/1/300-420"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,69 @@
+{
+  "id": "campari",
+  "name": "Campari",
+  "names": [
+    "Campari"
+  ],
+  "colors": [
+    "#ff5e12"
+  ],
+  "category": "alcoholic",
+  "group": "aperitifs",
+  "groupName": "Apéritif",
+  "pathGroups": [
+    "liquor",
+    "aperitifs"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bitter goodness"
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 21.0,
+    "toxins": "14.0/10.5/5.3"
+  },
+  "effects": [],
+  "message": ""
+}

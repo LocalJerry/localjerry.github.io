@@ -1,0 +1,64 @@
+{
+  "id": "wine",
+  "name": "Red Wine",
+  "names": [
+    "Red Wine"
+  ],
+  "colors": [
+    "#c70039"
+  ],
+  "category": "alcoholic",
+  "group": "wine",
+  "groupName": "Wine",
+  "pathGroups": [
+    "wine"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Harsh"
+    },
+    {
+      "quality": 1,
+      "value": "Corked"
+    },
+    {
+      "quality": 2,
+      "value": "Mellow"
+    },
+    {
+      "quality": 3,
+      "value": "Full-Bodied"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 1
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "spruce"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8.0,
+    "toxins": "5.3/4.0/2.0"
+  },
+  "effects": [],
+  "message": ""
+}

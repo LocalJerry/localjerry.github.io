@@ -1,0 +1,76 @@
+{
+  "id": "japanese_mizunara_reserve",
+  "name": "Japanese Mizunara Reserve",
+  "names": [
+    "Rough Japanese Mizunara Reserve",
+    "Japanese Mizunara Reserve",
+    "Exceptional Japanese Mizunara Reserve"
+  ],
+  "colors": [
+    "#c1843e"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep grain and rare woodland character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 16
+        },
+        {
+          "kind": "item",
+          "key": "bamboo",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "oak_sapling",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 16,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 29,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

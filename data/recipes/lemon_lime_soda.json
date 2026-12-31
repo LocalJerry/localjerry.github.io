@@ -1,0 +1,98 @@
+{
+  "id": "lemon_lime_soda",
+  "name": "Lemon Lime Soda",
+  "names": [
+    "Unbalanced Lemon Lime Soda",
+    "Lemon Lime Soda",
+    "Premium Lemon Lime Soda"
+  ],
+  "colors": [
+    "#e3ebaf"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Crisp bright citrus-inspired sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/45"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/15"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,87 @@
+{
+  "id": "summer_pimms_cup",
+  "name": "Summer Pimm's Cup",
+  "names": [
+    "Unbalanced Summer Pimm's Cup",
+    "Summer Pimm's Cup",
+    "Fine Summer Pimm's Cup"
+  ],
+  "colors": [
+    "#b99451"
+  ],
+  "category": "alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light botanical orchard refreshment."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 11,
+    "toxins": "7/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

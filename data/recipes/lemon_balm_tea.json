@@ -1,0 +1,80 @@
+{
+  "id": "lemon_balm_tea",
+  "name": "Lemon Balm Tea",
+  "names": [
+    "Weak Lemon Balm Tea",
+    "Lemon Balm Tea",
+    "Premium Lemon Balm Tea"
+  ],
+  "colors": [
+    "#d3d890"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright green citrus-inspired herb infusion."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    }
+  ],
+  "message": ""
+}

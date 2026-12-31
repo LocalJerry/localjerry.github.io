@@ -1,0 +1,77 @@
+{
+  "id": "pisco_sour",
+  "name": "Pisco Sour",
+  "names": [
+    "Unbalanced Pisco Sour",
+    "Pisco Sour",
+    "Fine Pisco Sour"
+  ],
+  "colors": [
+    "#e8e0b3"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart fruit spirit with silky texture."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 13
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 19,
+    "toxins": "11/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

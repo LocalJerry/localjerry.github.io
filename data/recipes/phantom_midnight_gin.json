@@ -1,0 +1,76 @@
+{
+  "id": "phantom_midnight_gin",
+  "name": "Phantom Midnight Gin",
+  "names": [
+    "Rough Phantom Midnight Gin",
+    "Phantom Midnight Gin",
+    "Fine Phantom Midnight Gin"
+  ],
+  "colors": [
+    "#7182c5"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Night-blue botanical spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 11
+        },
+        {
+          "kind": "item",
+          "key": "phantom_membrane",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,76 @@
+{
+  "id": "enders_elixir",
+  "name": "Ender's Elixir",
+  "names": [
+    "Rough Ender's Elixir",
+    "Ender's Elixir",
+    "Fine Ender's Elixir"
+  ],
+  "colors": [
+    "#8f79ba"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Otherworldly purple fruit and a sharp finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "chorus_fruit",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "ender_pearl",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "warped"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

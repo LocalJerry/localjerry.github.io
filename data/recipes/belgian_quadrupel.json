@@ -1,0 +1,77 @@
+{
+  "id": "belgian_quadrupel",
+  "name": "Belgian Quadrupel",
+  "names": [
+    "Rough Belgian Quadrupel",
+    "Belgian Quadrupel",
+    "Fine Belgian Quadrupel"
+  ],
+  "colors": [
+    "#70352c"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dense dark fruit and toasted malt."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 9,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12,
+    "toxins": "7/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

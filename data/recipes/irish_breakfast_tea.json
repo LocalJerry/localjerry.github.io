@@ -1,0 +1,88 @@
+{
+  "id": "irish_breakfast_tea",
+  "name": "Irish Breakfast Tea",
+  "names": [
+    "Weak Irish Breakfast Tea",
+    "Irish Breakfast Tea",
+    "Premium Irish Breakfast Tea"
+  ],
+  "colors": [
+    "#a87c58"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich malty tea with a creamy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/17"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/26"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/16"
+    }
+  ],
+  "message": ""
+}

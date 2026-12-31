@@ -1,0 +1,76 @@
+{
+  "id": "xo_cognac",
+  "name": "XO Cognac",
+  "names": [
+    "Rough XO Cognac",
+    "XO Cognac",
+    "Exceptional XO Cognac"
+  ],
+  "colors": [
+    "#a8642d"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich aged fruit and long oak character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 16
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 15,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 30,
+    "toxins": "18/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "witbier",
+  "name": "Witbier",
+  "names": [
+    "Rough Witbier",
+    "Witbier",
+    "Fine Witbier"
+  ],
+  "colors": [
+    "#f5dc8e"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Pale wheat with bright floral accents."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,58 @@
+{
+  "id": "hot_choc",
+  "name": "Hot Chocolate",
+  "names": [
+    "Hot Chocolate"
+  ],
+  "colors": [
+    "#7c2326"
+  ],
+  "category": "non_alcoholic",
+  "group": "non_alcoholic",
+  "groupName": "Non-Alcoholic",
+  "pathGroups": [
+    "non_alcoholic"
+  ],
+  "difficulty": 2,
+  "lore": [],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/30"
+    }
+  ],
+  "message": ""
+}

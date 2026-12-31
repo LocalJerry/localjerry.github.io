@@ -1,0 +1,82 @@
+{
+  "id": "wardens_nightcap",
+  "name": "Warden's Nightcap",
+  "names": [
+    "Unbalanced Warden's Nightcap",
+    "Warden's Nightcap",
+    "Exceptional Warden's Nightcap"
+  ],
+  "colors": [
+    "#284047"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 10,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rare cavern-inspired rich roasted drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "echo_shard",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15,
+    "toxins": "9/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,76 @@
+{
+  "id": "netherfire_whiskey",
+  "name": "Netherfire Whiskey",
+  "names": [
+    "Rough Netherfire Whiskey",
+    "Netherfire Whiskey",
+    "Fine Netherfire Whiskey"
+  ],
+  "colors": [
+    "#b95c30"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Intense warming malt with Nether character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "nether_wart",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "blaze_powder",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 10,
+      "barrel": "crimson"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 28,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

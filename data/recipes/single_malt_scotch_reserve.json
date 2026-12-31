@@ -1,0 +1,76 @@
+{
+  "id": "single_malt_scotch_reserve",
+  "name": "Single Malt Scotch Reserve",
+  "names": [
+    "Rough Single Malt Scotch Reserve",
+    "Single Malt Scotch Reserve",
+    "Exceptional Single Malt Scotch Reserve"
+  ],
+  "colors": [
+    "#ac6a35"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep smoky malt matured in dark oak."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 18
+        },
+        {
+          "kind": "item",
+          "key": "charcoal",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 15,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 29,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

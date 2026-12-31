@@ -1,0 +1,77 @@
+{
+  "id": "holiday_cranberry_spritz",
+  "name": "Holiday Cranberry Spritz",
+  "names": [
+    "Unbalanced Holiday Cranberry Spritz",
+    "Holiday Cranberry Spritz",
+    "Fine Holiday Cranberry Spritz"
+  ],
+  "colors": [
+    "#d47e8a"
+  ],
+  "category": "alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright festive ruby fruit and light wine."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "rose_bush",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 9,
+    "toxins": "5/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

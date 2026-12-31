@@ -1,0 +1,71 @@
+{
+  "id": "mongolian_arkhi",
+  "name": "Mongolian Arkhi",
+  "names": [
+    "Rough Mongolian Arkhi",
+    "Mongolian Arkhi",
+    "Fine Mongolian Arkhi"
+  ],
+  "colors": [
+    "#e5dfcd"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Smooth distilled dairy-inspired spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 20,
+    "toxins": "12/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,71 @@
+{
+  "id": "poitin",
+  "name": "Poitin",
+  "names": [
+    "Rough Poitin",
+    "Poitin",
+    "Fine Poitin"
+  ],
+  "colors": [
+    "#eceee9"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold unaged grain and starch."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 13
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    }
+  ],
+  "modifiers": {
+    "alcohol": 32,
+    "toxins": "19/11/5"
+  },
+  "effects": [],
+  "message": ""
+}

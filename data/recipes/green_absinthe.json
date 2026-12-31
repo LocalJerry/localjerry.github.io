@@ -1,0 +1,68 @@
+{
+  "id": "green_absinthe",
+  "name": "Green Absinthe",
+  "names": [
+    "Poor Absinthe",
+    "Green Absinthe",
+    "Bright Green Absinthe"
+  ],
+  "colors": [
+    "#9ed845"
+  ],
+  "category": "alcoholic",
+  "group": "absinthe",
+  "groupName": "Absinthe",
+  "pathGroups": [
+    "liquor",
+    "absinthe"
+  ],
+  "difficulty": 9,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Looks poisonous"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "short_grass",
+          "quantity": 17
+        },
+        {
+          "kind": "item",
+          "key": "poisonous_potato",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 6
+    }
+  ],
+  "modifiers": {
+    "alcohol": 46,
+    "toxins": "40/30/20"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "poison/25-40"
+    },
+    {
+      "quality": 0,
+      "value": "instant_damage/2"
+    },
+    {
+      "quality": 0,
+      "value": "night_vision/40-60"
+    }
+  ],
+  "message": ""
+}

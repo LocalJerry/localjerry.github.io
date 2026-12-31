@@ -1,0 +1,88 @@
+{
+  "id": "banana_milk",
+  "name": "Banana Milk",
+  "names": [
+    "Unbalanced Banana Milk",
+    "Banana Milk",
+    "Premium Banana Milk"
+  ],
+  "colors": [
+    "#f1dda3"
+  ],
+  "category": "non_alcoholic",
+  "group": "dairy",
+  "groupName": "Milk & Dairy Drinks",
+  "pathGroups": [
+    "dairy"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft golden fruit-inspired milk."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "JUMP_BOOST/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "JUMP_BOOST/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/8"
+    },
+    {
+      "quality": 3,
+      "value": "JUMP_BOOST/0/30"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/10"
+    }
+  ],
+  "message": ""
+}

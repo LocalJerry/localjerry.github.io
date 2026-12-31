@@ -1,0 +1,88 @@
+{
+  "id": "iced_latte",
+  "name": "Iced Latte",
+  "names": [
+    "Unbalanced Iced Latte",
+    "Iced Latte",
+    "Premium Iced Latte"
+  ],
+  "colors": [
+    "#c9aa8a"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Chilled milk and mellow coffee notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/17"
+    }
+  ],
+  "message": ""
+}

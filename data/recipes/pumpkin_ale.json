@@ -1,0 +1,73 @@
+{
+  "id": "pumpkin_ale",
+  "name": "Pumpkin Ale",
+  "names": [
+    "Pumpkin Ale",
+    "Pumpkin Ale",
+    "Exquisite Pumpkin Ale"
+  ],
+  "colors": [
+    "#ff7518"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 2,
+      "value": "Rich with pumpkin and spice"
+    },
+    {
+      "quality": 3,
+      "value": "Perfectly spiced and deeply"
+    },
+    {
+      "quality": 3,
+      "value": "flavorful"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "pumpkin",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5.0,
+    "toxins": "3.3/2.5/1.3"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "resistance/1/100-220"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,108 @@
+{
+  "id": "nojito_strawberry",
+  "name": "Nojito Strawberry",
+  "names": [
+    "Unbalanced Nojito Strawberry",
+    "Nojito Strawberry",
+    "Premium Nojito Strawberry"
+  ],
+  "colors": [
+    "#e08b91"
+  ],
+  "category": "non_alcoholic",
+  "group": "mocktail",
+  "groupName": "Mocktails",
+  "pathGroups": [
+    "mocktail"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart red fruit and cool herbs."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/18"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/30"
+    }
+  ],
+  "message": ""
+}

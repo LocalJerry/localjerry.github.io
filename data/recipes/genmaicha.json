@@ -1,0 +1,75 @@
+{
+  "id": "genmaicha",
+  "name": "Genmaicha",
+  "names": [
+    "Weak Genmaicha",
+    "Genmaicha",
+    "Premium Genmaicha"
+  ],
+  "colors": [
+    "#b0a65a"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Green tea with toasted grain notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/18"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,93 @@
+{
+  "id": "brown_sugar_bubble_tea",
+  "name": "Brown Sugar Bubble Tea",
+  "names": [
+    "Unbalanced Brown Sugar Bubble Tea",
+    "Brown Sugar Bubble Tea",
+    "Premium Brown Sugar Bubble Tea"
+  ],
+  "colors": [
+    "#ba8b65"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet milk tea with chewy grain accents."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/18"
+    }
+  ],
+  "message": ""
+}

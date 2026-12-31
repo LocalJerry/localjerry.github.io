@@ -1,0 +1,72 @@
+{
+  "id": "belgian_lambic",
+  "name": "Belgian Lambic",
+  "names": [
+    "Rough Belgian Lambic",
+    "Belgian Lambic",
+    "Fine Belgian Lambic"
+  ],
+  "colors": [
+    "#c4a263"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rustic tart wheat character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

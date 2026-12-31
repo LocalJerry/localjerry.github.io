@@ -1,0 +1,72 @@
+{
+  "id": "sauternes",
+  "name": "Sauternes",
+  "names": [
+    "Rough Sauternes",
+    "Sauternes",
+    "Fine Sauternes"
+  ],
+  "colors": [
+    "#e7b964"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich golden fruit and rounded sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 14,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

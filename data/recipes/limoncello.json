@@ -1,0 +1,72 @@
+{
+  "id": "limoncello",
+  "name": "Limoncello",
+  "names": [
+    "Rough Limoncello",
+    "Limoncello",
+    "Fine Limoncello"
+  ],
+  "colors": [
+    "#f2db63"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet bright citrus-inspired flavor."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    }
+  ],
+  "modifiers": {
+    "alcohol": 19,
+    "toxins": "11/7/3"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,71 @@
+{
+  "id": "diamond_glacier_vodka",
+  "name": "Diamond Glacier Vodka",
+  "names": [
+    "Rough Diamond Glacier Vodka",
+    "Diamond Glacier Vodka",
+    "Fine Diamond Glacier Vodka"
+  ],
+  "colors": [
+    "#a4e3ee"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rare crystal-clear icy spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "diamond",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 16
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    }
+  ],
+  "modifiers": {
+    "alcohol": 29,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

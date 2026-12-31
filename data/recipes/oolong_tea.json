@@ -1,0 +1,75 @@
+{
+  "id": "oolong_tea",
+  "name": "Oolong Tea",
+  "names": [
+    "Weak Oolong Tea",
+    "Oolong Tea",
+    "Premium Oolong Tea"
+  ],
+  "colors": [
+    "#bf9e54"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Partially oxidized tea character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/26"
+    }
+  ],
+  "message": ""
+}

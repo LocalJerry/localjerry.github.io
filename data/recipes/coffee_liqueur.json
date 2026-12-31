@@ -1,0 +1,77 @@
+{
+  "id": "coffee_liqueur",
+  "name": "Coffee Liqueur",
+  "names": [
+    "Rough Coffee Liqueur",
+    "Coffee Liqueur",
+    "Fine Coffee Liqueur"
+  ],
+  "colors": [
+    "#40261b"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich coffee-like character and sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 17,
+    "toxins": "10/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

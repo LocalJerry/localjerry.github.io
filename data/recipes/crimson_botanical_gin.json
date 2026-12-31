@@ -1,0 +1,76 @@
+{
+  "id": "crimson_botanical_gin",
+  "name": "Crimson Botanical Gin",
+  "names": [
+    "Rough Crimson Botanical Gin",
+    "Crimson Botanical Gin",
+    "Fine Crimson Botanical Gin"
+  ],
+  "colors": [
+    "#c94b58"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Earthy crimson botanical spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "crimson_fungus",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "nether_wart",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "crimson"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

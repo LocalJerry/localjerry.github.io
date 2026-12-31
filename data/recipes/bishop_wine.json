@@ -1,0 +1,82 @@
+{
+  "id": "bishop_wine",
+  "name": "Bishop Wine",
+  "names": [
+    "Unbalanced Bishop Wine",
+    "Bishop Wine",
+    "Fine Bishop Wine"
+  ],
+  "colors": [
+    "#903c3a"
+  ],
+  "category": "alcoholic",
+  "group": "historical_drinks",
+  "groupName": "Historical & Medieval Drinks",
+  "pathGroups": [
+    "historical_drinks"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep fruit with warming aromatic notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 16,
+    "toxins": "10/6/2"
+  },
+  "effects": [],
+  "message": ""
+}

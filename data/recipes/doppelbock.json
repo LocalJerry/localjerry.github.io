@@ -1,0 +1,73 @@
+{
+  "id": "doppelbock",
+  "name": "Doppelbock",
+  "names": [
+    "Rough Doppelbock",
+    "Doppelbock",
+    "Reserve Doppelbock"
+  ],
+  "colors": [
+    "#623320"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Intense toasted malt and caramel notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 14,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,76 @@
+{
+  "id": "withers_black_rum",
+  "name": "Wither's Black Rum",
+  "names": [
+    "Rough Wither's Black Rum",
+    "Wither's Black Rum",
+    "Exceptional Wither's Black Rum"
+  ],
+  "colors": [
+    "#342b38"
+  ],
+  "category": "alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 10,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Intense dark cane character and shadowy notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "coal",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "wither_rose",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 12,
+      "barrel": "crimson"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 29,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

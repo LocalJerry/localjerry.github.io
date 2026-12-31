@@ -1,0 +1,55 @@
+{
+  "id": "absinthe",
+  "name": "Absinthe",
+  "names": [
+    "Poor Absinthe",
+    "Absinthe",
+    "Strong Absinthe"
+  ],
+  "colors": [
+    "#65ad54"
+  ],
+  "category": "alcoholic",
+  "group": "absinthe",
+  "groupName": "Absinthe",
+  "pathGroups": [
+    "liquor",
+    "absinthe"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "High proof liquor"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "short_grass",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 6
+    }
+  ],
+  "modifiers": {
+    "alcohol": 42,
+    "toxins": "32/16/8"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "POISON/15-25"
+    }
+  ],
+  "message": ""
+}

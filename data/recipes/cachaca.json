@@ -1,0 +1,76 @@
+{
+  "id": "cachaca",
+  "name": "Cachaca",
+  "names": [
+    "Rough Cachaca",
+    "Cachaca",
+    "Fine Cachaca"
+  ],
+  "colors": [
+    "#f2e2b0"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fresh cane with a grassy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "jungle"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

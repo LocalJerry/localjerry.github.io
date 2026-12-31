@@ -1,0 +1,72 @@
+{
+  "id": "vinho_verde",
+  "name": "Vinho Verde",
+  "names": [
+    "Rough Vinho Verde",
+    "Vinho Verde",
+    "Fine Vinho Verde"
+  ],
+  "colors": [
+    "#dce39b"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fresh orchard fruit and a light herbal edge."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 9,
+    "toxins": "5/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,53 @@
+{
+  "id": "white_tea",
+  "name": "White Tea",
+  "names": [
+    "White Tea"
+  ],
+  "colors": [
+    "#f4f1e6"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Luxurious!"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 1,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "flowering_azalea_leaves",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/10"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/20"
+    }
+  ],
+  "message": ""
+}

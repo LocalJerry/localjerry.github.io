@@ -1,0 +1,75 @@
+{
+  "id": "flat_white",
+  "name": "Flat White",
+  "names": [
+    "Weak Flat White",
+    "Flat White",
+    "Premium Flat White"
+  ],
+  "colors": [
+    "#ba9876"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Strong roast balanced with velvety milk."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/30"
+    }
+  ],
+  "message": ""
+}

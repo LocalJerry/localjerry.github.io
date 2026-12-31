@@ -1,0 +1,80 @@
+{
+  "id": "teh_tarik",
+  "name": "Teh Tarik",
+  "names": [
+    "Weak Teh Tarik",
+    "Teh Tarik",
+    "Premium Teh Tarik"
+  ],
+  "colors": [
+    "#c49867"
+  ],
+  "category": "non_alcoholic",
+  "group": "international_drinks",
+  "groupName": "International Alcohol-Free Drinks",
+  "pathGroups": [
+    "international_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Strong sweet milk tea."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/28"
+    }
+  ],
+  "message": ""
+}

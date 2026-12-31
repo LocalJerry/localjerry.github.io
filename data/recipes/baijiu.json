@@ -1,0 +1,76 @@
+{
+  "id": "baijiu",
+  "name": "Baijiu",
+  "names": [
+    "Rough Baijiu",
+    "Baijiu",
+    "Fine Baijiu"
+  ],
+  "colors": [
+    "#ede4c5"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold grain spirit with an earthy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "beetroot_seeds",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "bamboo"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 32,
+    "toxins": "19/11/5"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,70 @@
+{
+  "id": "lungo",
+  "name": "Lungo",
+  "names": [
+    "Weak Lungo",
+    "Lungo",
+    "Premium Lungo"
+  ],
+  "colors": [
+    "#543a29"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Longer, mellow roasted extraction."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/20"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/30"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/1/40"
+    }
+  ],
+  "message": ""
+}

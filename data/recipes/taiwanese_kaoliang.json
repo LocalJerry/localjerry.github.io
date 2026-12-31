@@ -1,0 +1,76 @@
+{
+  "id": "taiwanese_kaoliang",
+  "name": "Taiwanese Kaoliang",
+  "names": [
+    "Rough Taiwanese Kaoliang",
+    "Taiwanese Kaoliang",
+    "Fine Taiwanese Kaoliang"
+  ],
+  "colors": [
+    "#efe5cf"
+  ],
+  "category": "alcoholic",
+  "group": "regional_spirits",
+  "groupName": "Regional Spirits",
+  "pathGroups": [
+    "regional_spirits"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bold sorghum-inspired grain spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "bamboo",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "bamboo"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 33,
+    "toxins": "20/12/5"
+  },
+  "effects": [],
+  "message": ""
+}

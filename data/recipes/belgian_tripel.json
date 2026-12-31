@@ -1,0 +1,73 @@
+{
+  "id": "belgian_tripel",
+  "name": "Belgian Tripel",
+  "names": [
+    "Rough Belgian Tripel",
+    "Belgian Tripel",
+    "Reserve Belgian Tripel"
+  ],
+  "colors": [
+    "#e8b849"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden malt with a bright floral finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 6,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

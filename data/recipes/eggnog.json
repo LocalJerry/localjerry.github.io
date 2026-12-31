@@ -1,0 +1,61 @@
+{
+  "id": "eggnog",
+  "name": "Eggnog",
+  "names": [
+    "Egg Liquor",
+    "Eggnog",
+    "Advocaat"
+  ],
+  "colors": [
+    "#ffe680"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Made with raw egg"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "egg",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/3/1"
+  },
+  "effects": [],
+  "message": ""
+}

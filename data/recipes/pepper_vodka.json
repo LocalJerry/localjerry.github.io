@@ -1,0 +1,72 @@
+{
+  "id": "pepper_vodka",
+  "name": "Pepper Vodka",
+  "names": [
+    "Rough Pepper Vodka",
+    "Pepper Vodka",
+    "Fine Pepper Vodka"
+  ],
+  "colors": [
+    "#edc3b0"
+  ],
+  "category": "alcoholic",
+  "group": "vodka",
+  "groupName": "Vodka",
+  "pathGroups": [
+    "liquor",
+    "vodka"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A warming pepper-like finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "red_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 23,
+    "toxins": "14/8/3"
+  },
+  "effects": [],
+  "message": ""
+}

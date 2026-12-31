@@ -1,0 +1,53 @@
+{
+  "id": "vodka_sweet_berry",
+  "name": "Vodka Sweet Berry",
+  "names": [
+    "Vodka Sweet Berry"
+  ],
+  "colors": [
+    "#d18e8e"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fruity vibes"
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 21.0,
+    "toxins": "14.0/10.5/5.3"
+  },
+  "effects": [],
+  "message": ""
+}

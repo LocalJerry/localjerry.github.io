@@ -1,0 +1,66 @@
+{
+  "id": "iced_coffee",
+  "name": "Iced Coffee",
+  "names": [
+    "Watery Coffee",
+    "Iced Coffee",
+    "Strong Iced Coffee"
+  ],
+  "colors": [
+    "#202529"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 4,
+  "lore": [],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 1,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": -8,
+    "toxins": "-4/-5/-7"
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/45"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    }
+  ],
+  "message": ""
+}

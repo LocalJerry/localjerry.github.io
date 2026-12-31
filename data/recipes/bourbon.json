@@ -1,0 +1,77 @@
+{
+  "id": "bourbon",
+  "name": "Bourbon",
+  "names": [
+    "Rough Bourbon",
+    "Bourbon",
+    "Reserve Bourbon"
+  ],
+  "colors": [
+    "#ac692d"
+  ],
+  "category": "alcoholic",
+  "group": "whiskey",
+  "groupName": "Whiskey",
+  "pathGroups": [
+    "liquor",
+    "whiskey"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Sweet grain and mellow oak."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "15/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

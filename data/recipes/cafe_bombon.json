@@ -1,0 +1,88 @@
+{
+  "id": "cafe_bombon",
+  "name": "Cafe Bombon",
+  "names": [
+    "Weak Cafe Bombon",
+    "Cafe Bombon",
+    "Premium Cafe Bombon"
+  ],
+  "colors": [
+    "#b18a69"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rich espresso-style roast and sweet milk."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/16"
+    }
+  ],
+  "message": ""
+}

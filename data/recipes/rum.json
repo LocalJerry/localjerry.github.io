@@ -1,0 +1,68 @@
+{
+  "id": "rum",
+  "name": "Rum",
+  "names": [
+    "Sweet Rum",
+    "Rum",
+    "Exquisite Rum"
+  ],
+  "colors": [
+    "#ffbf54"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Too sweet to drink"
+    },
+    {
+      "quality": 2,
+      "value": "Spiced by the barrel"
+    },
+    {
+      "quality": 3,
+      "value": "Spiced Gold"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": "10/18/18",
+    "toxins": "6.7/9.0/4.5"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "saturation/0/300-420"
+    }
+  ],
+  "message": ""
+}

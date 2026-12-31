@@ -1,0 +1,85 @@
+{
+  "id": "candy_cane_cocoa",
+  "name": "Candy Cane Cocoa",
+  "names": [
+    "Weak Candy Cane Cocoa",
+    "Candy Cane Cocoa",
+    "Premium Candy Cane Cocoa"
+  ],
+  "colors": [
+    "#a47159"
+  ],
+  "category": "non_alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Cool herbal sweetness over warm cocoa."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/21"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/28"
+    }
+  ],
+  "message": ""
+}

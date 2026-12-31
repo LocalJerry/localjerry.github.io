@@ -1,0 +1,72 @@
+{
+  "id": "cognac",
+  "name": "Cognac",
+  "names": [
+    "Rough Cognac",
+    "Cognac",
+    "Reserve Cognac"
+  ],
+  "colors": [
+    "#ac5d2d"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mature fruit and rich oak character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 10,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 27,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pinot_noir",
+  "name": "Pinot Noir",
+  "names": [
+    "Rough Pinot Noir",
+    "Pinot Noir",
+    "Reserve Pinot Noir"
+  ],
+  "colors": [
+    "#9d354c"
+  ],
+  "category": "alcoholic",
+  "group": "wine",
+  "groupName": "Wine",
+  "pathGroups": [
+    "wine"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright red fruit and gentle floral notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 5,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12,
+    "toxins": "7/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

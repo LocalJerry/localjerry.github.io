@@ -1,0 +1,77 @@
+{
+  "id": "rotten_stout",
+  "name": "Rotten Stout",
+  "names": [
+    "Skunky Rotten Stout",
+    "Rotten Stout",
+    "Rotten Stout"
+  ],
+  "colors": [
+    "#2f4f4f"
+  ],
+  "category": "alcoholic",
+  "group": "stout",
+  "groupName": "Stout",
+  "pathGroups": [
+    "beers",
+    "stout"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Maybe zombies like this?"
+    },
+    {
+      "quality": 2,
+      "value": "Drinkable even though its content"
+    },
+    {
+      "quality": 3,
+      "value": "An acquired taste?"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "rotten_flesh",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6.0,
+    "toxins": "4.0/3.0/1.5"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "hunger/1-2/300-420"
+    },
+    {
+      "quality": 3,
+      "value": "haste/0-1/300-420"
+    }
+  ],
+  "message": ""
+}

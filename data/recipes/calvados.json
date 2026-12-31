@@ -1,0 +1,72 @@
+{
+  "id": "calvados",
+  "name": "Calvados",
+  "names": [
+    "Rough Calvados",
+    "Calvados",
+    "Reserve Calvados"
+  ],
+  "colors": [
+    "#c78138"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Concentrated orchard fruit and oak."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 8,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 24,
+    "toxins": "14/8/4"
+  },
+  "effects": [],
+  "message": ""
+}

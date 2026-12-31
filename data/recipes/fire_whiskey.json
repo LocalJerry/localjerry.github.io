@@ -1,0 +1,55 @@
+{
+  "id": "fire_whiskey",
+  "name": "Burning Whiskey",
+  "names": [
+    "Powdery Whiskey",
+    "Burning Whiskey",
+    "Blazing Whiskey"
+  ],
+  "colors": [
+    "#ed942d"
+  ],
+  "category": "alcoholic",
+  "group": "whiskey",
+  "groupName": "Whiskey",
+  "pathGroups": [
+    "liquor",
+    "whiskey"
+  ],
+  "difficulty": 7,
+  "lore": [],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "blaze_powder",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 18,
+      "barrel": "spruce"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 28,
+    "toxins": "20/10/5"
+  },
+  "effects": [],
+  "message": "You get a burning feeling in your mouth"
+}

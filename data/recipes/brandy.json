@@ -1,0 +1,55 @@
+{
+  "id": "brandy",
+  "name": "Brandy",
+  "names": [
+    "Unsightly Brandy",
+    "Brandy",
+    "French Brandy"
+  ],
+  "colors": [
+    "#cc7241"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Scandaleux! Imbuvable!!!"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 4
+    },
+    {
+      "type": "age",
+      "years": 12,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 35,
+    "toxins": "20/10/5"
+  },
+  "effects": [],
+  "message": ""
+}

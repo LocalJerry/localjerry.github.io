@@ -1,0 +1,98 @@
+{
+  "id": "fermented_ginger_tonic",
+  "name": "Fermented Ginger Tonic",
+  "names": [
+    "Weak Fermented Ginger Tonic",
+    "Fermented Ginger Tonic",
+    "Premium Fermented Ginger Tonic"
+  ],
+  "colors": [
+    "#d9b86c"
+  ],
+  "category": "non_alcoholic",
+  "group": "fermented_drinks",
+  "groupName": "Alcohol-Free Fermented Drinks",
+  "pathGroups": [
+    "fermented_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart warming root-inspired tonic."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "jungle_sapling",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "RESISTANCE/0/7"
+    },
+    {
+      "quality": 2,
+      "value": "RESISTANCE/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/15"
+    },
+    {
+      "quality": 3,
+      "value": "RESISTANCE/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/20"
+    }
+  ],
+  "message": ""
+}

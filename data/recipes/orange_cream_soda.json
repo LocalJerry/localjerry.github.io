@@ -1,0 +1,98 @@
+{
+  "id": "orange_cream_soda",
+  "name": "Orange Cream Soda",
+  "names": [
+    "Unbalanced Orange Cream Soda",
+    "Orange Cream Soda",
+    "Premium Orange Cream Soda"
+  ],
+  "colors": [
+    "#f4b778"
+  ],
+  "category": "non_alcoholic",
+  "group": "soda",
+  "groupName": "Sodas",
+  "pathGroups": [
+    "soda"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Orange-inspired sweetness and cream."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "NIGHT_VISION/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/13"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/35"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/17"
+    }
+  ],
+  "message": ""
+}

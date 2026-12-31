@@ -1,0 +1,55 @@
+{
+  "id": "earl_gray",
+  "name": "Black Tea",
+  "names": [
+    "Black Tea",
+    "Black Tea",
+    "Earl Gray"
+  ],
+  "colors": [
+    "#202529"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Refreshing and energizing"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 1,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/8"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/15"
+    }
+  ],
+  "message": ""
+}

@@ -1,0 +1,82 @@
+{
+  "id": "vesper_martini",
+  "name": "Vesper Martini",
+  "names": [
+    "Unbalanced Vesper Martini",
+    "Vesper Martini",
+    "Fine Vesper Martini"
+  ],
+  "colors": [
+    "#e8dfba"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_cocktails",
+  "groupName": "Specialty Cocktails",
+  "pathGroups": [
+    "specialty_cocktails"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Crisp botanicals and clean grain notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 27,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

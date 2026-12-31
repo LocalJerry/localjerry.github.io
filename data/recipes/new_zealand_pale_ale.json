@@ -1,0 +1,72 @@
+{
+  "id": "new_zealand_pale_ale",
+  "name": "New Zealand Pale Ale",
+  "names": [
+    "Rough New Zealand Pale Ale",
+    "New Zealand Pale Ale",
+    "Fine New Zealand Pale Ale"
+  ],
+  "colors": [
+    "#d6ad4f"
+  ],
+  "category": "alcoholic",
+  "group": "regional_beers",
+  "groupName": "Regional Beers & Ales",
+  "pathGroups": [
+    "regional_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright fruit and a dry herbal finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "acacia"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,93 @@
+{
+  "id": "vietnamese_iced_coffee",
+  "name": "Vietnamese Iced Coffee",
+  "names": [
+    "Unbalanced Vietnamese Iced Coffee",
+    "Vietnamese Iced Coffee",
+    "Premium Vietnamese Iced Coffee"
+  ],
+  "colors": [
+    "#a47a57"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Strong chilled roast and sweet creamy milk."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "snow",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/32"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/12"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/42"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/15"
+    }
+  ],
+  "message": ""
+}

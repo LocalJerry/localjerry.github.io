@@ -1,0 +1,75 @@
+{
+  "id": "blue_lotus_tea",
+  "name": "Blue Lotus Tea",
+  "names": [
+    "Weak Blue Lotus Tea",
+    "Blue Lotus Tea",
+    "Premium Blue Lotus Tea"
+  ],
+  "colors": [
+    "#7ba8c0"
+  ],
+  "category": "non_alcoholic",
+  "group": "botanical_infusions",
+  "groupName": "Botanical Infusions",
+  "pathGroups": [
+    "botanical_infusions"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mild aquatic floral-inspired character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "blue_orchid",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "lily_pad",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/14"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/18"
+    }
+  ],
+  "message": ""
+}

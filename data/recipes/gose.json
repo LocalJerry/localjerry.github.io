@@ -1,0 +1,73 @@
+{
+  "id": "gose",
+  "name": "Gose",
+  "names": [
+    "Rough Gose",
+    "Gose",
+    "Fine Gose"
+  ],
+  "colors": [
+    "#e6c967"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tangy wheat with a subtle briny note."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "kelp",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 4,
+    "toxins": "2/1/1"
+  },
+  "effects": [],
+  "message": ""
+}

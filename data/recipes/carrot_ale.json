@@ -1,0 +1,81 @@
+{
+  "id": "carrot_ale",
+  "name": "Carrot Ale",
+  "names": [
+    "Orange Ale",
+    "Carrot Ale",
+    "Dutch Carrot Ale"
+  ],
+  "colors": [
+    "#ffa500"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "With hints of carrot"
+    },
+    {
+      "quality": 2,
+      "value": "Carrots are good for you..."
+    },
+    {
+      "quality": 2,
+      "value": "Always"
+    },
+    {
+      "quality": 3,
+      "value": "From the land of orange"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "carrot",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6.0,
+    "toxins": "4.0/3.0/1.5"
+  },
+  "effects": [
+    {
+      "quality": 2,
+      "value": "night_vision/1/100-220"
+    },
+    {
+      "quality": 3,
+      "value": "night_vision/1/300-420"
+    }
+  ],
+  "message": ""
+}

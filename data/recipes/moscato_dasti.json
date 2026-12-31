@@ -1,0 +1,72 @@
+{
+  "id": "moscato_dasti",
+  "name": "Moscato d'Asti",
+  "names": [
+    "Rough Moscato d'Asti",
+    "Moscato d'Asti",
+    "Fine Moscato d'Asti"
+  ],
+  "colors": [
+    "#f0dfab"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft sweet floral fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

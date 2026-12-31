@@ -1,0 +1,59 @@
+{
+  "id": "mead",
+  "name": "Mead",
+  "names": [
+    "Mead",
+    "Mead",
+    "Viking Mead"
+  ],
+  "colors": [
+    "#ffaa00"
+  ],
+  "category": "alcoholic",
+  "group": "mead",
+  "groupName": "Mead",
+  "pathGroups": [
+    "mead"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "A divine mead"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5.0,
+    "toxins": "3.3/2.5/1.3"
+  },
+  "effects": [
+    {
+      "quality": 3,
+      "value": "absorption/0-1/300-420"
+    }
+  ],
+  "message": ""
+}

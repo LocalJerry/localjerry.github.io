@@ -1,0 +1,75 @@
+{
+  "id": "matcha",
+  "name": "Matcha",
+  "names": [
+    "Weak Matcha",
+    "Matcha",
+    "Premium Matcha"
+  ],
+  "colors": [
+    "#78a950"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dense vivid green tea character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "HASTE/0/15"
+    },
+    {
+      "quality": 2,
+      "value": "HASTE/0/23"
+    },
+    {
+      "quality": 3,
+      "value": "HASTE/0/30"
+    }
+  ],
+  "message": ""
+}

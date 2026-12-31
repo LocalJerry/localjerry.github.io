@@ -1,0 +1,72 @@
+{
+  "id": "pastis",
+  "name": "Pastis",
+  "names": [
+    "Rough Pastis",
+    "Pastis",
+    "Fine Pastis"
+  ],
+  "colors": [
+    "#b9c978"
+  ],
+  "category": "alcoholic",
+  "group": "absinthe",
+  "groupName": "Absinthe",
+  "pathGroups": [
+    "liquor",
+    "absinthe"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Distinct aromatic herbs and soft sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    }
+  ],
+  "modifiers": {
+    "alcohol": 27,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}

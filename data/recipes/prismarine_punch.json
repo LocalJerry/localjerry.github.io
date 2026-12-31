@@ -1,0 +1,93 @@
+{
+  "id": "prismarine_punch",
+  "name": "Prismarine Punch",
+  "names": [
+    "Unbalanced Prismarine Punch",
+    "Prismarine Punch",
+    "Premium Prismarine Punch"
+  ],
+  "colors": [
+    "#75c5bf"
+  ],
+  "category": "non_alcoholic",
+  "group": "minecraft_drinks",
+  "groupName": "Minecraft Specialty Drinks",
+  "pathGroups": [
+    "minecraft_drinks"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Cool ocean-blue melon character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "prismarine_shard",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "kelp",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "CONDUIT_POWER/0/33"
+    },
+    {
+      "quality": 2,
+      "value": "CONDUIT_POWER/0/49"
+    },
+    {
+      "quality": 2,
+      "value": "DOLPHINS_GRACE/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "CONDUIT_POWER/0/65"
+    },
+    {
+      "quality": 3,
+      "value": "DOLPHINS_GRACE/0/25"
+    }
+  ],
+  "message": ""
+}

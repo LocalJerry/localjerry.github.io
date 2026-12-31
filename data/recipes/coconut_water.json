@@ -1,0 +1,80 @@
+{
+  "id": "coconut_water",
+  "name": "Coconut Water",
+  "names": [
+    "Unbalanced Coconut Water",
+    "Coconut Water",
+    "Premium Coconut Water"
+  ],
+  "colors": [
+    "#e8e8cd"
+  ],
+  "category": "non_alcoholic",
+  "group": "sports_energy",
+  "groupName": "Sports & Energy-Style Drinks",
+  "pathGroups": [
+    "sports_energy"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light milky tropical-inspired drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "melon_slice",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "WATER_BREATHING/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "WATER_BREATHING/0/20"
+    },
+    {
+      "quality": 3,
+      "value": "WATER_BREATHING/0/26"
+    }
+  ],
+  "message": ""
+}

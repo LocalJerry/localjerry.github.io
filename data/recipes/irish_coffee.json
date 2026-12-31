@@ -1,0 +1,62 @@
+{
+  "id": "irish_coffee",
+  "name": "Irish Coffee",
+  "names": [
+    "Irish Coffee"
+  ],
+  "colors": [
+    "#202529"
+  ],
+  "category": "alcoholic",
+  "group": "cocktail",
+  "groupName": "Cocktail",
+  "pathGroups": [
+    "cocktail"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "Only for the most"
+    },
+    {
+      "quality": 3,
+      "value": "sophisticated alcoholics"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 25,
+    "toxins": "12/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

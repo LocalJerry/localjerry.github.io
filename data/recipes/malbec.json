@@ -1,0 +1,72 @@
+{
+  "id": "malbec",
+  "name": "Malbec",
+  "names": [
+    "Rough Malbec",
+    "Malbec",
+    "Fine Malbec"
+  ],
+  "colors": [
+    "#622440"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dense dark fruit with roasted accents."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 7,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 14,
+    "toxins": "8/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

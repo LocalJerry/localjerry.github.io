@@ -1,0 +1,83 @@
+{
+  "id": "bamboo_sake",
+  "name": "Bamboo Sake",
+  "names": [
+    "Basic Bamboo Sake",
+    "Bamboo Sake",
+    "Exquisite Bamboo Sake"
+  ],
+  "colors": [
+    "#a4d94c",
+    "#d7ff99",
+    "#d7ff99"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 6,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "A cloudy sake with bamboo"
+    },
+    {
+      "quality": 1,
+      "value": "bits at the bottom"
+    },
+    {
+      "quality": 2,
+      "value": "Clear sake"
+    },
+    {
+      "quality": 3,
+      "value": "From the freshest"
+    },
+    {
+      "quality": 3,
+      "value": "bamboo sprouts"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "bamboo",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "bamboo"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12.0,
+    "toxins": "8.0/6.0/3.0"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "jump_boost/0-1/300-420"
+    }
+  ],
+  "message": ""
+}

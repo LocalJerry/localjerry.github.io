@@ -1,0 +1,72 @@
+{
+  "id": "tokaji_aszu",
+  "name": "Tokaji Aszu",
+  "names": [
+    "Rough Tokaji Aszu",
+    "Tokaji Aszu",
+    "Fine Tokaji Aszu"
+  ],
+  "colors": [
+    "#d6a552"
+  ],
+  "category": "alcoholic",
+  "group": "specialty_wines",
+  "groupName": "Specialty Wines",
+  "pathGroups": [
+    "specialty_wines"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Concentrated golden fruit and honey."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 12
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 10,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15,
+    "toxins": "9/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,66 @@
+{
+  "id": "coffee",
+  "name": "Coffee",
+  "names": [
+    "Stale Coffee",
+    "Coffee",
+    "Strong Coffee"
+  ],
+  "colors": [
+    "#202529"
+  ],
+  "category": "non_alcoholic",
+  "group": "coffee",
+  "groupName": "Coffee",
+  "pathGroups": [
+    "coffee"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Probably a week old"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 12
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": -6,
+    "toxins": "-2/-3/-4"
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/23"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/34"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/45"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/8"
+    }
+  ],
+  "message": ""
+}

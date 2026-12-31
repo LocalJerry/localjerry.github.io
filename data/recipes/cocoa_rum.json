@@ -1,0 +1,84 @@
+{
+  "id": "cocoa_rum",
+  "name": "Cocoa Rum",
+  "names": [
+    "Cloudy Cocoa Rum",
+    "Cocoa Rum",
+    "Exquisite Cocoa Rum"
+  ],
+  "colors": [
+    "#3b170b"
+  ],
+  "category": "alcoholic",
+  "group": "rum",
+  "groupName": "Rum",
+  "pathGroups": [
+    "liquor",
+    "rum"
+  ],
+  "difficulty": 7,
+  "lore": [
+    {
+      "quality": 1,
+      "value": "Cloudy rum with chocolate hints"
+    },
+    {
+      "quality": 3,
+      "value": "Perfectly balanced with"
+    },
+    {
+      "quality": 3,
+      "value": "hints of bitterness"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 15,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 7
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "brew",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "jungle"
+    }
+  ],
+  "modifiers": {
+    "alcohol": "18/20/23",
+    "toxins": "12.0/10.0/5.8"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "strength/0-1/300-420"
+    },
+    {
+      "quality": 0,
+      "value": "saturation/1/300-420"
+    }
+  ],
+  "message": ""
+}

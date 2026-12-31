@@ -1,0 +1,51 @@
+{
+  "id": "beer",
+  "name": "Beer",
+  "names": [
+    "Skunky Beer",
+    "Beer",
+    "Fine Beer"
+  ],
+  "colors": [
+    "#ffd333"
+  ],
+  "category": "alcoholic",
+  "group": "beer",
+  "groupName": "Beer",
+  "pathGroups": [
+    "beers",
+    "beer"
+  ],
+  "difficulty": 1,
+  "lore": [
+    {
+      "quality": 3,
+      "value": "Crisp taste"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "any"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

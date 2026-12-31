@@ -1,0 +1,73 @@
+{
+  "id": "flanders_red_ale",
+  "name": "Flanders Red Ale",
+  "names": [
+    "Rough Flanders Red Ale",
+    "Flanders Red Ale",
+    "Reserve Flanders Red Ale"
+  ],
+  "colors": [
+    "#9f312b"
+  ],
+  "category": "alcoholic",
+  "group": "ale",
+  "groupName": "Ale",
+  "pathGroups": [
+    "beers",
+    "ale"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tart red fruit and mellow oak character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 10,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 7,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "4/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

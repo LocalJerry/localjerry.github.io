@@ -1,0 +1,93 @@
+{
+  "id": "autumn_harvest_punch",
+  "name": "Autumn Harvest Punch",
+  "names": [
+    "Unbalanced Autumn Harvest Punch",
+    "Autumn Harvest Punch",
+    "Premium Autumn Harvest Punch"
+  ],
+  "colors": [
+    "#dba65d"
+  ],
+  "category": "non_alcoholic",
+  "group": "seasonal_drinks",
+  "groupName": "Seasonal Drinks",
+  "pathGroups": [
+    "seasonal_drinks"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Orchard fruit with mellow autumn notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "pumpkin",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/14"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/21"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/28"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/0/12"
+    }
+  ],
+  "message": ""
+}

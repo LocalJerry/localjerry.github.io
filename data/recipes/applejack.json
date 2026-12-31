@@ -1,0 +1,72 @@
+{
+  "id": "applejack",
+  "name": "Applejack",
+  "names": [
+    "Basic Applejack",
+    "Applejack",
+    "Exquisite Applejack"
+  ],
+  "colors": [
+    "#ffd700"
+  ],
+  "category": "alcoholic",
+  "group": "cider",
+  "groupName": "Cider",
+  "pathGroups": [
+    "cider"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 2,
+      "value": "Well-balanced"
+    },
+    {
+      "quality": 3,
+      "value": "A superb applejack, bursting"
+    },
+    {
+      "quality": 3,
+      "value": "with the essence of fresh apples"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 20,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8.0,
+    "toxins": "5.3/4.0/2.0"
+  },
+  "effects": [
+    {
+      "quality": 0,
+      "value": "strength/0-1/200-420"
+    }
+  ],
+  "message": ""
+}

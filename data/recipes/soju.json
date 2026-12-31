@@ -1,0 +1,67 @@
+{
+  "id": "soju",
+  "name": "Soju",
+  "names": [
+    "Rough Soju",
+    "Soju",
+    "Fine Soju"
+  ],
+  "colors": [
+    "#e8f0e9"
+  ],
+  "category": "alcoholic",
+  "group": "liquor",
+  "groupName": "Liquor",
+  "pathGroups": [
+    "liquor",
+    "liquor"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light clean grain and starch character."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    }
+  ],
+  "modifiers": {
+    "alcohol": 17,
+    "toxins": "10/6/3"
+  },
+  "effects": [],
+  "message": ""
+}

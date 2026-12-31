@@ -1,0 +1,71 @@
+{
+  "id": "herb_tea",
+  "name": "Herb Tea",
+  "names": [
+    "Herb Tea"
+  ],
+  "colors": [
+    "#49fc61"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "No caffeine, still soothing"
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "birch_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "azure_bluet",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {},
+  "effects": [
+    {
+      "quality": 1,
+      "value": "REGENERATION/0/6"
+    },
+    {
+      "quality": 2,
+      "value": "REGENERATION/0/9"
+    },
+    {
+      "quality": 2,
+      "value": "RESISTANCE/0/9"
+    },
+    {
+      "quality": 3,
+      "value": "REGENERATION/1/12"
+    },
+    {
+      "quality": 3,
+      "value": "RESISTANCE/0/12"
+    }
+  ],
+  "message": ""
+}

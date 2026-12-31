@@ -1,0 +1,76 @@
+{
+  "id": "extra_anejo_tequila",
+  "name": "Extra Anejo Tequila",
+  "names": [
+    "Rough Extra Anejo Tequila",
+    "Extra Anejo Tequila",
+    "Fine Extra Anejo Tequila"
+  ],
+  "colors": [
+    "#cf9b55"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Deep mature agave-inspired spirit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 13,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cactus",
+          "quantity": 14
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 3
+    },
+    {
+      "type": "age",
+      "years": 14,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 29,
+    "toxins": "17/10/4"
+  },
+  "effects": [],
+  "message": ""
+}

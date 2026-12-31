@@ -1,0 +1,72 @@
+{
+  "id": "grand_cru_burgundy",
+  "name": "Grand Cru Burgundy",
+  "names": [
+    "Rough Grand Cru Burgundy",
+    "Grand Cru Burgundy",
+    "Fine Grand Cru Burgundy"
+  ],
+  "colors": [
+    "#88283c"
+  ],
+  "category": "alcoholic",
+  "group": "luxury_drinks",
+  "groupName": "Luxury & Reserve Drinks",
+  "pathGroups": [
+    "luxury_drinks"
+  ],
+  "difficulty": 8,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Intense fragrant red fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 16
+        },
+        {
+          "kind": "item",
+          "key": "rose_bush",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "beetroot",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 14,
+      "barrel": "cherry"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 15,
+    "toxins": "9/5/2"
+  },
+  "effects": [],
+  "message": ""
+}

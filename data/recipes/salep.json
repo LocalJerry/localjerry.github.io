@@ -1,0 +1,80 @@
+{
+  "id": "salep",
+  "name": "Salep",
+  "names": [
+    "Weak Salep",
+    "Salep",
+    "Premium Salep"
+  ],
+  "colors": [
+    "#e8dac1"
+  ],
+  "category": "non_alcoholic",
+  "group": "international_drinks",
+  "groupName": "International Alcohol-Free Drinks",
+  "pathGroups": [
+    "international_drinks"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Creamy orchid-inspired warm drink."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "white_tulip",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "ABSORPTION/0/11"
+    },
+    {
+      "quality": 2,
+      "value": "ABSORPTION/0/17"
+    },
+    {
+      "quality": 3,
+      "value": "ABSORPTION/0/22"
+    }
+  ],
+  "message": ""
+}

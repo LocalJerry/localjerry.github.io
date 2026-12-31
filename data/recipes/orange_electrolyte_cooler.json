@@ -1,0 +1,98 @@
+{
+  "id": "orange_electrolyte_cooler",
+  "name": "Orange Electrolyte Cooler",
+  "names": [
+    "Unbalanced Orange Electrolyte Cooler",
+    "Orange Electrolyte Cooler",
+    "Premium Orange Electrolyte Cooler"
+  ],
+  "colors": [
+    "#efb25c"
+  ],
+  "category": "non_alcoholic",
+  "group": "sports_energy",
+  "groupName": "Sports & Energy-Style Drinks",
+  "pathGroups": [
+    "sports_energy"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden fruit and light savory notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/18"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/27"
+    },
+    {
+      "quality": 2,
+      "value": "NIGHT_VISION/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/36"
+    },
+    {
+      "quality": 3,
+      "value": "NIGHT_VISION/0/25"
+    }
+  ],
+  "message": ""
+}

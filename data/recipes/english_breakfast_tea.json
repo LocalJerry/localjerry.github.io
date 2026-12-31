@@ -1,0 +1,75 @@
+{
+  "id": "english_breakfast_tea",
+  "name": "English Breakfast Tea",
+  "names": [
+    "Weak English Breakfast Tea",
+    "English Breakfast Tea",
+    "Premium English Breakfast Tea"
+  ],
+  "colors": [
+    "#b28b69"
+  ],
+  "category": "non_alcoholic",
+  "group": "tea",
+  "groupName": "Tea",
+  "pathGroups": [
+    "tea"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Full-bodied black tea with milk."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "acacia_leaves",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "milk_bucket",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 0,
+    "toxins": 0
+  },
+  "effects": [
+    {
+      "quality": 1,
+      "value": "SPEED/0/13"
+    },
+    {
+      "quality": 2,
+      "value": "SPEED/0/19"
+    },
+    {
+      "quality": 3,
+      "value": "SPEED/0/25"
+    }
+  ],
+  "message": ""
+}

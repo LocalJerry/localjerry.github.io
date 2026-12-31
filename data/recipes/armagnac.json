@@ -1,0 +1,72 @@
+{
+  "id": "armagnac",
+  "name": "Armagnac",
+  "names": [
+    "Rough Armagnac",
+    "Armagnac",
+    "Reserve Armagnac"
+  ],
+  "colors": [
+    "#9e542c"
+  ],
+  "category": "alcoholic",
+  "group": "brandy",
+  "groupName": "Brandy",
+  "pathGroups": [
+    "liquor",
+    "brandy"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Rustic fruit and toasted wood."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "Nicely balanced."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 11,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 9
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "distill",
+      "runs": 2
+    },
+    {
+      "type": "age",
+      "years": 9,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 26,
+    "toxins": "16/9/4"
+  },
+  "effects": [],
+  "message": ""
+}
