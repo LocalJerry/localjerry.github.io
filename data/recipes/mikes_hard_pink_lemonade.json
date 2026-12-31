@@ -1,0 +1,78 @@
+{
+  "id": "mikes_hard_pink_lemonade",
+  "name": "Mike's Hard Pink Lemonade",
+  "names": [
+    "Unbalanced Mike's Hard Pink Lemonade",
+    "Mike's Hard Pink Lemonade",
+    "Premium Mike's Hard Pink Lemonade"
+  ],
+  "colors": [
+    "#efa0ba"
+  ],
+  "category": "alcoholic",
+  "group": "hard_lemonades",
+  "groupName": "Hard Lemonades",
+  "pathGroups": [
+    "commercial",
+    "hard_lemonades"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Blushing floral lemonade with tart golden fruit."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,78 @@
+{
+  "id": "woodchuck_amber",
+  "name": "Woodchuck Amber",
+  "names": [
+    "Cloudy Woodchuck Amber",
+    "Woodchuck Amber",
+    "Fine Woodchuck Amber"
+  ],
+  "colors": [
+    "#c18445"
+  ],
+  "category": "alcoholic",
+  "group": "hard_ciders",
+  "groupName": "Commercial Hard Ciders",
+  "pathGroups": [
+    "commercial",
+    "hard_ciders"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Amber orchard fruit with gentle toasted notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

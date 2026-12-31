@@ -1,0 +1,73 @@
+{
+  "id": "miller_lite",
+  "name": "Miller Lite",
+  "names": [
+    "Cloudy Miller Lite",
+    "Miller Lite",
+    "Fine Miller Lite"
+  ],
+  "colors": [
+    "#f6e9b3"
+  ],
+  "category": "alcoholic",
+  "group": "mainstream_beers",
+  "groupName": "Mainstream Beers",
+  "pathGroups": [
+    "commercial",
+    "mainstream_beers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A pale, dry lager with a faint herbal bite."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 4,
+    "toxins": "2/1/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pabst_blue_ribbon",
+  "name": "Pabst Blue Ribbon",
+  "names": [
+    "Cloudy Pabst Blue Ribbon",
+    "Pabst Blue Ribbon",
+    "Fine Pabst Blue Ribbon"
+  ],
+  "colors": [
+    "#e6b95d"
+  ],
+  "category": "alcoholic",
+  "group": "mainstream_beers",
+  "groupName": "Mainstream Beers",
+  "pathGroups": [
+    "commercial",
+    "mainstream_beers"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Classic golden malt with a straightforward grain profile."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 7,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

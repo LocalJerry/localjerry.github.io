@@ -1,0 +1,78 @@
+{
+  "id": "simply_spiked_signature_lemonade",
+  "name": "Simply Spiked Signature Lemonade",
+  "names": [
+    "Unbalanced Simply Spiked Signature Lemonade",
+    "Simply Spiked Signature Lemonade",
+    "Premium Simply Spiked Signature Lemonade"
+  ],
+  "colors": [
+    "#f1d165"
+  ],
+  "category": "alcoholic",
+  "group": "hard_lemonades",
+  "groupName": "Hard Lemonades",
+  "pathGroups": [
+    "commercial",
+    "hard_lemonades"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright fruit and a sweet-tart lemonade profile."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

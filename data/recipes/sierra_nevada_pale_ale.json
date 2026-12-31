@@ -1,0 +1,78 @@
+{
+  "id": "sierra_nevada_pale_ale",
+  "name": "Sierra Nevada Pale Ale",
+  "names": [
+    "Cloudy Sierra Nevada Pale Ale",
+    "Sierra Nevada Pale Ale",
+    "Fine Sierra Nevada Pale Ale"
+  ],
+  "colors": [
+    "#da963f"
+  ],
+  "category": "alcoholic",
+  "group": "craft_beers",
+  "groupName": "Craft & Specialty Beers",
+  "pathGroups": [
+    "commercial",
+    "craft_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Piney herbs, citrus-like floral notes and caramel-colored malt."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 9,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "spruce_leaves",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "spruce"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 6,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

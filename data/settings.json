@@ -43,7 +43,17 @@
     "specialty_cocktails": "Specialty Cocktails",
     "luxury_drinks": "Luxury & Reserve Drinks",
     "minecraft_drinks": "Minecraft Specialty Drinks",
-    "custom": "Custom Drinks"
+    "custom": "Custom Drinks",
+    "commercial": "Commercial Drinks",
+    "mainstream_beers": "Mainstream Beers",
+    "craft_beers": "Craft & Specialty Beers",
+    "hard_teas": "Hard Iced Teas",
+    "hard_lemonades": "Hard Lemonades",
+    "hard_seltzers": "Hard Seltzers",
+    "hard_ciders": "Commercial Hard Ciders",
+    "flavored_malt": "Flavored Malt Beverages",
+    "ready_to_drink": "Ready-to-Drink Cocktails",
+    "requested_cocktails": "Requested Cocktails"
   },
   "materialGroups": {}
 }

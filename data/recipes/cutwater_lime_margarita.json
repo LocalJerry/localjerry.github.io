@@ -1,0 +1,78 @@
+{
+  "id": "cutwater_lime_margarita",
+  "name": "Cutwater Lime Margarita",
+  "names": [
+    "Unbalanced Cutwater Lime Margarita",
+    "Cutwater Lime Margarita",
+    "Premium Cutwater Lime Margarita"
+  ],
+  "colors": [
+    "#c6dba5"
+  ],
+  "category": "alcoholic",
+  "group": "ready_to_drink",
+  "groupName": "Ready-to-Drink Cocktails",
+  "pathGroups": [
+    "commercial",
+    "ready_to_drink"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A concentrated green citrus-like botanical profile."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "cactus",
+          "quantity": 7
+        },
+        {
+          "kind": "item",
+          "key": "cactus_flower",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12,
+    "toxins": "8/5/3"
+  },
+  "effects": [],
+  "message": ""
+}

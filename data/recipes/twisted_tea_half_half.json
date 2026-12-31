@@ -1,0 +1,78 @@
+{
+  "id": "twisted_tea_half_half",
+  "name": "Twisted Tea Half & Half",
+  "names": [
+    "Unbalanced Twisted Tea Half & Half",
+    "Twisted Tea Half & Half",
+    "Premium Twisted Tea Half & Half"
+  ],
+  "colors": [
+    "#d8ae56"
+  ],
+  "category": "alcoholic",
+  "group": "hard_teas",
+  "groupName": "Hard Iced Teas",
+  "pathGroups": [
+    "commercial",
+    "hard_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "A balance of tea and lemonade-like brightness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "arizona_hard_sweet_tea",
+  "name": "AriZona Hard Sweet Tea",
+  "names": [
+    "Unbalanced AriZona Hard Sweet Tea",
+    "AriZona Hard Sweet Tea",
+    "Premium AriZona Hard Sweet Tea"
+  ],
+  "colors": [
+    "#a56a31"
+  ],
+  "category": "alcoholic",
+  "group": "hard_teas",
+  "groupName": "Hard Iced Teas",
+  "pathGroups": [
+    "commercial",
+    "hard_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Amber tea with rich cane and honeyed notes."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "honeycomb",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

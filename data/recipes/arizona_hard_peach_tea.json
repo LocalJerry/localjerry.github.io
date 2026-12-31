@@ -1,0 +1,83 @@
+{
+  "id": "arizona_hard_peach_tea",
+  "name": "AriZona Hard Peach Tea",
+  "names": [
+    "Unbalanced AriZona Hard Peach Tea",
+    "AriZona Hard Peach Tea",
+    "Premium AriZona Hard Peach Tea"
+  ],
+  "colors": [
+    "#eaa16e"
+  ],
+  "category": "alcoholic",
+  "group": "hard_teas",
+  "groupName": "Hard Iced Teas",
+  "pathGroups": [
+    "commercial",
+    "hard_teas"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft orchard fruit with floral tea and sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "birch_leaves",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "pink_petals",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "truly_blueberry",
+  "name": "Truly Blueberry",
+  "names": [
+    "Unbalanced Truly Blueberry",
+    "Truly Blueberry",
+    "Premium Truly Blueberry"
+  ],
+  "colors": [
+    "#9092ce"
+  ],
+  "category": "alcoholic",
+  "group": "hard_seltzers",
+  "groupName": "Hard Seltzers",
+  "pathGroups": [
+    "commercial",
+    "hard_seltzers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Soft blue floral and fruit notes with a cool finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cornflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

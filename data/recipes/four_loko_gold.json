@@ -1,0 +1,73 @@
+{
+  "id": "four_loko_gold",
+  "name": "Four Loko Gold",
+  "names": [
+    "Unbalanced Four Loko Gold",
+    "Four Loko Gold",
+    "Premium Four Loko Gold"
+  ],
+  "colors": [
+    "#dfa539"
+  ],
+  "category": "alcoholic",
+  "group": "flavored_malt",
+  "groupName": "Flavored Malt Beverages",
+  "pathGroups": [
+    "commercial",
+    "flavored_malt"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden fruit notes over a pronounced sweet malt base."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sunflower",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 12,
+    "toxins": "8/5/3"
+  },
+  "effects": [],
+  "message": ""
+}

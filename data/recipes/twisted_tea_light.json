@@ -1,0 +1,73 @@
+{
+  "id": "twisted_tea_light",
+  "name": "Twisted Tea Light",
+  "names": [
+    "Unbalanced Twisted Tea Light",
+    "Twisted Tea Light",
+    "Premium Twisted Tea Light"
+  ],
+  "colors": [
+    "#dcc287"
+  ],
+  "category": "alcoholic",
+  "group": "hard_teas",
+  "groupName": "Hard Iced Teas",
+  "pathGroups": [
+    "commercial",
+    "hard_teas"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Light tea with a cool, mild citrus finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 2,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "azalea_leaves",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 4,
+    "toxins": "2/1/1"
+  },
+  "effects": [],
+  "message": ""
+}

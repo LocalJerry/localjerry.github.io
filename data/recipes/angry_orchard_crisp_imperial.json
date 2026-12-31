@@ -1,0 +1,78 @@
+{
+  "id": "angry_orchard_crisp_imperial",
+  "name": "Angry Orchard Crisp Imperial",
+  "names": [
+    "Cloudy Angry Orchard Crisp Imperial",
+    "Angry Orchard Crisp Imperial",
+    "Fine Angry Orchard Crisp Imperial"
+  ],
+  "colors": [
+    "#cb8945"
+  ],
+  "category": "alcoholic",
+  "group": "hard_ciders",
+  "groupName": "Commercial Hard Ciders",
+  "pathGroups": [
+    "commercial",
+    "hard_ciders"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Full-bodied orchard fruit with deeper grain sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 10
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8,
+    "toxins": "5/3/2"
+  },
+  "effects": [],
+  "message": ""
+}

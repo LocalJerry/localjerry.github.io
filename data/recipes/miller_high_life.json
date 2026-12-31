@@ -1,0 +1,78 @@
+{
+  "id": "miller_high_life",
+  "name": "Miller High Life",
+  "names": [
+    "Cloudy Miller High Life",
+    "Miller High Life",
+    "Fine Miller High Life"
+  ],
+  "colors": [
+    "#e7be64"
+  ],
+  "category": "alcoholic",
+  "group": "mainstream_beers",
+  "groupName": "Mainstream Beers",
+  "pathGroups": [
+    "commercial",
+    "mainstream_beers"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Bright golden grain with a lively finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 2,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,83 @@
+{
+  "id": "rallydog_vodka_ade_berry_breeze",
+  "name": "Rally Dog Vodka Ade - Berry Breeze",
+  "names": [
+    "Unbalanced Rally Dog Vodka Ade - Berry Breeze",
+    "Rally Dog Vodka Ade - Berry Breeze",
+    "Premium Rally Dog Vodka Ade - Berry Breeze"
+  ],
+  "colors": [
+    "#ba8eaf"
+  ],
+  "category": "alcoholic",
+  "group": "ready_to_drink",
+  "groupName": "Ready-to-Drink Cocktails",
+  "pathGroups": [
+    "commercial",
+    "ready_to_drink"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mixed berries with a faint saline finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "dried_kelp",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

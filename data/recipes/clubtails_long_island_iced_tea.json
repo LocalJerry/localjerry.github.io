@@ -1,0 +1,88 @@
+{
+  "id": "clubtails_long_island_iced_tea",
+  "name": "Clubtails Long Island Iced Tea",
+  "names": [
+    "Unbalanced Clubtails Long Island Iced Tea",
+    "Clubtails Long Island Iced Tea",
+    "Premium Clubtails Long Island Iced Tea"
+  ],
+  "colors": [
+    "#c3934e"
+  ],
+  "category": "alcoholic",
+  "group": "ready_to_drink",
+  "groupName": "Ready-to-Drink Cocktails",
+  "pathGroups": [
+    "commercial",
+    "ready_to_drink"
+  ],
+  "difficulty": 5,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Amber cocktail-style citrus and cola notes over mixed bases."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 6,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 5
+        },
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cactus",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 10,
+    "toxins": "6/4/2"
+  },
+  "effects": [],
+  "message": ""
+}

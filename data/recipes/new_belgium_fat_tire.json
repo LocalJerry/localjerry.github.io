@@ -1,0 +1,78 @@
+{
+  "id": "new_belgium_fat_tire",
+  "name": "New Belgium Fat Tire",
+  "names": [
+    "Cloudy New Belgium Fat Tire",
+    "New Belgium Fat Tire",
+    "Fine New Belgium Fat Tire"
+  ],
+  "colors": [
+    "#d6a154"
+  ],
+  "category": "alcoholic",
+  "group": "craft_beers",
+  "groupName": "Craft & Specialty Beers",
+  "pathGroups": [
+    "commercial",
+    "craft_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Toasty biscuits and balanced grain sweetness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 8,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "honey_bottle",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 3,
+      "barrel": "oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

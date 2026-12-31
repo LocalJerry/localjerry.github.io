@@ -1,0 +1,78 @@
+{
+  "id": "high_noon_pineapple_vodka_seltzer",
+  "name": "High Noon Pineapple Vodka Seltzer",
+  "names": [
+    "Unbalanced High Noon Pineapple Vodka Seltzer",
+    "High Noon Pineapple Vodka Seltzer",
+    "Premium High Noon Pineapple Vodka Seltzer"
+  ],
+  "colors": [
+    "#f4d981"
+  ],
+  "category": "alcoholic",
+  "group": "ready_to_drink",
+  "groupName": "Ready-to-Drink Cocktails",
+  "pathGroups": [
+    "commercial",
+    "ready_to_drink"
+  ],
+  "difficulty": 3,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Tropical golden fruit with a cool, clean finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 4,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "potato",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sunflower",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

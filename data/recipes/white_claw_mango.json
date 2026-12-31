@@ -1,0 +1,73 @@
+{
+  "id": "white_claw_mango",
+  "name": "White Claw Mango",
+  "names": [
+    "Unbalanced White Claw Mango",
+    "White Claw Mango",
+    "Premium White Claw Mango"
+  ],
+  "colors": [
+    "#f4bf73"
+  ],
+  "category": "alcoholic",
+  "group": "hard_seltzers",
+  "groupName": "Hard Seltzers",
+  "pathGroups": [
+    "commercial",
+    "hard_seltzers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden tropical fruit with a light cool finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar_cane",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "orange_tulip",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "packed_ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

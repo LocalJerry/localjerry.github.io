@@ -1,0 +1,78 @@
+{
+  "id": "truly_wild_berry",
+  "name": "Truly Wild Berry",
+  "names": [
+    "Unbalanced Truly Wild Berry",
+    "Truly Wild Berry",
+    "Premium Truly Wild Berry"
+  ],
+  "colors": [
+    "#ba87b9"
+  ],
+  "category": "alcoholic",
+  "group": "hard_seltzers",
+  "groupName": "Hard Seltzers",
+  "pathGroups": [
+    "commercial",
+    "hard_seltzers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Mixed berry sweetness in a light, crisp base."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sweet_berries",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "allium",
+          "quantity": 1
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

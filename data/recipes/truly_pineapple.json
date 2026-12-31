@@ -1,0 +1,78 @@
+{
+  "id": "truly_pineapple",
+  "name": "Truly Pineapple",
+  "names": [
+    "Unbalanced Truly Pineapple",
+    "Truly Pineapple",
+    "Premium Truly Pineapple"
+  ],
+  "colors": [
+    "#f5d780"
+  ],
+  "category": "alcoholic",
+  "group": "hard_seltzers",
+  "groupName": "Hard Seltzers",
+  "pathGroups": [
+    "commercial",
+    "hard_seltzers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Golden tropical fruit in a pale, cool base."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "apple",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "sunflower",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 2
+        },
+        {
+          "kind": "item",
+          "key": "ice",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 5,
+    "toxins": "3/2/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,78 @@
+{
+  "id": "guinness_draught",
+  "name": "Guinness Draught",
+  "names": [
+    "Cloudy Guinness Draught",
+    "Guinness Draught",
+    "Fine Guinness Draught"
+  ],
+  "colors": [
+    "#30201b"
+  ],
+  "category": "alcoholic",
+  "group": "mainstream_beers",
+  "groupName": "Mainstream Beers",
+  "pathGroups": [
+    "commercial",
+    "mainstream_beers"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Dark roasted grain with cocoa-like bitterness."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 12,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 6
+        },
+        {
+          "kind": "item",
+          "key": "bread",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "cocoa_beans",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "fern",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 4,
+      "barrel": "dark_oak"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 4,
+    "toxins": "2/1/1"
+  },
+  "effects": [],
+  "message": ""
+}

@@ -1,0 +1,73 @@
+{
+  "id": "mikes_harder_lemonade",
+  "name": "Mike's HARDER Lemonade",
+  "names": [
+    "Unbalanced Mike's HARDER Lemonade",
+    "Mike's HARDER Lemonade",
+    "Premium Mike's HARDER Lemonade"
+  ],
+  "colors": [
+    "#f0cd43"
+  ],
+  "category": "alcoholic",
+  "group": "hard_lemonades",
+  "groupName": "Hard Lemonades",
+  "pathGroups": [
+    "commercial",
+    "hard_lemonades"
+  ],
+  "difficulty": 4,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Fuller grain and a pronounced citrus-like profile."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "mix",
+      "time": 5,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 8
+        },
+        {
+          "kind": "item",
+          "key": "dandelion",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "glow_berries",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "sugar",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "modifiers": {
+    "alcohol": 8,
+    "toxins": "5/3/2"
+  },
+  "effects": [],
+  "message": ""
+}

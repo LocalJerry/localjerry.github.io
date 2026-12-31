@@ -1,0 +1,73 @@
+{
+  "id": "keystone_light",
+  "name": "Keystone Light",
+  "names": [
+    "Cloudy Keystone Light",
+    "Keystone Light",
+    "Fine Keystone Light"
+  ],
+  "colors": [
+    "#f2e7c5"
+  ],
+  "category": "alcoholic",
+  "group": "mainstream_beers",
+  "groupName": "Mainstream Beers",
+  "pathGroups": [
+    "commercial",
+    "mainstream_beers"
+  ],
+  "difficulty": 2,
+  "lore": [
+    {
+      "quality": 0,
+      "value": "Pale malt with a simple, mild grassy finish."
+    },
+    {
+      "quality": 1,
+      "value": "The flavor is uneven."
+    },
+    {
+      "quality": 2,
+      "value": "A well-balanced brew."
+    },
+    {
+      "quality": 3,
+      "value": "Expertly prepared."
+    }
+  ],
+  "steps": [
+    {
+      "type": "cook",
+      "time": 3,
+      "cauldron": "water",
+      "ingredients": [
+        {
+          "kind": "item",
+          "key": "wheat",
+          "quantity": 3
+        },
+        {
+          "kind": "item",
+          "key": "wheat_seeds",
+          "quantity": 4
+        },
+        {
+          "kind": "item",
+          "key": "short_grass",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "type": "age",
+      "years": 1,
+      "barrel": "birch"
+    }
+  ],
+  "modifiers": {
+    "alcohol": 4,
+    "toxins": "2/1/1"
+  },
+  "effects": [],
+  "message": ""
+}
