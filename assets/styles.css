@@ -1,14 +1,15 @@
 :root {
     color-scheme:dark;
-    --bg:#141819;
-    --panel:#202528;
-    --panel2:#2a3032;
-    --line:#3e4749;
-    --ink:#eceeed;
-    --muted:#b5bdbc;
-    --gold:#f2bf62;
-    --aqua:#67e4df;
-    --accent:#67e4df;
+    --bg:#091422;
+    --panel:#12253C;
+    --panel2:#1B344F;
+    --line:#2B4865;
+    --ink:#F5F9FF;
+    --muted:#B7CBE0;
+    --gold:#F2C66D;
+    --aqua:#58DFE9;
+    --blue:#8CBFFF;
+    --accent:var(--aqua);
     --shadow:0 18px 60px #0007;
     --radius:14px;
     --font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
@@ -73,7 +74,7 @@ a {
     align-items:center;
     gap:20px;
     padding:16px max(24px,calc((100vw - 1440px)/2));
-    background:#1a1e20f5;
+    background:#0c1928f5;
     border-bottom:1px solid var(--line);
     backdrop-filter:blur(14px)
 }
@@ -92,8 +93,8 @@ a {
     height:41px;
     display:grid;
     place-items:center;
-    background:#2c3839;
-    border:1px solid #566567;
+    background:#152f49;
+    border:1px solid #345877;
     border-radius:12px
 }
 
@@ -136,19 +137,19 @@ a {
 }
 
 .btn:hover {
-    border-color:#72bdb9;
-    background:#314344
+    border-color:#4d80a7;
+    background:#203b55
 }
 
 .btn.active {
     color:var(--gold);
-    border-color:#8d743b;
-    background:#3a3022
+    border-color:#4a7fae;
+    background:#1d3857
 }
 
 .btn.primary {
     background:var(--aqua);
-    color:#172323;
+    color:#08202d;
     border:none
 }
 
@@ -234,7 +235,7 @@ a {
 .filters {
     border:1px solid var(--line);
     border-radius:var(--radius);
-    background:#1a1f21;
+    background:#0e1d30;
     position:sticky;
     top:91px;
     overflow:auto;
@@ -300,12 +301,12 @@ a {
 }
 
 .type-option:hover {
-    background:#2e3738
+    background:#1a3048
 }
 
 .type-option.active {
-    background:#223c3a;
-    border-color:#467f7b;
+    background:#183b52;
+    border-color:#37718f;
     color:var(--aqua);
     font-weight:700
 }
@@ -318,7 +319,7 @@ a {
 
 .select {
     width:100%;
-    background:#272f30;
+    background:#172c43;
     border:1px solid var(--line);
     border-radius:8px;
     padding:10px 32px 10px 11px;
@@ -379,12 +380,12 @@ a {
 }
 
 .searchinput::placeholder {
-    color:#a1afae
+    color:#97aec5
 }
 
 .searchinput:focus {
     border-color:var(--aqua);
-    box-shadow:0 0 0 3px #67e4df1a
+    box-shadow:0 0 0 3px #58dfe91a
 }
 
 .searchclear {
@@ -443,7 +444,7 @@ a {
 
 .view-toggle button.active {
     color:var(--ink);
-    background:#3d4a4a
+    background:#254762
 }
 
 .recipe-grid {
@@ -463,8 +464,8 @@ a {
 }
 
 .recipe-card:hover {
-    border-color:#779f9b;
-    background:#2e3738;
+    border-color:#4c86b3;
+    background:#1a3048;
     transform:translateY(-1px)
 }
 
@@ -494,7 +495,7 @@ a {
     flex:none;
     border:1px solid #ffffff12;
     border-radius:10px;
-    background:radial-gradient(ellipse at 50% 65%,color-mix(in srgb,var(--drink) 16%,transparent),transparent 73%),#171c1e;
+    background:radial-gradient(ellipse at 50% 65%,color-mix(in srgb,var(--drink) 16%,transparent),transparent 73%),#0c1b2c;
     display:grid;
     place-items:center
 }
@@ -505,7 +506,7 @@ a {
     position:relative;
     width:var(--bottle-width);
     height:var(--bottle-height);
-    border:2px solid #e8f1edbd;
+    border:2px solid #d1e8ffbd;
     border-radius:5px 5px 8px 8px;
     background:linear-gradient(90deg,#ffffff38 0 10%,transparent 10% 80%,#0002 80% 100%),linear-gradient(180deg,transparent 0 15%,var(--drink) 15% 100%);
     box-shadow:0 0 15px color-mix(in srgb,var(--drink) 24%,transparent);
@@ -520,10 +521,10 @@ a {
     left:50%;
     transform:translateX(-50%);
     height:12px;
-    border:2px solid #e8f1edbd;
+    border:2px solid #d1e8ffbd;
     border-bottom:0;
     border-radius:3px 3px 0 0;
-    background:#82918d
+    background:#6589a8
 }
 
 .bottle:after {
@@ -534,12 +535,12 @@ a {
     top:-16px;
     left:50%;
     transform:translateX(-50%);
-    background:#c2aa7a;
+    background:#F2C66D;
     border-radius:2px
 }
 
 .mark .bottle {
-    --drink:#67e4df;
+    --drink:#58DFE9;
     transform:scale(.64)
 }
 
@@ -572,7 +573,7 @@ a {
     line-height:1;
     border:0;
     background:transparent;
-    color:#b7bfbb;
+    color:#9eb4cc;
     font-size:21px
 }
 
@@ -631,7 +632,7 @@ a {
 .brew-summary {
     margin-top:9px;
     font-size:12px;
-    color:#c7cdcb;
+    color:#bbcde1;
     overflow-wrap:anywhere;
     display:flex;
     justify-content:space-between;
@@ -729,8 +730,8 @@ a {
 }
 
 .page-btn.current {
-    border-color:#6bb3af;
-    background:#24413f;
+    border-color:#4589b9;
+    background:#1b405c;
     color:var(--aqua)
 }
 
@@ -757,13 +758,13 @@ a {
 dialog {
     color:var(--ink);
     border:1px solid var(--line);
-    background:#1b2022;
+    background:#102136;
     box-shadow:var(--shadow);
     padding:0
 }
 
 dialog::backdrop {
-    background:#050707cc;
+    background:#030a16cc;
     backdrop-filter:blur(4px)
 }
 
@@ -786,7 +787,7 @@ dialog::backdrop {
     align-items:center;
     justify-content:space-between;
     gap:12px;
-    background:#1b2022f5;
+    background:#102136f5;
     position:sticky;
     top:0;
     z-index:3;
@@ -839,7 +840,7 @@ dialog::backdrop {
 
 .detail-lore {
     margin:0 0 22px;
-    color:#cbd0cd
+    color:#b8cbe0
 }
 
 .detail-stats {
@@ -937,7 +938,7 @@ dialog::backdrop {
     font-size:11px;
     letter-spacing:.04em;
     text-transform:uppercase;
-    background:#2c3535
+    background:#1b3048
 }
 
 .quality-table tr:last-child td {
@@ -1055,9 +1056,9 @@ dialog::backdrop {
     left:50%;
     transform:translateX(-50%);
     padding:11px 17px;
-    background:#24433e;
-    color:#edf9f6;
-    border:1px solid #67e4df;
+    background:#194866;
+    color:#f1faff;
+    border:1px solid #58DFE9;
     border-radius:9px;
     z-index:30;
     font-size:13px;
@@ -1439,7 +1440,7 @@ dialog::backdrop {
 }
 
 .build-visual {
-    background:#141819;
+    background:#091422;
     border:1px solid var(--line);
     border-radius:11px;
     padding:16px;
@@ -1517,7 +1518,7 @@ dialog::backdrop {
 }
 
 .build-layer {
-    background:#191e20;
+    background:#0d1c2e;
     border:1px solid var(--line);
     border-radius:10px;
     padding:12px;
@@ -1601,8 +1602,8 @@ dialog::backdrop {
 
 .build-tile.air {
     background:transparent;
-    border:1px dashed #55605c;
-    color:#9ca6a1
+    border:1px dashed #3c5670;
+    color:#849db9
 }
 
 .build-tile.air .tile-symbol {
@@ -1625,7 +1626,7 @@ dialog::backdrop {
 
 .build-note {
     border-left:3px solid var(--gold);
-    background:#2d3532;
+    background:#16354d;
     padding:11px 14px;
     margin-top:18px;
     border-radius:0 7px 7px 0
@@ -1645,7 +1646,7 @@ dialog::backdrop {
 
 .cauldron-setup {
     padding:15px;
-    background:#191e20;
+    background:#0d1c2e;
     border:1px solid var(--line);
     border-radius:10px;
     text-align:center
@@ -1691,7 +1692,7 @@ dialog::backdrop {
 }
 
 .cauldron-tile.no-heat {
-    border:1px dashed #58645e;
+    border:1px dashed #45627c;
     min-height:50px;
     background:transparent;
     color:var(--muted)
@@ -1812,10 +1813,10 @@ dialog::backdrop {
     position:relative;
     isolation:isolate;
     margin:25px 0 0;
-    border:1px solid #5c5441;
+    border:1px solid #385a7a;
     border-radius:18px;
     overflow:hidden;
-    background:radial-gradient(ellipse at 50% -15%,#5b543e 0,transparent 57%),linear-gradient(142deg,#363128 0%,#24292a 52%,#171c1d 100%);
+    background:radial-gradient(ellipse at 50% -15%,#2c88ad 0,transparent 57%),linear-gradient(142deg,#183f69 0%,#132d4a 52%,#0B192B 100%);
     text-align:center;
     padding:clamp(30px,6.7vw,82px) clamp(19px,5vw,56px) 0;
     box-shadow:0 14px 45px #0002
@@ -1854,7 +1855,7 @@ dialog::backdrop {
 .welcome-lead {
     max-width:690px;
     margin:23px auto 0;
-    color:#dbe0db;
+    color:#d8e9f8;
     font-size:clamp(15px,1.6vw,18px);
     line-height:1.7
 }
@@ -1874,12 +1875,12 @@ dialog::backdrop {
 }
 
 .welcome-actions .btn.primary {
-    background:var(--gold);
-    color:#171b1a
+    background:var(--aqua);
+    color:#092332
 }
 
 .welcome-actions .btn.primary:hover {
-    background:#a6f2eb
+    background:#9df5fc
 }
 
 .welcome-stats {
@@ -1887,7 +1888,7 @@ dialog::backdrop {
     grid-template-columns:repeat(3,minmax(0,1fr));
     max-width:900px;
     margin:0 auto;
-    border-top:1px solid #b6a27350
+    border-top:1px solid #6ca6cb50
 }
 
 .welcome-stat {
@@ -1896,7 +1897,7 @@ dialog::backdrop {
 }
 
 .welcome-stat+.welcome-stat {
-    border-left:1px solid #b6a27350
+    border-left:1px solid #6ca6cb50
 }
 
 .welcome-stat strong {
@@ -1912,7 +1913,7 @@ dialog::backdrop {
 
 .welcome-stat span {
     display:block;
-    color:#bac5c0;
+    color:#b5cce4;
     font-size:13px;
     margin-top:5px
 }
@@ -1960,8 +1961,8 @@ dialog::backdrop {
 }
 
 .welcome-link:hover {
-    border-color:#76a6a0;
-    background:#303b38
+    border-color:#4a86b3;
+    background:#1a314b
 }
 
 .welcome-link h3 {
@@ -1997,7 +1998,7 @@ dialog::backdrop {
     top:92px;
     border:1px solid var(--line);
     border-radius:var(--radius);
-    background:#1a1f21;
+    background:#0e1d30;
     padding:17px 13px;
     max-height:calc(100vh - 110px);
     overflow:auto
@@ -2025,7 +2026,7 @@ dialog::backdrop {
 }
 
 .guide-toc a[aria-current="location"] {
-    background:#223c3a;
+    background:#183b52;
     color:var(--aqua)
 }
 
@@ -2095,7 +2096,7 @@ dialog::backdrop {
     text-align:center;
     text-decoration:none;
     padding:13px 8px;
-    background:#191e20;
+    background:#0d1c2e;
     border:1px solid var(--line);
     border-radius:9px;
     color:var(--aqua);
@@ -2122,7 +2123,7 @@ dialog::backdrop {
 }
 
 .guide-mini {
-    background:#191e20;
+    background:#0d1c2e;
     border:1px solid var(--line);
     padding:15px;
     border-radius:10px;
@@ -2148,7 +2149,7 @@ dialog::backdrop {
 .guide-time {
     border:1px solid var(--line);
     border-radius:9px;
-    background:#191e20;
+    background:#0d1c2e;
     padding:15px
 }
 
@@ -2166,7 +2167,7 @@ dialog::backdrop {
 }
 
 .guide-callout {
-    background:#2d3532;
+    background:#16354d;
     border-left:3px solid var(--gold);
     border-radius:0 8px 8px 0;
     padding:12px 15px;
@@ -2207,7 +2208,7 @@ dialog::backdrop {
 .guide-faq details {
     border:1px solid var(--line);
     border-radius:9px;
-    background:#191e20;
+    background:#0d1c2e;
     padding:11px 13px
 }
 
@@ -2338,13 +2339,13 @@ dialog::backdrop {
 /* Frontier network navigation */
 :root {
     --header-offset: 76px;
-    --surface-deep: #171c1d;
-    --surface-raised: #2b3434;
-    --cyan-surface: #253f3d;
+    --surface-deep: #0B192B;
+    --surface-raised: #1b324b;
+    --cyan-surface: #16384f;
 }
 
 body {
-    background: radial-gradient(ellipse at 50% 0, #36443c55 0, transparent 48%), var(--bg);
+    background: radial-gradient(ellipse at 50% 0, #17355366 0, transparent 48%), var(--bg);
 }
 
 .topbar {
@@ -2353,8 +2354,8 @@ body {
     align-items:center;
     gap:20px;
     padding:13px max(24px,calc((100vw - 1392px)/2));
-    background:#171b1cf5;
-    box-shadow:0 6px 24px #080a0840;
+    background:#0b1727f5;
+    box-shadow:0 6px 24px #020b1540;
 }
 
 .brand {
@@ -2366,8 +2367,8 @@ body {
     width:43px;
     height:43px;
     border-radius:10px;
-    border-color:#657a73;
-    background:linear-gradient(150deg,#394945,#202b2a);
+    border-color:#3d7094;
+    background:linear-gradient(150deg,#234e75,#10263e);
     box-shadow:inset 0 1px 0 #ffffff16;
 }
 
@@ -2415,7 +2416,7 @@ body {
 
 .network-nav a[aria-current="page"] {
     background:var(--cyan-surface);
-    border-color:#4b8b83;
+    border-color:#32718e;
     color:var(--aqua);
 }
 
@@ -2424,25 +2425,25 @@ body {
 }
 
 .btn {
-    border-color:#475756;
-    box-shadow:0 1px 2px #090b0960
+    border-color:#35516c;
+    box-shadow:0 1px 2px #060b1260
 }
 
 .btn.primary {
-    color:#172321;
+    color:#081c2c;
     background:var(--aqua);
     font-weight:750;
     border:1px solid transparent;
 }
 
 .btn.primary:hover {
-    background:#b0f3ea
+    background:#a3f3fa
 }
 
 .btn.active {
     color:var(--aqua);
-    background:#293e39;
-    border-color:#588f84
+    background:#193a52;
+    border-color:#3c80a5
 }
 
 .btn.ghost {
@@ -2452,7 +2453,7 @@ body {
 .section-tabs {
     gap:14px;
     padding-top:17px;
-    border-bottom-color:#3e4749;
+    border-bottom-color:#2B4865;
 }
 
 .section-tabs a {
@@ -2464,17 +2465,17 @@ body {
 .section-tabs a[aria-current="page"] {
     color:var(--aqua);
     border-color:var(--aqua);
-    background:linear-gradient(0deg,#2a54484d,transparent);
+    background:linear-gradient(0deg,#1c40564d,transparent);
 }
 
-/* Charcoal, warm gold, and aqua welcome banner */
+/* Frontier blue, aqua, white and gold welcome banner */
 .welcome-banner {
     margin-top:24px;
     padding-top:clamp(34px,5.4vw,70px);
     border-radius:16px;
-    border-color:#706040;
-    background:         radial-gradient(ellipse at 13% 10%,#a1753650 0,transparent 55%),         radial-gradient(ellipse at 88% 20%,#26796b44 0,transparent 50%),         linear-gradient(140deg,#292c26,#1b2020 56%,#1f3430);
-    box-shadow:0 18px 45px #080a075c,inset 0 1px 0 #f2bf621f;
+    border-color:#3A6087;
+    background:         radial-gradient(ellipse at 13% 10%,#225A9470 0,transparent 55%),         radial-gradient(ellipse at 88% 20%,#1B9EB755 0,transparent 50%),         linear-gradient(140deg,#132C4A,#0D1E34 56%,#123956);
+    box-shadow:0 18px 45px #0209125c,inset 0 1px 0 #9CECFF1F;
 }
 
 .welcome-banner::before {
@@ -2483,7 +2484,7 @@ body {
     inset:0;
     z-index:-1;
     opacity:.14;
-    background-image:linear-gradient(#d5c08b16 1px,transparent 1px),linear-gradient(90deg,#d5c08b16 1px,transparent 1px);
+    background-image:linear-gradient(#5bc9ed16 1px,transparent 1px),linear-gradient(90deg,#5bc9ed16 1px,transparent 1px);
     background-size:48px 48px;
     pointer-events:none;
 }
@@ -2505,7 +2506,7 @@ body {
 }
 
 .welcome-lead {
-    color:#d2dad4;
+    color:#c8def1;
     max-width:670px
 }
 
@@ -2514,30 +2515,30 @@ body {
 }
 
 .welcome-actions .btn.primary {
-    background:var(--gold);
-    color:#171b1a
+    background:var(--aqua);
+    color:#092332
 }
 
 .welcome-actions .btn.primary:hover {
-    background:#ffda91
+    background:#A3F3FA
 }
 
 .welcome-actions .btn:not(.primary) {
-    background:#2b3330;
-    border-color:#617269;
+    background:#162f49;
+    border-color:#476f8e;
     color:var(--ink)
 }
 
 .welcome-stats {
-    border-top-color:#9d927670
+    border-top-color:#45708D70
 }
 
 .welcome-stat+.welcome-stat {
-    border-left-color:#9d927670
+    border-left-color:#45708D70
 }
 
 .welcome-stat strong {
-    color:var(--ink);
+    color:var(--blue);
     font-weight:750
 }
 
@@ -2550,7 +2551,7 @@ body {
 }
 
 .welcome-stat span {
-    color:#bdc7bf
+    color:#abc6df
 }
 
 .welcome-section-header h2,.guide-section h2 {
@@ -2560,14 +2561,14 @@ body {
 
 .welcome-link {
     position:relative;
-    border-top:2px solid #a68447;
-    background:linear-gradient(145deg,#2b302c,#202528 75%);
-    box-shadow:0 7px 24px #080a0840;
+    border-top:2px solid #D3A854;
+    background:linear-gradient(145deg,#142942,#12253C 75%);
+    box-shadow:0 7px 24px #020b1540;
 }
 
 .welcome-link:hover {
     border-color:var(--aqua);
-    background:#343f38
+    background:#1b344c
 }
 
 .welcome-link h3 {
@@ -2601,26 +2602,26 @@ body {
 }
 
 .filters,.guide-toc {
-    box-shadow:0 7px 24px #080a0833
+    box-shadow:0 7px 24px #020a1433
 }
 
 .filter-label {
-    color:#c5ceca
+    color:#b4cbe3
 }
 
 .recipe-card {
-    background:linear-gradient(135deg,#262c2a,#202528);
-    border-color:#46504d;
-    box-shadow:0 3px 16px #090b0933
+    background:linear-gradient(135deg,#15283f,#12253C);
+    border-color:#2e4863;
+    box-shadow:0 3px 16px #030b1633
 }
 
 .recipe-card:hover {
-    border-color:#79b8ac;
-    background:#2e3738
+    border-color:#61a7d4;
+    background:#1a3048
 }
 
 .drink-visual {
-    border-color:#879d9044
+    border-color:#42617c44
 }
 
 .card-title h3 {
@@ -2628,7 +2629,7 @@ body {
 }
 
 .card-effects {
-    color:#8ae2d6
+    color:#87daee
 }
 
 .type-tag.alc {
@@ -2640,7 +2641,7 @@ body {
 }
 
 .guide-callout,.build-note {
-    background:#293a32;
+    background:#16334b;
     border-left-color:var(--aqua)
 }
 
@@ -2879,7 +2880,7 @@ body {
     display: grid;
     place-items: center;
     background: var(--gold);
-    color: #1b1a15;
+    color: #091422;
     border-radius: 50%;
     font-size: 15px;
     font-weight: 800;
